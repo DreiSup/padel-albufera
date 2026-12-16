@@ -24,6 +24,7 @@ export async function generateMetadata({
     title: { absolute: t("title") },
     description: t("description"),
     robots: { index: false, follow: true },
+    openGraph: { title: t("title"), description: t("description"), locale },
   };
 }
 

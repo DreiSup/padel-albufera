@@ -14,6 +14,7 @@ import { PromiseGrid } from "@/components/promise-grid";
 import { FaqSection, type FaqItem } from "@/components/faq-section";
 import { CtaBand } from "@/components/cta-band";
 import { Section, SectionHeading } from "@/components/ui/section";
+import { SpecRow } from "@/components/ui/spec-row";
 import { claimBadges, guaranteeBadges } from "@/lib/claim-badges";
 import type { Placement } from "@/lib/contact";
 
@@ -31,6 +32,19 @@ export async function LandingPage({ id, placement }: { id: string; placement: Pl
   const badges = [...(t.raw(`${ns}.hero.badges`) as string[]), ...(await claimBadges())];
   const incluidos = t.raw(`${ns}.turnkey.items`) as string[];
   const checks = t.raw(`${ns}.checks.items`) as { title: string; desc: string }[];
+  // Opcionales por país: su propio «para quién», una entradilla en «antes de
+  // firmar» y el bloque de ayudas a clubes (Alemania).
+  const buyersNs = t.has(`${ns}.buyers.title`) ? `${ns}.buyers` : "buyers";
+  const checksIntro = t.has(`${ns}.checks.intro`) ? t(`${ns}.checks.intro`) : null;
+  const funding = t.has(`${ns}.funding.title`)
+    ? {
+        eyebrow: t(`${ns}.funding.eyebrow`),
+        title: t(`${ns}.funding.title`),
+        text: t(`${ns}.funding.text`),
+        listTitle: t(`${ns}.funding.listTitle`),
+        rows: t.raw(`${ns}.funding.rows`) as { label: string; who: string }[],
+      }
+    : null;
 
   return (
     <div className="bg-page text-ink">
@@ -84,16 +98,20 @@ export async function LandingPage({ id, placement }: { id: string; placement: Pl
         <SlabSection />
 
         <BuyerCards
-          eyebrow={t("buyers.eyebrow")}
-          title={t("buyers.title")}
-          intro={t("buyers.intro")}
-          cta={t("buyers.cta")}
-          items={t.raw("buyers.items") as BuyerItem[]}
+          eyebrow={t(`${buyersNs}.eyebrow`)}
+          title={t(`${buyersNs}.title`)}
+          intro={t(`${buyersNs}.intro`)}
+          cta={t(`${buyersNs}.cta`)}
+          items={t.raw(`${buyersNs}.items`) as BuyerItem[]}
         />
 
         {/* Avant de signer: urbanismo, ruido, terreno */}
         <Section>
-          <SectionHeading eyebrow={t(`${ns}.checks.eyebrow`)} title={t(`${ns}.checks.title`)} />
+          <SectionHeading
+            eyebrow={t(`${ns}.checks.eyebrow`)}
+            title={t(`${ns}.checks.title`)}
+            intro={checksIntro}
+          />
           <ul className="mt-4 grid gap-3.5 min-[900px]:grid-cols-3 min-[900px]:gap-[18px]">
             {checks.map((c, i) => {
               const Icon = CHECK_ICONS[i] ?? FileText;
@@ -109,6 +127,21 @@ export async function LandingPage({ id, placement }: { id: string; placement: Pl
             })}
           </ul>
         </Section>
+
+        {funding ? (
+          <Section tone="beige" innerClassName="flex flex-wrap items-start gap-x-12 gap-y-6">
+            <div className="min-w-0 flex-[1_1_340px]">
+              <SectionHeading eyebrow={funding.eyebrow} title={funding.title} />
+              <p className="mt-3.5 max-w-[520px] text-[15px] leading-[1.55] text-ink-2">{funding.text}</p>
+            </div>
+            <div className="min-w-0 flex-[1_1_380px] rounded-[10px] border border-line bg-white px-[18px] pt-2 pb-3.5">
+              <p className="font-display pt-2 pb-1 text-xl font-bold uppercase">{funding.listTitle}</p>
+              {funding.rows.map((r) => (
+                <SpecRow key={r.label} label={r.label} value={r.who} />
+              ))}
+            </div>
+          </Section>
+        ) : null}
 
         <StepsList
           eyebrow={t("steps.eyebrow")}

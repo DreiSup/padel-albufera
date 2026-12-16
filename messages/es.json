@@ -1347,7 +1347,7 @@
         "eyebrow": "Constructeur · Sollana (Valence)",
         "h1": "Votre terrain de padel clé en main, de la dalle au dernier filet.",
         "sub": "Nous venons du béton. La dalle armée, nous la coulons nous-mêmes : pas de kit posé sur une base sous-traitée.",
-        "note": "Un interlocuteur commercial francophone vous répond.",
+        "note": "Nous vous répondons en français, sur WhatsApp ou par téléphone.",
         "badges": [
           "Devis gratuit",
           "Prix ferme par écrit",
@@ -1418,7 +1418,7 @@
           },
           {
             "q": "Travaillez-vous en France ?",
-            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Votre interlocuteur commercial parle français."
+            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Nous vous répondons en français."
           },
           {
             "q": "Rénovez-vous des terrains existants ?",
@@ -1429,6 +1429,413 @@
       "cta": {
         "title": "On parle de votre terrain ?",
         "sub": "Envoyez-nous la commune et une photo de l'emplacement. Réponse en français."
+      }
+    },
+    "de": {
+      "meta": {
+        "title": "Padelplatz bauen lassen, schlüsselfertig | Pádel & Pickleball Albufera",
+        "description": "Ihr Padelplatz aus einer Hand: Bodenplatte aus Stahlbeton, eigenes Team, schriftlicher Festpreis. Angebot per WhatsApp oder Telefon."
+      },
+      "hero": {
+        "eyebrow": "Padelplatzbau · Sollana (Valencia)",
+        "h1": "Ihr Padelplatz aus einer Hand: vom Fundament bis zum Glas.",
+        "sub": "Wir kommen aus dem Betonbau und gießen die Bodenplatte selbst, statt einen Bausatz auf ein fremdes Fundament zu stellen.",
+        "note": "Telefon: Mo–Fr 8–18 Uhr (MEZ) – oder schreiben Sie uns per WhatsApp.",
+        "badges": [
+          "Kostenloses Angebot",
+          "Schriftlicher Festpreis",
+          "Eigenes Team"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Schlüsselfertig",
+        "title": "Was ein Bausatzpreis nicht enthält",
+        "intro": "Ein Bausatz ist Stahl und Glas. Alles darunter und drumherum zahlen Sie extra. Bei uns steht alles in einem Angebot.",
+        "note": "Keine Preise auf dieser Seite: Jeder Platz hängt von Boden, Zufahrt und Modell ab. Schriftliches Angebot nach der Prüfung Ihres Grundstücks.",
+        "listTitle": "Unser Komplettangebot",
+        "included": "Inklusive",
+        "items": [
+          "Erdarbeiten",
+          "Bodenplatte aus Stahlbeton",
+          "Entwässerung",
+          "Transport",
+          "Montage",
+          "Technische Unterlagen für den Bauantrag"
+        ]
+      },
+      "buyers": {
+        "eyebrow": "Für wen",
+        "title": "Für Vereine und Betreiber",
+        "intro": "Wählen Sie Ihren Fall: Die WhatsApp-Nachricht ist schon vorformuliert.",
+        "cta": "Angebot anfragen",
+        "items": [
+          {
+            "icon": "tennis",
+            "title": "Tennisvereine",
+            "desc": "Padel neben Ihren Tennisplätzen, mit einem Angebot, das Sie Ihrem Förderantrag beifügen können.",
+            "wa": "Hallo, ich möchte ein Angebot für einen Padelplatz bei unserem Tennisverein."
+          },
+          {
+            "icon": "club",
+            "title": "Padel-Betreiber",
+            "desc": "Zwei bis sechs Plätze, von den Erdarbeiten bis zur Übergabe.",
+            "wa": "Hallo, ich möchte ein Angebot für mehrere Padelplätze für eine Padelanlage."
+          },
+          {
+            "icon": "hotel",
+            "title": "Hotels",
+            "desc": "Ein zusätzliches Freizeitangebot für Ihre Gäste, spielfertig übergeben.",
+            "wa": "Hallo, ich möchte ein Angebot für einen Padelplatz für unser Hotel."
+          },
+          {
+            "icon": "camping",
+            "title": "Campingplätze",
+            "desc": "Ein oder zwei Plätze, gebaut außerhalb der Saison.",
+            "wa": "Hallo, ich möchte ein Angebot für einen Padelplatz für unseren Campingplatz."
+          },
+          {
+            "icon": "villa",
+            "title": "Privatgrundstück",
+            "desc": "Auch einzelne Plätze im Garten bauen wir.",
+            "wa": "Hallo, ich möchte ein Angebot für einen Padelplatz auf meinem Grundstück."
+          }
+        ]
+      },
+      "checks": {
+        "eyebrow": "Genehmigung & Lärm",
+        "title": "Genehmigung und Lärm: vorher geklärt",
+        "items": [
+          {
+            "title": "Baugenehmigung",
+            "desc": "Ein Padelplatz braucht in der Regel eine Baugenehmigung. Was genau verlangt wird, richtet sich nach Ihrer Landesbauordnung; zuständig ist die untere Bauaufsichtsbehörde."
+          },
+          {
+            "title": "Lärm (18. BImSchV)",
+            "desc": "Für Sportanlagen gelten die Richtwerte der Sportanlagenlärmschutzverordnung (18. BImSchV). Padel ist lauter als Tennis. Vor dem Angebot prüfen wir Ausrichtung und Abstand zur Nachbarbebauung."
+          },
+          {
+            "title": "Was wir liefern",
+            "desc": "Die technischen Unterlagen für Ihren Bauantrag, zusammen mit dem schriftlichen Festpreisangebot."
+          }
+        ]
+      },
+      "funding": {
+        "eyebrow": "Für Vereine",
+        "title": "Förderung für Ihren Verein",
+        "text": "Die Sportstättenförderung verlangt oft mehrere Vergleichsangebote und die Baugenehmigung. Wir erstellen Ihnen ein schriftliches, detailliertes Angebot, das Sie Ihrem Förderantrag beifügen können.",
+        "listTitle": "Was der Antrag meist braucht",
+        "rows": [
+          {
+            "label": "Detailliertes schriftliches Angebot",
+            "who": "Von uns"
+          },
+          {
+            "label": "Technische Unterlagen",
+            "who": "Von uns"
+          },
+          {
+            "label": "Mehrere Vergleichsangebote",
+            "who": "Ihr Verein"
+          },
+          {
+            "label": "Baugenehmigung",
+            "who": "Ihr Verein"
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Häufige Fragen",
+        "title": "Ihre Fragen, unsere Antworten",
+        "items": [
+          {
+            "q": "Was kostet ein Padelplatz?",
+            "a": "Das hängt von Boden, Zufahrt, Modell und Ausstattung ab. Nach der Prüfung Ihres Grundstücks erhalten Sie ein schriftliches Festpreisangebot mit allen oben genannten Leistungen."
+          },
+          {
+            "q": "Wie lange dauert der Bau?",
+            "a": "Zuerst das Genehmigungsverfahren, dann die Bauzeit. Den Zeitplan finden Sie im Angebot."
+          },
+          {
+            "q": "Was ist im Komplettpaket enthalten?",
+            "a": "Erdarbeiten, Bodenplatte aus Stahlbeton, Entwässerung, Stahlkonstruktion, Sicherheitsglas, Kunstrasen, Transport, Montage und die technischen Unterlagen für den Bauantrag. LED-Beleuchtung auf Wunsch."
+          },
+          {
+            "q": "Brauche ich eine Baugenehmigung?",
+            "a": "In der Regel ja. Wir liefern die technischen Unterlagen für Ihren Antrag."
+          },
+          {
+            "q": "Wie laut ist Padel für die Nachbarn?",
+            "a": "Padel ist lauter als Tennis. Maßgeblich sind die Richtwerte der 18. BImSchV. Vor dem Angebot prüfen wir Ausrichtung und Abstand zur Nachbarbebauung."
+          },
+          {
+            "q": "Welche Garantien bekomme ich?",
+            "a": "Einen schriftlichen Festpreis und unser eigenes Team auf der Baustelle."
+          },
+          {
+            "q": "Arbeiten Sie in Deutschland?",
+            "a": "Ja. Unser Unternehmen hat seinen Sitz in Sollana bei Valencia, Spanien."
+          },
+          {
+            "q": "Renovieren Sie bestehende Plätze?",
+            "a": "Ja, wir übernehmen auch Renovierung und Wartung. Schicken Sie uns Fotos Ihres Platzes per WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Sprechen wir über Ihren Platz?",
+        "sub": "Rufen Sie uns an (Mo–Fr 8–18 Uhr, MEZ) oder schicken Sie uns Ort und ein Foto des Grundstücks."
+      }
+    },
+    "befr": {
+      "meta": {
+        "title": "Construction de terrain de padel en Belgique, clé en main | Pádel & Pickleball Albufera",
+        "description": "Terrain de padel clé en main en Wallonie et à Bruxelles : dalle en béton armé, notre propre équipe, prix ferme par écrit. Réponse en français sur WhatsApp."
+      },
+      "hero": {
+        "eyebrow": "Constructeur · Sollana (Valence)",
+        "h1": "Votre terrain de padel clé en main, de la dalle au dernier filet.",
+        "sub": "Nous venons du béton. La dalle armée, nous la coulons nous-mêmes : pas de kit posé sur une base sous-traitée.",
+        "note": "Nous vous répondons en français, sur WhatsApp ou par téléphone.",
+        "badges": [
+          "Devis gratuit",
+          "Prix ferme par écrit",
+          "Notre propre équipe"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Clé en main",
+        "title": "Ce qu'un prix de kit ne comprend pas",
+        "intro": "Un kit, c'est la structure en acier et les vitres. Tout ce qui se trouve dessous et autour reste à votre charge. Chez nous, tout est compris dans le même devis.",
+        "note": "Pas de prix sur cette page : chaque terrain dépend du sol, de l'accès et du modèle. Devis écrit après l'étude de votre terrain.",
+        "listTitle": "Notre devis clé en main",
+        "included": "Inclus",
+        "items": [
+          "Terrassement",
+          "Dalle en béton armé",
+          "Drainage",
+          "Transport",
+          "Montage",
+          "Dossier technique pour le permis"
+        ]
+      },
+      "buyers": {
+        "eyebrow": "Pour qui",
+        "title": "Clubs, investisseurs et communes",
+        "intro": "Choisissez votre cas : le message WhatsApp est déjà rédigé.",
+        "cta": "Devis WhatsApp",
+        "items": [
+          {
+            "icon": "club",
+            "title": "Porteurs de projet et investisseurs",
+            "desc": "En Wallonie et à Bruxelles : de deux à six terrains, du terrassement à la réception.",
+            "wa": "Bonjour, je souhaite un devis pour plusieurs terrains de padel en Belgique."
+          },
+          {
+            "icon": "tennis",
+            "title": "Clubs de tennis",
+            "desc": "Le padel à côté de vos courts, sur une dalle faite pour durer.",
+            "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour notre club de tennis."
+          },
+          {
+            "icon": "municipality",
+            "title": "Communes",
+            "desc": "Un dossier technique clair pour votre cahier des charges.",
+            "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour notre commune."
+          },
+          {
+            "icon": "villa",
+            "title": "Propriété privée",
+            "desc": "Un terrain dans votre jardin, implanté en tenant compte du voisinage.",
+            "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour ma propriété."
+          }
+        ]
+      },
+      "checks": {
+        "eyebrow": "Avant de signer",
+        "title": "Permis et voisinage : on vérifie avant",
+        "intro": "Le bruit est la première source de conflit autour d'un terrain de padel.",
+        "items": [
+          {
+            "title": "Permis",
+            "desc": "En Belgique, un terrain de padel nécessite en général un permis : permis d'urbanisme en Wallonie et à Bruxelles, omgevingsvergunning en Flandre. Nous préparons le dossier technique de votre demande."
+          },
+          {
+            "title": "Distance aux habitations",
+            "desc": "Pour un terrain non couvert sans mur antibruit, le guide wallon du padel (2025) donne des distances indicatives d'environ 60 à 75 m aux habitations."
+          },
+          {
+            "title": "Vérifications préalables",
+            "desc": "Implantation, orientation et distance aux voisins : nous les vérifions avant que vous déposiez la demande."
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Questions fréquentes",
+        "title": "Nous répondons à vos questions",
+        "items": [
+          {
+            "q": "Combien coûte un terrain de padel ?",
+            "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout ce qui est listé plus haut."
+          },
+          {
+            "q": "Combien de temps durent les travaux ?",
+            "a": "Il faut compter le délai du permis, puis le chantier. Le planning figure dans votre devis."
+          },
+          {
+            "q": "Que comprend le clé en main ?",
+            "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier technique pour le permis. L'éclairage LED s'ajoute si vous le souhaitez."
+          },
+          {
+            "q": "Faut-il un permis ?",
+            "a": "En général oui : permis d'urbanisme en Wallonie et à Bruxelles, omgevingsvergunning en Flandre. Nous préparons le dossier technique."
+          },
+          {
+            "q": "Et le bruit pour les voisins ?",
+            "a": "Pour un terrain non couvert sans mur antibruit, le guide wallon du padel (2025) donne des distances indicatives d'environ 60 à 75 m aux habitations. Avant le devis, nous vérifions implantation, orientation et distance."
+          },
+          {
+            "q": "Quelles garanties ?",
+            "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
+          },
+          {
+            "q": "Travaillez-vous en Belgique ?",
+            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Nous vous répondons en français."
+          },
+          {
+            "q": "Rénovez-vous des terrains existants ?",
+            "a": "Oui, nous faisons aussi la rénovation et l'entretien. Envoyez-nous des photos de votre terrain sur WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "On parle de votre terrain ?",
+        "sub": "Envoyez-nous le nom de votre commune et une photo de l'emplacement, ou appelez-nous. Réponse en français."
+      }
+    },
+    "benl": {
+      "meta": {
+        "title": "Padelterrein laten bouwen, sleutel-op-de-deur | Pádel & Pickleball Albufera",
+        "description": "Uw padelterrein sleutel-op-de-deur in Vlaanderen en Brussel: gewapende betonplaat, eigen team, vaste prijs op papier. Offerte via WhatsApp of telefoon."
+      },
+      "hero": {
+        "eyebrow": "Padelbouwer · Sollana (Valencia)",
+        "h1": "Uw padelterrein sleutel-op-de-deur, van de betonplaat tot het laatste net.",
+        "sub": "Wij komen uit de betonbouw. De gewapende betonplaat storten we zelf: geen kit op een fundering van een onderaannemer.",
+        "note": "Antwoord via WhatsApp of telefoon.",
+        "badges": [
+          "Gratis offerte",
+          "Vaste prijs op papier",
+          "Eigen team"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Sleutel-op-de-deur",
+        "title": "Wat een kitprijs niet omvat",
+        "intro": "Een kit is staal en glas. Alles eronder en errond betaalt u apart. Bij ons zit alles in dezelfde offerte.",
+        "note": "Geen prijzen op deze pagina: elk project hangt af van de grond, de toegang en het model. Schriftelijke offerte na studie van uw perceel.",
+        "listTitle": "Onze offerte sleutel-op-de-deur",
+        "included": "Inbegrepen",
+        "items": [
+          "Grondwerken",
+          "Gewapende betonplaat",
+          "Drainage",
+          "Transport",
+          "Montage",
+          "Technisch dossier voor de vergunningsaanvraag"
+        ]
+      },
+      "buyers": {
+        "eyebrow": "Voor wie",
+        "title": "Clubs, investeerders en gemeenten",
+        "intro": "Kies uw situatie: het WhatsApp-bericht staat al klaar.",
+        "cta": "Offerte aanvragen",
+        "items": [
+          {
+            "icon": "club",
+            "title": "Clubs en investeerders",
+            "desc": "In Vlaanderen en Brussel: twee tot zes terreinen, van grondwerken tot oplevering.",
+            "wa": "Hallo, ik wil graag een offerte voor meerdere padelterreinen."
+          },
+          {
+            "icon": "tennis",
+            "title": "Tennisclubs",
+            "desc": "Padel naast uw tennisvelden, op een betonplaat die jaren meegaat.",
+            "wa": "Hallo, ik wil graag een offerte voor een padelterrein voor onze tennisclub."
+          },
+          {
+            "icon": "municipality",
+            "title": "Gemeenten",
+            "desc": "Een duidelijk technisch dossier voor uw bestek.",
+            "wa": "Hallo, ik wil graag een offerte voor een padelterrein voor onze gemeente."
+          },
+          {
+            "icon": "villa",
+            "title": "Privéwoning",
+            "desc": "Ook één terrein bij uw woning, ingeplant met oog voor de buren.",
+            "wa": "Hallo, ik wil graag een offerte voor een padelterrein bij mijn woning."
+          }
+        ]
+      },
+      "checks": {
+        "eyebrow": "Voor u tekent",
+        "title": "Vergunning en buren: vooraf gecontroleerd",
+        "intro": "Geluid is de eerste bron van conflict rond een padelterrein.",
+        "items": [
+          {
+            "title": "Omgevingsvergunning",
+            "desc": "In Vlaanderen heeft een padelterrein doorgaans een omgevingsvergunning nodig (in Brussel een stedenbouwkundige vergunning, in Wallonië een permis d'urbanisme). Wij maken het technische dossier voor uw aanvraag op."
+          },
+          {
+            "title": "Afstand tot woningen",
+            "desc": "Voor een niet-overdekt terrein zonder geluidsmuur geeft de Waalse padelgids (2025) richtafstanden van ongeveer 60 tot 75 m tot woningen."
+          },
+          {
+            "title": "Voorafgaande controle",
+            "desc": "Inplanting, oriëntatie en afstand tot de buren: wij controleren dat vóór u de aanvraag indient."
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Veelgestelde vragen",
+        "title": "Uw vragen, onze antwoorden",
+        "items": [
+          {
+            "q": "Wat kost een padelterrein?",
+            "a": "Dat hangt af van de grond, de toegang, het model en de opties. Na studie van uw perceel krijgt u een schriftelijke offerte met vaste prijs, met alles wat hierboven staat."
+          },
+          {
+            "q": "Hoelang duren de werken?",
+            "a": "Eerst de vergunningsprocedure, dan de werf. De planning staat in uw offerte."
+          },
+          {
+            "q": "Wat zit er in sleutel-op-de-deur?",
+            "a": "Grondwerken, gewapende betonplaat, drainage, staalstructuur, gehard glas, kunstgras, transport, montage en het technische dossier voor de vergunning. Ledverlichting op aanvraag."
+          },
+          {
+            "q": "Heb ik een vergunning nodig?",
+            "a": "Meestal wel: in Vlaanderen een omgevingsvergunning, in Brussel een stedenbouwkundige vergunning, in Wallonië een permis d'urbanisme. Wij maken het technische dossier op."
+          },
+          {
+            "q": "Hoe zit het met geluid voor de buren?",
+            "a": "Voor één niet-overdekt terrein zonder geluidsmuur geeft de Waalse padelgids (2025) richtafstanden van ongeveer 60 tot 75 m tot woningen. Vóór de offerte controleren we inplanting, oriëntatie en afstand."
+          },
+          {
+            "q": "Welke garanties krijg ik?",
+            "a": "Een vaste prijs op papier en ons eigen team op de werf."
+          },
+          {
+            "q": "Werkt u in België?",
+            "a": "Ja. Ons bedrijf is gevestigd in Sollana, bij Valencia, in Spanje."
+          },
+          {
+            "q": "Renoveert u bestaande terreinen?",
+            "a": "Ja, ook renovatie en onderhoud. Stuur ons foto's van uw terrein via WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Zullen we over uw terrein praten?",
+        "sub": "Stuur ons de naam van uw gemeente en een foto van de plek, of bel ons."
       }
     }
   }
