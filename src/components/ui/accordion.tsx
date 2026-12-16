@@ -29,13 +29,13 @@ function AccordionTrigger({
     <AccordionPrimitive.Header className="flex">
       <AccordionPrimitive.Trigger
         className={cn(
-          "flex flex-1 items-center justify-between gap-3 py-4 text-left text-[15.5px] font-semibold text-[#1A1C1E] [&[data-state=open]>svg]:rotate-180 [&[data-state=open]>svg]:text-[var(--accd)]",
+          "flex min-h-11 flex-1 items-center justify-between gap-3 py-4 text-left text-[15.5px] font-semibold text-[#1A1C1E] [&[data-state=open]>svg]:rotate-180 [&[data-state=open]>svg]:text-[var(--accd)]",
           className
         )}
         {...props}
       >
         {children}
-        <ChevronDown className="size-5 shrink-0 text-[#8A8E92] transition-transform duration-200" />
+        <ChevronDown className="size-5 shrink-0 text-muted transition-transform duration-200" />
       </AccordionPrimitive.Trigger>
     </AccordionPrimitive.Header>
   );

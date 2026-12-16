@@ -58,7 +58,11 @@ export type Placement =
   | "contacto"
   | "como_se_construye"
   | "landing_fr"
-  | "menu_movil";
+  | "landing_de"
+  | "landing_be"
+  | "para_quien"
+  | "modelo"
+  | "cta_final";
 
 /**
  * Clase que marca el nodo del teléfono para la sustitución dinámica de número

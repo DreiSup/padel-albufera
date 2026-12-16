@@ -13,6 +13,35 @@
   --font-display: var(--font-barlow-condensed);
   --font-sans: var(--font-instrument-sans);
 
+  /* Design system v2 (design-reference/, 2026-12). Valores exactos del diseño.
+     Regla de contraste: el verde de texto sobre claro es siempre `acc-ink`
+     (#0A7A3C); `acc` (#17C05F) solo para iconos, rayas y cifras sobre oscuro.
+     `muted` sustituye a los grises #7A7E82/#8A8E92 del diseño, que no llegan
+     a AA sobre #F4F2EE. */
+  --color-page: #f4f2ee;
+  --color-beige: #e7e4dc;
+  --color-ink: #1a1c1e;
+  --color-ink-2: #565a5e;
+  --color-muted: #6a6e72;
+  --color-line: #e5e2d9;
+  --color-line-2: #e2dfd6;
+  --color-line-soft: #eeebe3;
+  --color-field: #e0ddd3;
+  --color-acc: #17c05f;
+  --color-acc-ink: #0a7a3c;
+  --color-acc-fg: #07130c;
+  --color-wa: #25d366;
+  --color-wa-ink: #062b14;
+  --color-dark: #17191b;
+  --color-dark-card: #1e2124;
+  --color-dark-card-2: #22262a;
+  --color-dark-line: #2b2f33;
+  --color-footer: #0f1113;
+  --color-on-dark: #d9d7d1;
+  --color-on-dark-2: #a2a7ab;
+  --color-on-dark-muted: #9fa4a8;
+  --color-hero-eyebrow: #d2f7df;
+
   --animate-accordion-down: accordion-down 0.2s ease-out;
   --animate-accordion-up: accordion-up 0.2s ease-out;
   --animate-hero-zoom: hero-zoom 20s ease-in-out infinite alternate;
@@ -59,4 +88,24 @@ body {
   .animate-hero-zoom {
     animation: none;
   }
+}
+
+/* Contenedor de sección del diseño v2: 52×20 px en móvil, 88×40 px desde
+   900 px, contenido a 1200 px como máximo. */
+@utility section-pad {
+  padding: 52px 20px;
+  max-width: 1200px;
+  margin-inline: auto;
+  @media (width >= 900px) {
+    padding: 88px 40px;
+  }
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(13, 15, 16, 0.5),
+    rgba(13, 15, 16, 0.42) 30%,
+    rgba(13, 15, 16, 0.92) 74%
+  );
 }

@@ -40,7 +40,7 @@ export function Controles({ estado, onSelect, t }: ControlesProps) {
           <AccordionItem key={g.clave} value={g.clave}>
             <AccordionTrigger>
               <span className="flex items-baseline gap-2.5">
-                <span className="font-mono text-[11px] text-[var(--accd)]">{num}</span>
+                <span className="font-semibold text-[11px] text-acc-ink">{num}</span>
                 <span className="font-display text-[17px] font-bold uppercase leading-none tracking-[-0.01em]">
                   {t(`cat.${g.clave}.title`)}
                 </span>
@@ -61,8 +61,8 @@ export function Controles({ estado, onSelect, t }: ControlesProps) {
                         onClick={() => onSelect(g, o.id)}
                         className={`rounded-lg border-[1.5px] px-3.5 py-3 text-left transition-colors ${
                           on
-                            ? "border-[#1C201E] bg-[#1C201E] text-[#F2F1ED]"
-                            : "border-[#D8D4C9] bg-white text-[#1A1C1E] hover:border-[#B9B4A6]"
+                            ? "border-acc bg-acc/13 text-ink"
+                            : "border-field bg-white text-ink hover:border-acc"
                         }`}
                       >
                         <strong className="block text-[15px] font-semibold">
@@ -70,7 +70,7 @@ export function Controles({ estado, onSelect, t }: ControlesProps) {
                         </strong>
                         <small
                           className={`mt-0.5 block text-[12.5px] leading-[1.45] ${
-                            on ? "text-[#C9CDCB]" : "text-[#7A7E82]"
+                            on ? "text-acc-ink" : "text-muted"
                           }`}
                         >
                           {t(`cat.${g.clave}.options.${o.id}.desc`)}
@@ -91,10 +91,10 @@ export function Controles({ estado, onSelect, t }: ControlesProps) {
                         type="button"
                         aria-pressed={on}
                         onClick={() => onSelect(g, o.id)}
-                        className={`flex items-center gap-2 rounded-lg border-[1.5px] px-3 py-2 text-[13.5px] font-medium transition-colors ${
+                        className={`flex min-h-11 items-center gap-2 rounded-lg border-[1.5px] px-3 py-2 text-[13.5px] font-medium transition-colors ${
                           on
-                            ? "border-[#1C201E] bg-[#1C201E] text-[#F2F1ED]"
-                            : "border-[#D8D4C9] bg-white text-[#1A1C1E] hover:border-[#B9B4A6]"
+                            ? "border-acc bg-acc/13 text-ink"
+                            : "border-field bg-white text-ink hover:border-acc"
                         }`}
                       >
                         <span
@@ -104,8 +104,8 @@ export function Controles({ estado, onSelect, t }: ControlesProps) {
                         {t(`cat.${g.clave}.options.${o.id}.name`)}
                         {o.codigo ? (
                           <span
-                            className={`font-mono text-[10.5px] ${
-                              on ? "text-[#9DA1A5]" : "text-[#9DA1A5]"
+                            className={`font-semibold text-[10.5px] ${
+                              on ? "text-acc-ink" : "text-muted"
                             }`}
                           >
                             {o.codigo}
@@ -128,17 +128,17 @@ export function Controles({ estado, onSelect, t }: ControlesProps) {
                         type="button"
                         aria-pressed={on}
                         onClick={() => onSelect(g, o.id)}
-                        className={`rounded-full border-[1.5px] px-3.5 py-2 text-[13.5px] font-medium transition-colors ${
+                        className={`min-h-11 rounded-lg border-[1.5px] px-3.5 py-2 text-[13.5px] font-medium transition-colors ${
                           on
-                            ? "border-[#1C201E] bg-[#1C201E] text-[#F2F1ED]"
-                            : "border-[#D8D4C9] bg-white text-[#1A1C1E] hover:border-[#B9B4A6]"
+                            ? "border-acc bg-acc/13 text-ink"
+                            : "border-field bg-white text-ink hover:border-acc"
                         }`}
                       >
                         {t(`cat.${g.clave}.options.${o.id}.name`)}
                         {sub ? (
                           <span
                             className={`ml-1.5 text-[11.5px] ${
-                              on ? "text-[#C9CDCB]" : "text-[#8A8E92]"
+                              on ? "text-acc-ink" : "text-muted"
                             }`}
                           >
                             {sub}

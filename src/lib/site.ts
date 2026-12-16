@@ -33,8 +33,9 @@ export const MORE_NAV_ROUTES = NAV_ROUTES.filter((r) =>
 );
 
 // "de" and "nl" are temporarily disabled — re-add here (and in src/i18n/routing.ts) to bring them back.
-export const LANGS: { code: "es" | "fr" | "en"; label: string; flag: string }[] = [
-  { code: "es", label: "ES", flag: "🇪🇸" },
-  { code: "fr", label: "FR", flag: "🇫🇷" },
-  { code: "en", label: "EN", flag: "🇬🇧" },
+// `name` es el endónimo: cada idioma se nombra en su propia lengua.
+export const LANGS: { code: "es" | "fr" | "en"; label: string; name: string }[] = [
+  { code: "es", label: "ES", name: "Español" },
+  { code: "fr", label: "FR", name: "Français" },
+  { code: "en", label: "EN", name: "English" },
 ];

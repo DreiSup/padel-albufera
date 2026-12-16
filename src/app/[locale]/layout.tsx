@@ -12,7 +12,7 @@ import { ConsentProvider } from "@/components/consent/consent-provider";
 import { CookieBanner } from "@/components/consent/cookie-banner";
 import { GtmLoader } from "@/components/consent/gtm-loader";
 import { RouteChangeTracker } from "@/components/consent/route-change-tracker";
-import { routing } from "@/i18n/routing";
+import { routing, SITE_LOCALES } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 import { negocioJsonLd } from "@/lib/structured-data";
 import { JsonLdScript } from "@/components/json-ld";
@@ -34,7 +34,9 @@ const instrumentSans = Instrument_Sans({
 });
 
 export function generateStaticParams() {
-  return routing.locales.map((locale) => ({ locale }));
+  // Solo la web completa. Las landings de "de" y "nl" declaran sus propios
+  // parámetros en su página.
+  return SITE_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({
@@ -43,7 +45,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "hero" });
+  const t = await getTranslations({ locale, namespace: "home.hero" });
   const title = `Pádel & Pickleball Albufera | ${t("h1")}`;
 
   return {

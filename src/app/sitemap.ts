@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { getPathname } from "@/i18n/navigation";
-import { pathnames, routing, type AppPathname } from "@/i18n/routing";
+import { pathnames, routing, SITE_LOCALES, type AppPathname } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 
 // Sitemap con alternantes por idioma. Cada URL declara sus equivalentes en los
@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: ruta === "/" ? 1 : LEGALES.includes(ruta) ? 0.3 : 0.8,
     alternates: {
       languages: Object.fromEntries(
-        routing.locales.map((l) => [l, url(l, ruta)]),
+        SITE_LOCALES.map((l) => [l, url(l, ruta)]),
       ),
     },
   }));

@@ -2,304 +2,69 @@
   "_locale": "nl",
   "nav": {
     "home": "Home",
-    "padel": "Padelbanen",
-    "pickleball": "Pickleballbanen",
-    "projects": "Projecten",
-    "process": "Werkwijze",
+    "padel": "Padelterreinen",
+    "pickleball": "Pickleballterreinen",
+    "process": "Onze werkwijze",
     "about": "Over ons",
     "contact": "Contact",
     "configurator": "3D-configurator",
-    "construction": "Hoe het wordt gebouwd",
-    "more": "Meer"
+    "construction": "Zo bouwen we",
+    "more": "Meer",
+    "processShort": "Werkwijze",
+    "projects": "Realisaties"
   },
   "common": {
     "whatsapp": "WhatsApp",
-    "whatsappDirect": "Direct via WhatsApp",
+    "whatsappDirect": "Rechtstreeks WhatsApp",
     "call": "Bellen",
-    "callNow": "Bel nu",
+    "callNow": "Nu bellen",
     "requestQuote": "Gratis offerte",
-    "seeDetails": "Bekijk details",
-    "waMessage": "Hallo, ik wil graag een offerte voor de bouw van een baan.",
-    "languages": "ES · FR · EN · DE · NL"
-  },
-  "hero": {
-    "eyebrow": "Baanbouwers · ES · FR · DE · BE",
-    "h1": "Wij bouwen uw padel- of pickleballbaan sleutelklaar",
-    "sub": "Van beton tot de laatste afwerking. 17 jaar sportbouw. 10 jaar garantie.",
-    "badges": [
-      "17+ jaar",
-      "+120 projecten",
-      "10 jaar garantie",
-      "ES · FR · DE · BE"
-    ]
-  },
-  "proof": {
-    "title": "Zij vertrouwen op ons"
-  },
-  "build": {
-    "eyebrow": "Wat wij bouwen",
-    "title": "Een baan voor elk project",
-    "from": "vanaf",
-    "onRequest": "prijs op aanvraag",
-    "custom": "project op maat",
-    "cards": [
-      {
-        "title": "Standaard padelbaan",
-        "desc": "De meest gevraagde configuratie voor clubs en VvE's."
-      },
-      {
-        "title": "Panoramische padelbaan",
-        "desc": "Glas zonder tussenpalen: maximale zichtbaarheid, premium afwerking."
-      },
-      {
-        "title": "Pickleballbaan",
-        "desc": "De snelst groeiende sport van Europa, op de helft van de ruimte."
-      },
-      {
-        "title": "Baan op maat / overkappingen",
-        "desc": "Overkappingen, omheiningen en bijzondere projecten op maat."
-      }
-    ]
+    "seeDetails": "Details bekijken",
+    "waMessage": "Hallo, ik wil graag een offerte voor de bouw van een padelterrein.",
+    "languages": "ES · FR · EN · DE · NL",
+    "writeWhatsapp": "Stuur ons een WhatsApp",
+    "mobileNav": "Mobiel menu",
+    "languageLabel": "Taal: {name}",
+    "mainNav": "Hoofdnavigatie",
+    "menu": "Menu",
+    "closeMenu": "Menu sluiten"
   },
   "projects": {
     "hero": {
-      "eyebrow": "Portfolio · 4 landen",
-      "h1": "Gerealiseerde projecten",
-      "sub": "Padel, pickleball en overkappingen opgeleverd door ons team. Alles wat u hier ziet bestaat."
+      "eyebrow": "Proyectos",
+      "h1": "Nuestras obras, nuestras fotos",
+      "sub": "Solo fotos de nuestras propias obras."
     },
     "filters": {
-      "all": "Alle",
-      "padel": "Padel",
-      "pano": "Panoramisch",
-      "pkb": "Pickleball",
-      "cub": "Overkappingen",
-      "es": "Spanje",
-      "fr": "Frankrijk"
+      "all": "Todos",
+      "padel": "Pádel",
+      "pickleball": "Pickleball",
+      "obra": "Obras"
     },
-    "detail": {
-      "cliente": "Klant",
-      "ubicacion": "Locatie",
-      "tipo": "Type",
-      "plazo": "Doorlooptijd",
-      "alcance": "Omvang",
-      "cta": "Ik wil zoiets"
-    },
+    "filtersLabel": "Filtrar proyectos",
+    "note": "Todas las fotos son de obras hechas por nuestro equipo.",
     "cta": {
-      "eyebrow": "De volgende kan de uwe zijn",
-      "title": "Wilt u zoiets bij uw installatie?",
-      "sub": "Vertel ons het project dat u voor ogen heeft en we sturen een vaste offerte binnen 48 uur."
+      "title": "¿La próxima pista es la tuya?",
+      "sub": "Envíanos el municipio y una foto del sitio, o llámanos."
     }
   },
   "process": {
     "hero": {
-      "eyebrow": "Zo werken wij",
-      "h1": "Van bezoek tot oplevering, zonder verrassingen",
-      "sub": "Eén aanspreekpunt, vaste prijs op papier en een contractueel vastgelegde termijn."
+      "eyebrow": "Nuestro método",
+      "h1": "4 pasos, de la visita a la entrega",
+      "sub": "De la visita gratuita a la entrega de llaves: precio cerrado por escrito y nuestro propio equipo."
     },
-    "timeline": {
-      "eyebrow": "Het proces",
-      "title": "4 fasen, één verantwoordelijke",
-      "phaseLabel": "Fase",
-      "steps": [
-        {
-          "t": "Gratis bezoek en studie",
-          "dur": "48–72 u",
-          "tag": "Gratis en vrijblijvend",
-          "d": "Wij komen naar uw kavel, meten, analyseren toegang, terrein en regelgeving, en beantwoorden uw vragen persoonlijk.",
-          "deliv": [
-            "Uitzetten en opmeten",
-            "Haalbaarheidsstudie",
-            "Modeladvies"
-          ]
-        },
-        {
-          "t": "Project en vaste offerte",
-          "dur": "3–5 dagen",
-          "tag": "Definitieve prijs op papier",
-          "d": "Wij stellen het technisch dossier, de tekeningen en de gedetailleerde offerte op. De getekende prijs is de betaalde prijs.",
-          "deliv": [
-            "Technisch dossier en tekeningen",
-            "Vaste offerte zonder open posten",
-            "Documentatie voor vergunning"
-          ]
-        },
-        {
-          "t": "Bouw met gegarandeerde termijn",
-          "dur": "4–8 weken",
-          "tag": "Eigen team",
-          "d": "Wij bouwen met eigen team, zonder geketende onderaannemers, en sturen wekelijks voortgangsfoto's.",
-          "deliv": [
-            "Fundering en grondwerk",
-            "Montage van structuur en glas",
-            "Wekelijkse voortgangsfoto's"
-          ]
-        },
-        {
-          "t": "Oplevering speelklaar",
-          "dur": "1 dag + nazorg",
-          "tag": "10 jaar garantie",
-          "d": "Eindcontrole met u, overdracht van gedocumenteerde garantie en onderhoudsplan. En we blijven daarna bereikbaar.",
-          "deliv": [
-            "Gezamenlijke test en controle",
-            "10 jaar garantie op papier",
-            "Onderhoudsplan nazorg"
-          ]
-        }
-      ]
-    },
-    "midCta": {
-      "title": "Past dit proces bij u?",
-      "sub": "Vraag uw gratis technisch bezoek aan en we starten met fase 1."
-    },
-    "pledges": {
-      "eyebrow": "Onze toezeggingen",
-      "title": "Wat we tekenen, leveren we",
-      "items": [
-        {
-          "t": "Vaste offerte",
-          "d": "Geen open posten of onverwachte meerkosten. Wat u tekent, betaalt u."
-        },
-        {
-          "t": "Gegarandeerde termijn",
-          "d": "De opleverdatum staat in het contract, geen optimistische schatting."
-        },
-        {
-          "t": "Volledige transparantie",
-          "d": "Wekelijkse voortgangsfoto's en één aanspreekpunt tijdens de hele bouw."
-        },
-        {
-          "t": "Echte garantie",
-          "d": "10 jaar op papier en nazorgservice in alle 4 landen."
-        }
-      ],
-      "sealYears": "10",
-      "sealWord": "jaar garantie",
-      "sealNote": "Op papier op structuur en bouwwerk, in alle 4 landen."
-    },
-    "faq": {
-      "eyebrow": "Veelgestelde vragen",
-      "title": "Vragen over het proces",
-      "items": [
-        {
-          "q": "Zijn het bezoek en de offerte gratis?",
-          "a": "Ja. Fase 1 — bezoek, opmeten en haalbaarheidsstudie — is volledig gratis en vrijblijvend."
-        },
-        {
-          "q": "Kan de prijs tijdens de bouw veranderen?",
-          "a": "Nee, tenzij u wijzigingen in de omvang vraagt. De offerte is vast en zonder open posten."
-        },
-        {
-          "q": "Besteedt u de bouw uit?",
-          "a": "Wij bouwen met eigen team. Als een specifiek vak op een specialist steunt, blijven wij uw enige aanspreekpunt en verantwoordelijk voor het resultaat."
-        },
-        {
-          "q": "Hoe volg ik de voortgang van veraf?",
-          "a": "Wij sturen wekelijks voortgangsfoto's via WhatsApp of e-mail. Vooral handig voor projecten in Frankrijk, Duitsland en België."
-        },
-        {
-          "q": "Wat gebeurt er na oplevering?",
-          "a": "U ontvangt de 10-jaar garantie op papier en een onderhoudsplan. Wij blijven bereikbaar voor nazorg."
-        }
-      ]
-    },
-    "cta": {
-      "eyebrow": "Begin met het gratis bezoek",
-      "title": "Fase 1 kost u niets",
-      "sub": "Boek het technisch bezoek en de haalbaarheidsstudie. Gratis en vrijblijvend."
+    "why": {
+      "eyebrow": "Waarom wij",
+      "title": "Degelijk gebouwd, zonder kleine lettertjes"
     }
   },
-  "stats": {
-    "labels": [
-      "jaar ervaring",
-      "opgeleverde projecten",
-      "jaar garantie",
-      "landen in Europa"
-    ]
-  },
-  "testimonials": {
-    "eyebrow": "Referenties",
-    "title": "Wat onze klanten zeggen",
-    "googleNote": "Gemiddelde score op Google Reviews"
-  },
-  "why": {
-    "eyebrow": "Waarom wij",
-    "title": "Serieuze bouw, zonder kleine lettertjes",
-    "items": [
-      {
-        "title": "Vaste offerte",
-        "desc": "Definitieve prijs op papier vóór de start. Wat u tekent, is wat u betaalt."
-      },
-      {
-        "title": "Eersteklas materialen",
-        "desc": "Wedstrijdgras, gehard glas van 12 mm en gegalvaniseerde structuur."
-      },
-      {
-        "title": "10 jaar garantie",
-        "desc": "Op papier, met onderhoudsservice in alle 4 landen."
-      }
-    ]
-  },
-  "video": {
-    "eyebrow": "De bouw in beweging",
-    "title": "Zo bouwen we een baan",
-    "caption": "Echte bouwvideo"
-  },
-  "faq": {
-    "eyebrow": "Veelgestelde vragen",
-    "title": "Wij beantwoorden uw vragen",
-    "items": [
-      {
-        "q": "Wat kost de bouw van een padelbaan?",
-        "a": "De definitieve prijs hangt af van het model, het terrein, de toegang en de afwerking. Wij geven die u schriftelijk en vrijblijvend na het gratis technische bezoek."
-      },
-      {
-        "q": "Hoe lang duurt de bouw?",
-        "a": "Tussen 4 en 8 weken vanaf de start, afhankelijk van fundering en model. De termijn wordt contractueel vastgelegd."
-      },
-      {
-        "q": "Wat omvat sleutelklaar?",
-        "a": "Alles: grondwerk, vloerplaat, structuur, gehard glas, gras, LED-verlichting en vergunningen. Wij leveren de baan speelklaar op."
-      },
-      {
-        "q": "Werken jullie buiten Spanje?",
-        "a": "Ja. Wij bouwen in Frankrijk, Duitsland en België met hetzelfde eigen team en dezelfde garantie als in Spanje."
-      },
-      {
-        "q": "Welke garantie bieden jullie?",
-        "a": "10 jaar op papier op structuur en bouwwerk, plus onderhoudsservice na oplevering."
-      },
-      {
-        "q": "Renoveren jullie bestaande banen?",
-        "a": "Ja: vervanging van gras, glas, netten en verlichting, en ombouw van tennisbanen naar padel of pickleball."
-      }
-    ]
-  },
-  "cta": {
-    "eyebrow": "Gratis offerte",
-    "title": "Praten we over uw project?",
-    "sub": "Gratis en vrijblijvende offerte binnen 48 uur. Zonder kleine lettertjes.",
-    "nameLabel": "Naam",
-    "namePh": "Uw naam",
-    "phoneLabel": "Telefoon",
-    "emailLabel": "E-mail",
-    "emailPh": "uw@email.com",
-    "typeLabel": "Type project",
-    "typeOptions": [
-      "Padelbaan",
-      "Panoramische padelbaan",
-      "Pickleball",
-      "Overkapping / omheining",
-      "Renovatie",
-      "Anders"
-    ]
-  },
   "footer": {
-    "tagline": "Bouw van padel- en pickleballbanen in Spanje, Frankrijk, Duitsland en België",
+    "tagline": "Bouw van padel- en pickleballterreinen in Spanje, Frankrijk, Duitsland en België.",
     "navTitle": "Navigatie",
     "contactTitle": "Contact",
-    "responseNote": "WhatsApp · reactie < 1 u op werkdagen",
-    "hours": "Ma–Vr · 8:00–18:00",
-    "zonesTitle": "Servicegebieden",
+    "hours": "Ma–vr · 8–18 u",
+    "zonesTitle": "Werkgebied",
     "zones": [
       "Regio Valencia",
       "Rest van Spanje",
@@ -307,443 +72,524 @@
       "Duitsland",
       "België"
     ],
-    "badgeWarranty": "10 jaar garantie",
-    "badgeYears": "17+ jaar ervaring",
-    "legal": "© 2026 Pavimentos Albufera · <privacidad>Privacybeleid</privacidad> · Juridische kennisgeving · <cookies>Cookies</cookies>"
+    "badgeWarranty": "{years} jaar garantie",
+    "badgeYears": "{years} jaar ervaring",
+    "legal": "© 2026 Pavimentos Albufera · <privacidad>Privacybeleid</privacidad> · <cookies>Cookies</cookies>",
+    "taglineLanding": "Bouw van padel- en pickleballterreinen, sleutel-op-de-deur.",
+    "city": "Sollana (Valencia), Spanje",
+    "whatsapp": "WhatsApp",
+    "responseTime": ""
   },
   "bar": {
     "whatsapp": "WhatsApp",
     "call": "Bellen"
   },
   "padel": {
+    "waMessage": "Hola, quiero un presupuesto para una pista de pádel.",
     "hero": {
-      "eyebrow": "Sleutelklaar · ES · FR · DE · BE",
-      "h1": "Bouw van padelbanen",
-      "sub": "Standaard, panoramisch of wedstrijd. Vaste offerte en 10 jaar garantie."
+      "eyebrow": "Pistas de pádel",
+      "h1": "Pistas de pádel llave en mano",
+      "sub": "Tres modelos, una misma base: nuestra propia solera de hormigón armado de 15 cm como mínimo."
     },
     "models": {
-      "eyebrow": "Modellen",
-      "title": "Kies uw baan",
-      "idealFor": "Ideaal voor",
-      "tabs": [
-        "Standaard",
-        "Panoramisch",
-        "Wedstrijd"
-      ],
+      "eyebrow": "Nuestros modelos",
+      "title": "Tres modelos de pista",
+      "intro": "Todos entregados llave en mano: movimiento de tierras, solera, estructura, cristal, césped, iluminación y documentación para la licencia.",
+      "cta": "Pedir este modelo",
       "items": [
         {
-          "name": "Standaardbaan",
-          "cta": "Offerte standaardbaan",
-          "desc": "De referentie-reglementaire baan: robuust, rendabel en gebouwd voor intensief gebruik in clubs en VvE's.",
-          "specs": {
-            "afmetingen": "20 × 10 m (reglementair)",
-            "structuur": "Gegalvaniseerd gelakt staal",
-            "glas": "Gehard 10 mm",
-            "gras": "Monofilament 12 mm",
-            "verlichting": "8 × 200 W LED-schijnwerpers"
-          },
-          "ideal": [
-            "Club",
-            "VvE"
+          "name": "Estándar",
+          "wa": "Hola, quiero un presupuesto para una pista de pádel – modelo Estándar.",
+          "specs": [
+            {
+              "label": "Estructura",
+              "value": "Acero galvanizado lacado"
+            },
+            {
+              "label": "Cristal",
+              "value": "Templado 10 mm"
+            },
+            {
+              "label": "Dimensiones",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Césped",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": "LED"
+            }
           ]
         },
         {
-          "name": "Panoramische baan",
-          "cta": "Offerte panoramische baan",
-          "desc": "Zelfdragend glas zonder tussenpalen: volledig zicht en de uitstraling van een premium-installatie.",
-          "specs": {
-            "afmetingen": "20 × 10 m (reglementair)",
-            "structuur": "Versterkte hoekpalen",
-            "glas": "12 mm zelfdragend gehard",
-            "gras": "Monofilament 12 mm",
-            "verlichting": "8 × 200 W LED-schijnwerpers"
-          },
-          "ideal": [
-            "Premium-club",
-            "Ontwikkelaar",
-            "Particulier"
+          "name": "Panorámica",
+          "wa": "Hola, quiero un presupuesto para una pista de pádel – modelo Panorámica.",
+          "specs": [
+            {
+              "label": "Estructura",
+              "value": "Acero galvanizado lacado"
+            },
+            {
+              "label": "Cristal",
+              "value": "Autoportante 12 mm"
+            },
+            {
+              "label": "Postes",
+              "value": "Sin postes intermedios"
+            },
+            {
+              "label": "Dimensiones",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Iluminación",
+              "value": "LED"
+            }
           ]
         },
         {
-          "name": "Wedstrijdbaan",
-          "cta": "Offerte wedstrijdbaan",
-          "desc": "Toernooiklaar: verlichting op bondsniveau, wedstrijdgras en ruimte voor tribune en verslaggeving.",
-          "specs": {
-            "afmetingen": "20 × 10 m + technische rand",
-            "structuur": "Versterkt panoramisch",
-            "glas": "12 mm zelfdragend gehard",
-            "gras": "Goedgekeurde wedstrijdvezel",
-            "verlichting": "LED ≥ 500 lx gelijkmatig"
-          },
-          "ideal": [
-            "Club",
-            "Bond",
-            "Gemeente"
+          "name": "Competición",
+          "wa": "Hola, quiero un presupuesto para una pista de pádel – modelo Competición.",
+          "specs": [
+            {
+              "label": "Estructura",
+              "value": "Panorámica reforzada"
+            },
+            {
+              "label": "Cristal",
+              "value": "Autoportante 12 mm"
+            },
+            {
+              "label": "Césped",
+              "value": "Homologado"
+            },
+            {
+              "label": "Iluminación",
+              "value": "LED ≥ 500 lx"
+            },
+            {
+              "label": "Dimensiones",
+              "value": "20 × 10 m"
+            }
           ]
         }
       ]
     },
     "compare": {
-      "eyebrow": "Vergelijking",
-      "title": "De 3 modellen naast elkaar"
+      "eyebrow": "Comparativa",
+      "title": "¿Qué modelo es para ti?",
+      "unknown": "A concretar en el presupuesto",
+      "headers": [
+        "Criterio",
+        "Estándar",
+        "Panorámica",
+        "Competición"
+      ],
+      "rows": [
+        {
+          "label": "Cristal",
+          "values": [
+            "Templado 10 mm",
+            "Autoportante 12 mm",
+            "Autoportante 12 mm"
+          ]
+        },
+        {
+          "label": "Postes intermedios",
+          "values": [
+            "",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "label": "Césped",
+          "values": [
+            "",
+            "",
+            "Homologado"
+          ]
+        },
+        {
+          "label": "Iluminación",
+          "values": [
+            "LED",
+            "LED",
+            "LED ≥ 500 lx"
+          ]
+        },
+        {
+          "label": "Solera de hormigón armado",
+          "values": [
+            "≥ 15 cm",
+            "≥ 15 cm",
+            "≥ 15 cm"
+          ]
+        },
+        {
+          "label": "Ideal para",
+          "values": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
     },
     "materials": {
-      "eyebrow": "Materialen en kwaliteit",
-      "title": "Wat het 20 jaar laat meegaan",
+      "eyebrow": "Materiales",
+      "title": "Lo que hace una buena pista",
       "items": [
         {
-          "t": "Gras",
-          "d": "Wedstrijdvezel met drainerende basis en gekalibreerd silicazand."
+          "title": "Solera de hormigón armado",
+          "desc": "≥ 15 cm, mallazo, hormigonada por nuestro equipo."
         },
         {
-          "t": "Gehard glas",
-          "d": "10–12 mm gecertificeerd, veiligheidsverankeringen en gepolijste randen."
+          "title": "Césped artificial",
+          "desc": "Colocado y unido sobre la solera, lastrado con arena de sílice."
         },
         {
-          "t": "Structuur",
-          "d": "Thermisch verzinkt en ovengelakt staal. Geen roest, geen onderhoud."
+          "title": "Líneas",
+          "desc": "Trazadas sobre el césped según las cotas de la pista."
         },
         {
-          "t": "LED-verlichting",
-          "d": "Zuinige schijnwerpers met verblindingsvrije optiek."
+          "title": "Cristal templado",
+          "desc": "10 mm, o 12 mm autoportante según el modelo."
         }
       ]
     },
     "cover": {
-      "eyebrow": "Overkappingen en omheiningen",
-      "title": "Speel 365 dagen per jaar",
-      "desc": "Wij overkappen nieuwe of bestaande banen met maatwerkconstructies: spandoek, paneel of volledige omheining. Ook op banen die wij niet bouwden.",
-      "cta": "Offerte overkapping"
+      "eyebrow": "Cubiertas",
+      "title": "Juega todo el año",
+      "desc": "También cubrimos pistas. Una cubierta suele necesitar licencia de obra: preparamos la documentación técnica.",
+      "cta": "Hablar de una cubierta",
+      "wa": "Hola, quiero un presupuesto para una pista de pádel cubierta."
     },
     "faq": {
-      "eyebrow": "Veelgestelde vragen",
-      "title": "Vragen over padelbanen",
       "items": [
         {
-          "q": "Standaard of panoramisch: wat past bij mij?",
-          "a": "Voor rendement en intensief gebruik standaard. Als uw installatie op uitstraling concurreert, verdient panoramisch zich terug. We berekenen het bij het gratis bezoek."
+          "q": "¿Cuánto cuesta una pista de pádel?",
+          "a": "Depende del suelo, del acceso, del modelo y de las opciones. Tras la visita gratuita recibes un presupuesto por escrito a precio cerrado, con todo el llave en mano incluido."
         },
         {
-          "q": "Hoeveel ruimte heb ik nodig?",
-          "a": "De baan is 20 × 10 m; we adviseren een minimumkavel van 22 × 12 m voor circulatie en fundering."
+          "q": "¿Cuánto dura la obra?",
+          "a": "Hay que contar el plazo de la licencia y después la obra. El calendario figura en tu presupuesto."
         },
         {
-          "q": "Heb ik een vergunning nodig?",
-          "a": "Meestal wel. We stellen het technisch dossier en de documenten voor uw gemeente op als onderdeel van sleutelklaar."
+          "q": "¿Qué incluye el llave en mano?",
+          "a": "Movimiento de tierras, solera de hormigón armado, drenaje, estructura de acero, cristal templado, césped artificial, transporte, montaje y documentación técnica para la licencia. La iluminación LED se añade si la quieres."
         },
         {
-          "q": "Welk onderhoud vraagt het gras?",
-          "a": "Borstelen en herverdelen van zand 1–2 keer per jaar. Aangeboden als nazorgservice met de garantie."
+          "q": "¿Hace falta licencia?",
+          "a": "Casi siempre: según el municipio y el proyecto (pista cubierta o no), una comunicación previa o una licencia de obra. Preparamos la documentación técnica."
         },
         {
-          "q": "Kunt u een bestaande baan overkappen?",
-          "a": "Ja. We plaatsen overkappingen en omheiningen op reeds gebouwde banen, ook die van anderen."
+          "q": "¿Y el ruido para los vecinos?",
+          "a": "Es la primera fuente de conflicto en torno a una pista de pádel. Antes del presupuesto estudiamos la implantación, la orientación y la distancia a las viviendas."
+        },
+        {
+          "q": "¿Qué garantías me dais?",
+          "a": "Precio cerrado por escrito y nuestro propio equipo en la obra."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Gratis offerte",
-      "title": "Welke baan past bij uw project?",
-      "sub": "We vertellen het u gratis na een technisch bezoek. Vaste offerte binnen 48 uur."
+      "title": "¿Qué modelo para tu pista?",
+      "sub": "Envíanos el municipio y una foto del terreno, o llámanos."
     }
   },
   "pickleball": {
+    "waMessage": "Hola, quiero un presupuesto para una pista de pickleball.",
     "hero": {
-      "eyebrow": "Sleutelklaar · ES · FR · DE · BE",
-      "h1": "Bouw van pickleballbanen",
-      "sub": "Standaard, volledige omheining of multibaan. Vaste offerte en 10 jaar garantie."
+      "eyebrow": "Pistas de pickleball",
+      "h1": "Pistas de pickleball llave en mano",
+      "sub": "El pickleball se juega en una pista más pequeña que la de pádel. La base es la misma: nuestra solera de hormigón."
     },
     "models": {
-      "eyebrow": "Modellen",
-      "title": "Kies uw baan",
-      "idealFor": "Ideaal voor",
-      "tabs": [
-        "Standaard",
-        "Omheining",
-        "Multibaan"
-      ],
+      "eyebrow": "Nuestras fórmulas",
+      "title": "Tres formas de construir",
+      "intro": "Estudiamos cada proyecto en la visita gratuita.",
+      "cta": "Pedir esta fórmula",
       "items": [
         {
-          "name": "Standaardbaan",
-          "cta": "Offerte standaardbaan",
-          "desc": "De reglementaire pickleballbaan: acryloppervlak met hoge grip op een gewapend betonplaat.",
-          "specs": {
-            "afmetingen": "13,4 × 6,1 m (reglementair)",
-            "oppervlak": "Meerlaags antislip-acryl",
-            "basis": "Gewapende betonplaat",
-            "net": "Aluminium met spanner",
-            "verlichting": "4 × 200 W LED-schijnwerpers"
-          },
-          "ideal": [
-            "Club",
-            "VvE"
+          "name": "Pista individual",
+          "wa": "Hola, quiero un presupuesto para una pista de pickleball.",
+          "specs": [
+            {
+              "label": "Dimensiones",
+              "value": "13,41 × 6,10 m"
+            },
+            {
+              "label": "Base",
+              "value": "Solera de hormigón armado"
+            },
+            {
+              "label": "Pavimento",
+              "value": ""
+            },
+            {
+              "label": "Cerramiento",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Volledige omheining",
-          "cta": "Offerte volledige omheining",
-          "desc": "Baan met omheining van 3 m: de bal altijd in het spel en de omgeving beschermd.",
-          "specs": {
-            "afmetingen": "Kavel min. 15,2 × 9,1 m",
-            "oppervlak": "Meerlaags antislip-acryl",
-            "omheining": "Gegalvaniseerd gaas van 3 m",
-            "toegang": "Poort + rustzone",
-            "verlichting": "4 × 200 W LED-schijnwerpers"
-          },
-          "ideal": [
-            "VvE",
-            "Hotel / resort"
+          "name": "Varias pistas",
+          "wa": "Hola, quiero un presupuesto para varias pistas de pickleball.",
+          "specs": [
+            {
+              "label": "Dimensiones",
+              "value": "13,41 × 6,10 m por pista"
+            },
+            {
+              "label": "Base",
+              "value": "Solera de hormigón armado"
+            },
+            {
+              "label": "Pavimento",
+              "value": ""
+            },
+            {
+              "label": "Cerramiento",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Multibaan-complex",
-          "cta": "Offerte multibaan-complex",
-          "desc": "Twee of meer banen die fundering, verlichting en toegang delen: lagere kosten per baan en eenvoudiger beheer.",
-          "specs": {
-            "afmetingen": "Modulair · 2+ banen",
-            "oppervlak": "Meerlaags antislip-acryl",
-            "omheining": "Gedeelde omheining",
-            "extras": "Tribune en gemeenschappelijke zone optioneel",
-            "verlichting": "Lichtplan op maat"
-          },
-          "ideal": [
-            "Club",
-            "Gemeente",
-            "Ontwikkelaar"
+          "name": "Pádel + pickleball",
+          "wa": "Hola, quiero un presupuesto para pistas de pádel y de pickleball.",
+          "specs": [
+            {
+              "label": "Composición",
+              "value": "Pistas de pádel y de pickleball"
+            },
+            {
+              "label": "Base",
+              "value": "Solera de hormigón armado"
+            },
+            {
+              "label": "Pavimento",
+              "value": ""
+            },
+            {
+              "label": "Cerramiento",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": ""
+            }
           ]
         }
       ]
     },
     "compare": {
-      "eyebrow": "Vergelijking",
-      "title": "De 3 modellen naast elkaar"
-    },
-    "materials": {
-      "eyebrow": "Materialen en kwaliteit",
-      "title": "Wat het 20 jaar laat meegaan",
-      "items": [
+      "eyebrow": "Comparativa",
+      "title": "¿Pickleball o pádel?",
+      "unknown": "A concretar en el presupuesto",
+      "headers": [
+        "Criterio",
+        "Pickleball",
+        "Pádel"
+      ],
+      "rows": [
         {
-          "t": "Acrylverharding",
-          "d": "Gedempt meerlaags systeem op beton: grip en gewrichtscomfort."
+          "label": "Dimensiones de juego",
+          "values": [
+            "13,41 × 6,10 m",
+            "20 × 10 m"
+          ]
         },
         {
-          "t": "Speellijnen",
-          "d": "Polyurethaanverf met hoge zichtbaarheid, reglementaire maten."
+          "label": "Paredes de cristal",
+          "values": [
+            "No",
+            "Sí"
+          ]
         },
         {
-          "t": "Omheining",
-          "d": "Gegalvaniseerd gaas met kunststof coating van 3 m met geïntegreerde poorten."
+          "label": "Base",
+          "values": [
+            "Solera de hormigón armado",
+            "Solera de hormigón armado ≥ 15 cm"
+          ]
         },
         {
-          "t": "LED-verlichting",
-          "d": "Zuinige schijnwerpers met verblindingsvrije optiek."
+          "label": "Pavimento",
+          "values": [
+            "",
+            "Césped artificial + arena"
+          ]
         }
       ]
     },
-    "cover": {
-      "eyebrow": "Overkappingen en omheiningen",
-      "title": "Speel 365 dagen per jaar",
-      "desc": "Wij overkappen nieuwe of bestaande banen met maatwerkconstructies: spandoek, paneel of volledige omheining.",
-      "cta": "Offerte overkapping"
-    },
-    "faq": {
-      "eyebrow": "Veelgestelde vragen",
-      "title": "Vragen over pickleballbanen",
+    "materials": {
+      "eyebrow": "Materiales",
+      "title": "Lo que hace una buena pista",
       "items": [
         {
-          "q": "Hoeveel ruimte heeft een pickleballbaan nodig?",
-          "a": "De baan is 13,4 × 6,1 m; met veiligheidszones adviseren we 15,2 × 9,1 m. Hij past in de helft van de ruimte van een padelbaan."
+          "title": "Superficie de juego",
+          "desc": ""
         },
         {
-          "q": "Kan ik een tennisbaan ombouwen?",
-          "a": "Ja: op een tennisbaan passen tot 4 pickleballbanen. Ombouw is sneller en goedkoper dan nieuwbouw."
+          "title": "Solera de hormigón armado",
+          "desc": "Hormigonada por nuestro equipo."
         },
         {
-          "q": "Welk oppervlak is het beste?",
-          "a": "Meerlaags acryl op beton: de internationale standaard, draineert goed en houdt jarenlang een gelijkmatige stuit."
+          "title": "Líneas",
+          "desc": "Trazadas según las cotas oficiales."
         },
         {
-          "q": "Kun je 's avonds spelen?",
-          "a": "Ja. Met 4 LED-schijnwerpers per baan bereik je avondspeelniveau zonder de omgeving te verblinden."
+          "title": "Cerramiento",
+          "desc": ""
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "¿Cuánto cuesta una pista de pickleball?",
+          "a": "Depende del suelo, del acceso y del número de pistas. Presupuesto por escrito a precio cerrado tras la visita gratuita."
         },
         {
-          "q": "Kunt u de baan overkappen?",
-          "a": "Ja. Wij plaatsen overkappingen en omheiningen op nieuwe of bestaande banen."
+          "q": "¿Se puede poner pickleball junto al pádel?",
+          "a": "Sí. Estudiamos la implantación de las dos en la visita."
+        },
+        {
+          "q": "¿Hace falta licencia?",
+          "a": "Depende del municipio y del proyecto. Preparamos la documentación técnica."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Gratis offerte",
-      "title": "Welke baan past bij uw project?",
-      "sub": "We vertellen het u gratis na een technisch bezoek. Vaste offerte binnen 48 uur."
+      "title": "¿Un proyecto de pickleball?",
+      "sub": "Envíanos el municipio y una foto del terreno, o llámanos."
     }
   },
   "about": {
     "hero": {
-      "eyebrow": "Wie we zijn",
-      "h1": "17 jaar bouwen waar gespeeld wordt",
-      "sub": "Een eigen team voor sportbouw. Zonder tussenpersonen, zonder geketende onderaannemers."
+      "eyebrow": "Quiénes somos",
+      "h1": "Del hormigón al pádel",
+      "sub": "La línea deportiva de Pavimentos Albufera S.L., en Sollana (Valencia)."
     },
     "story": {
-      "eyebrow": "Ons verhaal",
-      "title": "Van een lokale werkplaats naar 4 landen",
-      "lead": "We begonnen met het bekleden van banen in de regio Valencia. Vandaag bouwen we padel, pickleball en overkappingen in heel Spanje en in Frankrijk, Duitsland en België, met hetzelfde team en dezelfde werkwijze: direct en met het woord vooraan.",
-      "stats": [
-        "jaar ervaring",
-        "opgeleverde projecten",
-        "landen in Europa",
-        "mensen in het team"
-      ]
+      "eyebrow": "Nuestra historia",
+      "title": "Una empresa de hormigón que construye pistas",
+      "p1": "Pádel & Pickleball Albufera es la línea deportiva de Pavimentos Albufera S.L., empresa de pavimentos de hormigón con sede en Sollana, cerca de Valencia.",
+      "p2": "Una pista de pádel se apoya en una solera. Es la parte que mejor conocemos, y la hormigonamos nosotros, con nuestro propio equipo.",
+      "caption": "Dos miembros de nuestro equipo junto a nuestra furgoneta.",
+      "teamNames": ""
     },
-    "milestones": {
-      "eyebrow": "Ons traject",
-      "title": "De mijlpalen die ons hier brachten",
-      "items": [
-        {
-          "y": "2009",
-          "t": "We starten met het bekleden van sportbanen in de regio Valencia."
-        },
-        {
-          "y": "2014",
-          "t": "We stappen over naar sleutelklare bouw van padelbanen."
-        },
-        {
-          "y": "2018",
-          "t": "Eerste projecten buiten Spanje: we beginnen in Frankrijk."
-        },
-        {
-          "y": "2022",
-          "t": "We voegen pickleball en overkappingen toe aan ons aanbod."
-        },
-        {
-          "y": "2025",
-          "t": "We passeren 120 projecten en breiden uit naar Duitsland en België."
-        }
-      ]
+    "stats": {
+      "years": "años de experiencia",
+      "projects": "proyectos entregados",
+      "team": "personas",
+      "countries": "países"
     },
-    "values": {
-      "eyebrow": "Zo werken wij",
-      "title": "Vier dingen waarover we niet onderhandelen",
-      "items": [
-        {
-          "t": "Eigen team",
-          "d": "We staan zelf op elke werf. Geen onderaannemersketens die verantwoordelijkheid verdunnen."
-        },
-        {
-          "t": "Woord gehouden",
-          "d": "Vaste offerte en termijn op papier. Wat we zeggen, tekenen we."
-        },
-        {
-          "t": "Direct contact",
-          "d": "Eén aanspreekpunt van begin tot eind, welke taal u ook spreekt."
-        },
-        {
-          "t": "Langdurige relatie",
-          "d": "De meeste klanten komen terug of bevelen ons aan. Dat is onze beste verkoper."
-        }
-      ]
+    "commitments": {
+      "eyebrow": "Nuestros compromisos",
+      "title": "Lo que no cambia nunca"
     },
-    "team": {
-      "eyebrow": "Het team",
-      "title": "De mensen die uw werf betreden",
-      "note": "Echte namen, functies en foto's — nog aan te leveren."
-    },
-    "coverage": {
-      "eyebrow": "Waar we werken",
-      "title": "Spanje, Frankrijk, Duitsland en België"
-    },
-    "certs": {
-      "eyebrow": "Garanties en certificeringen",
-      "title": "Onderbouwing die u kunt controleren",
-      "note": "Logo's van certificeringen, verzekeringen en homologaties — nog aan te leveren."
-    },
-    "cta": {
-      "eyebrow": "We praten van mens tot mens",
-      "title": "Leer ons kennen met een bezoek",
-      "sub": "Kom een afgewerkte baan bekijken of wij bezoeken u. Gratis en vrijblijvend."
+    "company": {
+      "label": "Datos de la empresa",
+      "legalName": "Razón social",
+      "cif": "CIF",
+      "seat": "Sede",
+      "seatValue": "Sollana (Valencia), España",
+      "address": "Dirección completa",
+      "brands": "Marcas"
     }
   },
   "contact": {
-    "header": {
-      "eyebrow": "Contact",
-      "title": "Vraag uw gratis offerte aan",
-      "sub": "We reageren binnen 24 werkuren — meestal veel sneller.",
-      "quickWrite": "Schrijf ons",
-      "quickCall": "Bel ons"
+    "meta": {
+      "title": "Pide tu presupuesto",
+      "description": "Escríbenos por WhatsApp o llámanos. Cuéntanos tu proyecto de pista de pádel o pickleball y te preparamos el presupuesto."
     },
-    "form": {
-      "stepOf": "Stap {n} van 3",
-      "step1Title": "Welk project heeft u voor ogen?",
-      "step1Sub": "Kies wat het beste past. We verfijnen het later.",
-      "step2Title": "Waar en voor wanneer?",
-      "step2Sub": "Dit helpt ons verplaatsing en termijnen in te schatten.",
-      "step3Title": "Hoe nemen we contact op?",
-      "step3Sub": "Net genoeg om u de offerte te sturen.",
-      "options": [
+    "eyebrow": "Contacto",
+    "title": "Hablemos de tu pista",
+    "cards": {
+      "whatsappSub": "La vía más rápida.",
+      "phone": "Teléfono",
+      "phoneHours": "L–V 8:00–18:00",
+      "email": "Email",
+      "address": "Dirección",
+      "addressValue": "Sollana (Valencia), España"
+    },
+    "prep": {
+      "eyebrow": "En 3 preguntas",
+      "title": "Prepara tu mensaje",
+      "q1": "Tipo de proyecto",
+      "q2": "Lugar y terreno",
+      "q3": "¿Cuándo?",
+      "projects": [
         {
-          "t": "Padelbaan",
-          "d": "Standaard, panoramisch of wedstrijd"
+          "label": "Pista de pádel",
+          "msg": "una pista de pádel"
         },
         {
-          "t": "Pickleballbaan",
-          "d": "Standaard, omheining of multibaan"
+          "label": "Pickleball",
+          "msg": "una pista de pickleball"
         },
         {
-          "t": "Overkapping / omheining",
-          "d": "Op een nieuwe of bestaande baan"
+          "label": "Cubierta",
+          "msg": "una cubierta para pista"
         },
         {
-          "t": "Renovatie / ombouw",
-          "d": "Gras, glas, of tennis naar padel"
-        },
-        {
-          "t": "Anders / nog niet duidelijk",
-          "d": "We adviseren u bij het bezoek"
+          "label": "Reforma",
+          "msg": "la reforma de una pista"
         }
       ],
-      "locLabel": "Plaats en land",
-      "locPh": "Bijv. Antwerpen, België",
-      "whenLabel": "Voor wanneer?",
-      "whenOptions": [
-        "Zo snel mogelijk",
-        "Over 1–3 maanden",
-        "Over 3–6 maanden",
-        "Ik oriënteer me alleen"
+      "town": "Municipio",
+      "land": "Terreno disponible",
+      "landPh": "ej. 25 × 15 m, llano, acceso para camión",
+      "when": [
+        {
+          "label": "En 3 meses",
+          "msg": "en 3 meses"
+        },
+        {
+          "label": "En 6 meses",
+          "msg": "en 6 meses"
+        },
+        {
+          "label": "Más adelante",
+          "msg": "más adelante"
+        },
+        {
+          "label": "No lo sé",
+          "msg": "aún no lo sé"
+        }
       ],
-      "msgLabel": "Vertel ons meer (optioneel)",
-      "msgPh": "Beschikbaar oppervlak, aantal banen, of u al een vloerplaat heeft…",
-      "nameLabel": "Naam",
-      "namePh": "Uw naam",
-      "phoneLabel": "Telefoon / WhatsApp",
-      "emailLabel": "E-mail (optioneel)",
-      "summaryProject": "Project",
-      "summaryResponse": "Reactie",
-      "responseValue": "< 24 werkuren",
-      "continue": "Doorgaan",
-      "backAria": "Terug naar de vorige stap"
-    },
-    "info": {
-      "eyebrow": "Andere manieren",
-      "title": "Contactgegevens",
-      "phone": "Telefoon",
-      "phoneNote": "Ma–Vr 8:00–18:00",
-      "whatsapp": "WhatsApp",
-      "whatsappNote": "Direct chatten · reactie < 1 werkuur",
-      "email": "E-mail",
-      "where": "Waar we zijn",
-      "coverageNote": "Dekking: Spanje · Frankrijk · Duitsland · België"
+      "introGeneric": "Hola, quiero un presupuesto.",
+      "intro": "Hola, quiero un presupuesto para {project}.",
+      "lineTown": "Lugar: {value}.",
+      "lineLand": "Terreno: {value}.",
+      "lineWhen": "Plazo: {value}.",
+      "preview": "Tu mensaje de WhatsApp",
+      "send": "Enviar por WhatsApp",
+      "note": "No se envía nada desde esta web: WhatsApp se abre con tu mensaje y lo revisas antes de enviarlo."
     }
   },
   "configurator": {
     "meta": {
-      "title": "Configura tu pista de pádel en 3D | Pádel Albufera",
+      "title": "Configura tu pista de pádel en 3D | Pádel & Pickleball Albufera",
       "description": "Diseña tu pista de pádel en 3D —versión, cristal, césped, color y luz— y recibe el presupuesto por WhatsApp. Obra completa con solera de hormigón armado, hecha en Valencia."
     },
     "hero": {
       "eyebrow": "Configurador 3D",
       "h1": "Tu pista de pádel, <em>en tu jardín</em>",
       "sub": "Móntala pieza a pieza, gírala en 3D y mándanos por WhatsApp exactamente la que quieres. Sin formularios.",
-      "solera": "Construimos la obra completa, empezando por la solera de hormigón armado sobre la que se monta la pista. Ahí se juega que no se descuadre."
+      "solera": "Construimos la obra completa, empezando por la solera de hormigón armado sobre la que se monta la pista. De ella depende que la pista no se descuadre."
     },
     "rotulo": "TU CLUB",
     "visor": {
@@ -773,11 +619,11 @@
           },
           "semipanoramica": {
             "name": "Semipanorámica",
-            "desc": "Fondos sin pilares intermedios, con esquineros de acero. El equilibrio más vendido."
+            "desc": "Fondos sin pilares intermedios, con esquineros de acero. El equilibrio entre visibilidad y rigidez."
           },
           "fullpanoramica": {
             "name": "Full panorámica",
-            "desc": "Fondos, esquinas y retornos diáfanos. Visión 360º, sin interrupciones."
+            "desc": "Fondos, esquinas y retornos diáfanos. Visión 360°, sin interrupciones."
           }
         }
       },
@@ -797,7 +643,7 @@
       },
       "entorno": {
         "title": "Dónde va",
-        "help": "En cubierta e interior hace falta 6 m de altura libre; con 7 m el globo no toca techo.",
+        "help": "En cubierta e interior hacen falta 6 m de altura libre; con 7 m el globo no toca techo.",
         "options": {
           "exterior": {
             "name": "Exterior",
@@ -815,7 +661,7 @@
       },
       "cespedColor": {
         "title": "Color del césped",
-        "help": "Azul, verde, naranja y púrpura son los colores oficiales FIP/FEP. El negro es una elección de diseño.",
+        "help": "Azul, verde, teja y púrpura son los colores más habituales. El negro es una elección de diseño.",
         "options": {
           "verde": {
             "name": "Verde"
@@ -1001,7 +847,8 @@
       "titulo": "Esta es tu pista",
       "sub": "Te abrimos WhatsApp con toda la configuración escrita. Puedes editar el mensaje antes de enviarlo.",
       "whatsapp": "Pedir presupuesto",
-      "telefono": "Llamar"
+      "telefono": "Llamar",
+      "note": "Sin precios online: presupuesto por escrito tras la visita gratuita."
     },
     "barra": {
       "whatsapp": "WhatsApp",
@@ -1022,112 +869,99 @@
         "licencia": "¿Necesito licencia de obra?",
         "ruido": "¿Cuánto ruido hace y qué distancia dejo al vecino?",
         "espacio": "¿Cuánto espacio necesito de verdad?",
-        "plazo": "¿Cuánto se tarda desde que firmo?",
         "mantenimiento": "¿Qué mantenimiento tiene al año?"
       },
       "a": {
         "licencia": "En la mayoría de municipios una pista descubierta va con licencia de obra menor; una cubierta suele exigir obra mayor. Te decimos qué necesitas en tu ayuntamiento y preparamos la documentación técnica.",
-        "ruido": "El pádel hace ruido de pelota y voces, sobre todo de noche. Se recomienda dejar unos 3 m a los linderos y orientar los fondos hacia tu parcela; en casos sensibles montamos cerramientos y horarios que reducen molestias.",
+        "ruido": "El pádel hace ruido de pelota y voces, sobre todo de noche. Se recomienda dejar unos 3 m a los linderos y orientar los fondos hacia tu parcela; en casos sensibles proponemos soluciones (cerramientos, horarios de uso) que reducen las molestias.",
         "espacio": "La pista de dobles ocupa 20 × 10 m, pero hay que contar el perímetro de mantenimiento: en la práctica conviene reservar unos 21 × 11 m. La individual baja a 20 × 6 m.",
-        "plazo": "Desde la firma, una pista estándar suele estar lista en 4 a 6 semanas si el terreno no da sorpresas. La solera necesita su tiempo de curado: no se acelera sin comprometer la obra.",
-        "mantenimiento": "Poco: cepillado del césped y repaso de la arena de sílice un par de veces al año, y revisión de tornillería y cristales. El resurfacing del césped llega a los 8-10 años según el uso."
+        "mantenimiento": "Poco: cepillado del césped y repaso de la arena de sílice un par de veces al año, y revisión de tornillería y cristales. La sustitución del césped llega tras varios años, según el uso."
       }
+    },
+    "helpCta": {
+      "title": "¿Te ayudamos a elegir?",
+      "sub": "Envíanos una foto del terreno y te aconsejamos el modelo."
     }
   },
   "construction": {
     "meta": {
-      "title": "Cómo se construye una pista de pádel | Pádel Albufera",
+      "title": "Cómo se construye una pista de pádel | Pádel & Pickleball Albufera",
       "description": "Del movimiento de tierras a la primera pelota: las 6 fases de obra de una pista de pádel, con los espesores, medidas y materiales reales que usamos."
     },
     "hero": {
       "eyebrow": "Cómo se construye",
-      "h1": "Del terreno a la primera pelota",
-      "sub": "Seis fases de obra, ejecutadas por nuestro equipo. Esto es lo que pasa bajo la pista y por qué importa más de lo que parece."
+      "h1": "Cómo se construye una pista de pádel",
+      "sub": "Seis fases, todas hechas por nuestro propio equipo. Fotos reales de nuestras obras."
     },
-    "solera": {
-      "titulo": "Todo se juega en la solera",
-      "texto": "Una pista de pádel es un kit de acero y vidrio montado sobre una losa de hormigón. El kit lo vende cualquiera; la losa no. Si la solera se asienta de forma desigual, la estructura se descuadra, las puertas dejan de cerrar y el vidrio trabaja a torsión. Venimos del pavimento de hormigón: esa es la parte que mejor sabemos hacer y la que no subcontratamos.",
-      "dato1": "≥ 15 cm de espesor",
-      "dato1d": "Hormigón armado con mallazo electrosoldado.",
-      "dato2": "Pendiente de drenaje",
-      "dato2d": "Calculada para que el agua salga sola y el césped no encharque.",
-      "dato3": "Curado sin prisas",
-      "dato3d": "El hormigón necesita su tiempo. Acelerarlo compromete toda la obra."
+    "phases": {
+      "eyebrow": "Las 6 fases",
+      "title": "Del replanteo a la entrega de llaves",
+      "items": [
+        {
+          "title": "Replanteo y movimiento de tierras",
+          "desc": "Replanteamos la pista sobre el terreno y después excavamos y compactamos la base por tongadas.",
+          "duration": ""
+        },
+        {
+          "title": "Solera de hormigón armado",
+          "desc": "Mallazo, tubos para la iluminación colocados antes de hormigonar, pendiente de drenaje calculada. Espesor ≥ 15 cm. El curado nunca se precipita.",
+          "duration": ""
+        },
+        {
+          "title": "Estructura",
+          "desc": "La estructura de acero galvanizado lacado se monta sobre la solera y se escuadra.",
+          "duration": ""
+        },
+        {
+          "title": "Cristal templado",
+          "desc": "Colocación de los paneles de cristal templado: 10 mm, o 12 mm autoportante en la panorámica.",
+          "duration": ""
+        },
+        {
+          "title": "Césped y arena",
+          "desc": "Colocación y unión del césped artificial, y después lastrado con arena de sílice.",
+          "duration": ""
+        },
+        {
+          "title": "Iluminación, red y entrega",
+          "desc": "Iluminación LED, red y revisión final. Te entregamos la pista lista para jugar.",
+          "duration": ""
+        }
+      ]
     },
-    "fasesTitulo": "Las seis fases",
-    "fases": [
-      {
-        "n": "01",
-        "t": "Replanteo y movimiento de tierras",
-        "d": "Marcamos la pista sobre el terreno y comprobamos orientación, accesos y evacuación de agua. Se excava, se retira la tierra vegetal y se compacta la base con zahorra en tongadas. Un relleno mal compactado es la causa número uno de asientos años después.",
-        "dato": "20 × 10 m de pista, más perímetro de trabajo"
-      },
-      {
-        "n": "02",
-        "t": "Solera de hormigón armado",
-        "d": "Encofrado, mallazo y vertido. Se fratasa a máquina para dejar una superficie plana y regular, con la pendiente prevista para el drenaje. Aquí se dejan también los pasatubos de la iluminación: abrir rozas después es rehacer trabajo.",
-        "dato": "≥ 15 cm con mallazo y pendiente de drenaje"
-      },
-      {
-        "n": "03",
-        "t": "Montaje de la estructura",
-        "d": "Postes, vigas y marcos de acero galvanizado con acabado epoxi en el color RAL elegido. Se aploma y nivela pieza a pieza antes de apretar: el vidrio no perdona una estructura fuera de escuadra.",
-        "dato": "Acero galvanizado + epoxi, color de carta RAL"
-      },
-      {
-        "n": "04",
-        "t": "Vidrio templado",
-        "d": "Paños de 10 o 12 mm con los cantos pulidos, montados sobre soportes con holgura para que el vidrio pueda trabajar. Los fondos llevan 3 m de cristal rematados con malla hasta los 4 m; los laterales van escalonados.",
-        "dato": "10 o 12 mm templado, cantos pulidos"
-      },
-      {
-        "n": "05",
-        "t": "Césped y arena de sílice",
-        "d": "Se extiende el césped, se unen los rollos con junta encolada y se marcan las líneas. Después entra la arena de sílice, cepillada en varias pasadas: es lo que da el bote correcto y sujeta la fibra. Una pista recién sembrada de arena necesita unos días de juego para asentarse.",
-        "dato": "Líneas de 5 cm · saque a 6,95 m de la red"
-      },
-      {
-        "n": "06",
-        "t": "Iluminación, red y entrega",
-        "d": "Montaje de los proyectores LED, tensado de la red y revisión final contigo sobre la pista. Se comprueban alturas, holguras y cierre de puertas antes de dar la obra por terminada.",
-        "dato": "Red de 10 m: 0,88 m en el centro, 0,92 m en los laterales"
-      }
-    ],
-    "galeriaTitulo": "Obra real",
-    "galeriaSub": "Fotos de nuestras propias obras, no de catálogo.",
-    "cierre": {
-      "titulo": "¿Tienes una parcela en mente?",
-      "sub": "Vamos a verla, medimos y te decimos qué se puede hacer. La visita y el estudio no cuestan nada."
+    "cta": {
+      "title": "¿Quieres ver tu pista en obra?",
+      "sub": "Te enviamos fotos de seguimiento cada semana. Hablemos de tu proyecto."
     }
   },
   "consent": {
-    "titulo": "Uso de cookies",
-    "texto": "Usamos cookies propias y de terceros para medir el uso de la web y la eficacia de nuestros anuncios. No se activa ninguna hasta que tú lo decidas.",
-    "verPolitica": "Ver política de cookies",
-    "aceptar": "Aceptar todo",
-    "rechazar": "Rechazar todo",
-    "configurar": "Configurar",
-    "preferencias": "Preferencias de cookies",
-    "retirar": "Retirar mi consentimiento",
+    "titulo": "Cookies",
+    "texto": "We gebruiken cookies om bezoeken en onze campagnes te meten. U kiest: zonder uw toestemming wordt niets geactiveerd.",
+    "verPolitica": "Meer weten",
+    "aceptar": "Aanvaarden",
+    "rechazar": "Weigeren",
+    "configurar": "Aanpassen",
+    "preferencias": "Cookievoorkeuren",
+    "retirar": "Toestemming intrekken",
     "cat": {
       "necesarias": {
-        "nombre": "Necesarias",
-        "desc": "Imprescindibles para que la web funcione y para recordar tu decisión sobre las cookies. No se pueden desactivar."
+        "nombre": "Noodzakelijk",
+        "desc": "Nodig om de site te laten werken en uw cookiekeuze te onthouden. Deze kunnen niet worden uitgeschakeld."
       },
       "analitica": {
-        "nombre": "Analítica",
-        "desc": "Nos dicen qué páginas se visitan y cómo se navega, para mejorar la web. Datos agregados, nunca para identificarte."
+        "nombre": "Statistiek",
+        "desc": "Tonen ons welke pagina's bezocht worden en hoe er genavigeerd wordt, zodat we de site kunnen verbeteren. Geaggregeerde gegevens, nooit om u te identificeren."
       },
       "marketing": {
         "nombre": "Marketing",
-        "desc": "Permiten medir qué anuncios de Google y Meta traen clientes, y no mostrarte los mismos una y otra vez."
+        "desc": "Meten welke advertenties van Google en Meta klanten opleveren, en voorkomen dat u steeds dezelfde ziet."
       }
     },
     "panel": {
-      "titulo": "Preferencias de cookies",
-      "intro": "Elige qué quieres permitir. Puedes cambiarlo cuando quieras desde el pie de página.",
-      "siempreActiva": "Siempre activa",
-      "guardar": "Guardar preferencias"
+      "titulo": "Cookievoorkeuren",
+      "intro": "Kies wat u toestaat. U kunt dit altijd wijzigen onderaan de pagina.",
+      "siempreActiva": "Altijd actief",
+      "guardar": "Voorkeuren opslaan"
     }
   },
   "cookiePolicy": {
@@ -1249,15 +1083,353 @@
     },
     "aviso": "Documento orientativo generado como punto de partida. No es asesoramiento legal: la asesoría de la empresa debe revisarlo y completar los datos identificativos antes de publicar."
   },
-  "lead": {
-    "or": "o cuéntanos tu proyecto",
-    "opcional": "(opcional)",
-    "submit": "Enviar por WhatsApp",
-    "aviso": "Se abrirá WhatsApp con tus datos ya escritos. Podrás revisarlos antes de enviar.",
-    "msgIntro": "Hola, me interesa un presupuesto. Estos son mis datos:"
-  },
   "conversion": {
-    "waDefault": "Hallo, ik wil graag een offerte voor een padelbaan.",
+    "waDefault": "Hallo, ik wil graag een offerte voor een padelterrein.",
     "refLinea": "Ref.: {ref}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Constructora de pistas · ES · FR · DE · BE",
+      "h1": "Construimos tu pista de pádel o pickleball llave en mano",
+      "sub": "Del hormigón a los últimos acabados. La solera armada la hormigonamos nosotros: nada de un kit montado sobre una base subcontratada.",
+      "note": "Te respondemos en español, por WhatsApp o por teléfono.",
+      "badges": [
+        "Visita gratuita",
+        "Precio cerrado por escrito",
+        "Equipo propio"
+      ]
+    },
+    "products": {
+      "eyebrow": "Qué construimos",
+      "title": "Tres servicios, un solo equipo",
+      "items": [
+        {
+          "title": "Pistas de pádel",
+          "desc": "Estándar, panorámica o competición, sobre nuestra propia solera de hormigón armado."
+        },
+        {
+          "title": "Pistas de pickleball",
+          "desc": "Una o varias pistas, solas o junto al pádel."
+        },
+        {
+          "title": "Cubiertas y renovación",
+          "desc": "Cubrir una pista para jugar todo el año, o renovar una pista existente."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Respondemos a tus preguntas",
+      "items": [
+        {
+          "q": "¿Cuánto cuesta una pista de pádel?",
+          "a": "Depende del suelo, del acceso, del modelo y de las opciones. Tras la visita gratuita recibes un presupuesto por escrito a precio cerrado, con todo el llave en mano incluido."
+        },
+        {
+          "q": "¿Cuánto dura la obra?",
+          "a": "Hay que contar el plazo de la licencia y después la obra. El calendario figura en tu presupuesto."
+        },
+        {
+          "q": "¿Qué incluye el llave en mano?",
+          "a": "Movimiento de tierras, solera de hormigón armado, drenaje, estructura de acero, cristal templado, césped artificial, transporte, montaje y documentación técnica para la licencia. La iluminación LED se añade si la quieres."
+        },
+        {
+          "q": "¿Y el ruido para los vecinos?",
+          "a": "Es la primera fuente de conflicto en torno a una pista de pádel. Antes del presupuesto estudiamos la implantación, la orientación y la distancia a las viviendas."
+        },
+        {
+          "q": "¿Qué garantías me dais?",
+          "a": "Precio cerrado por escrito y nuestro propio equipo en la obra."
+        },
+        {
+          "q": "¿Trabajáis fuera de España?",
+          "a": "Sí: en Francia, Alemania y Bélgica. Para Francia, tu interlocutor comercial habla francés."
+        },
+        {
+          "q": "¿Renováis pistas existentes?",
+          "a": "Sí, también hacemos renovación y mantenimiento. Envíanos fotos de tu pista por WhatsApp."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Hablamos de tu proyecto?",
+      "sub": "Envíanos el municipio y una foto del terreno, o llámanos."
+    }
+  },
+  "claimBadges": {
+    "years": "{n} jaar ervaring",
+    "projects": "{n}+ projecten",
+    "warranty": "{n} jaar garantie",
+    "decennale": "Franse tienjarige verzekering (décennale)"
+  },
+  "slab": {
+    "eyebrow": "Ons oorspronkelijke vak",
+    "title": "Alles staat of valt met de betonplaat",
+    "intro": "Een padelterrein is een constructie van staal en glas op een betonplaat. Zakt de plaat ongelijk, dan vervormt de constructie: deuren sluiten slecht en het glas werkt onder torsie. Beton is ons vak. Wij besteden het nooit uit.",
+    "diagramTitle": "Opbouw van de ondergrond",
+    "layers": {
+      "turf": "Kunstgras + kwartszand",
+      "slabValue": "≥ 15 cm",
+      "slab": "Gewapend beton, wapeningsnet",
+      "base": "Fundering, laag per laag verdicht",
+      "ground": "Natuurlijke grond"
+    },
+    "slope": "← berekende helling voor de afwatering →",
+    "photoCaption": "Betonplaat gestort, glas klaar voor montage",
+    "points": [
+      {
+        "value": "≥ 15 cm",
+        "text": "Gewapend beton met wapeningsnet, door ons eigen team gestort."
+      },
+      {
+        "value": "Berekende helling",
+        "text": "De afwatering is berekend, de fundering blijft stabiel."
+      },
+      {
+        "value": "Uitharding",
+        "text": "De constructie komt pas op een uitgeharde plaat."
+      }
+    ]
+  },
+  "buyers": {
+    "eyebrow": "Para quién",
+    "title": "Una pista para cada proyecto",
+    "intro": "Elige tu caso: el mensaje de WhatsApp sale ya redactado.",
+    "cta": "Presupuesto por WhatsApp",
+    "items": [
+      {
+        "icon": "camping",
+        "title": "Campings",
+        "desc": "Una o dos pistas, construidas fuera de temporada, listas para tus clientes.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para un camping."
+      },
+      {
+        "icon": "club",
+        "title": "Clubes e inversores",
+        "desc": "De dos a seis pistas, del movimiento de tierras a la entrega.",
+        "wa": "Hola, quiero un presupuesto para varias pistas de pádel para un club."
+      },
+      {
+        "icon": "tennis",
+        "title": "Clubes de tenis",
+        "desc": "El pádel junto a tus pistas de tenis, sobre una solera hecha para durar.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para nuestro club de tenis."
+      },
+      {
+        "icon": "villa",
+        "title": "Villas y fincas",
+        "desc": "Una pista en tu parcela, implantada teniendo en cuenta a los vecinos.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para mi finca."
+      },
+      {
+        "icon": "hotel",
+        "title": "Hoteles",
+        "desc": "Una actividad más para tus clientes, entregada lista para jugar.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para un hotel."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Onze werkwijze",
+    "title": "4 stappen, van studie tot oplevering",
+    "items": [
+      {
+        "title": "Studie van uw terrein en voorcontrole",
+        "desc": "Grond, toegang, inplanting, oriëntatie en afstand tot de buren.",
+        "duration": ""
+      },
+      {
+        "title": "Vaste offerte en dossier",
+        "desc": "Vaste prijs op papier, en het technische dossier voor uw vergunning.",
+        "duration": ""
+      },
+      {
+        "title": "Bouw door ons eigen team",
+        "desc": "Zonder ketting van onderaannemers. Elke week foto's van de werf.",
+        "duration": ""
+      },
+      {
+        "title": "Oplevering",
+        "desc": "Uw terrein wordt speelklaar opgeleverd.",
+        "duration": ""
+      }
+    ]
+  },
+  "projectsTeaser": {
+    "eyebrow": "Realisaties",
+    "title": "Onze werven, onze foto's"
+  },
+  "garden": {
+    "badge": "Binnenkort beschikbaar",
+    "title": "Uw padelterrein in uw tuin",
+    "text": "Binnenkort: stuur ons een foto van uw tuin en krijg een projectie van uw toekomstige terrein."
+  },
+  "ctaBand": {
+    "eyebrow": "Gratis offerte"
+  },
+  "projectsData": {
+    "parvis": {
+      "tag": "Panoramisch",
+      "title": "Glazen terrein op betonvloer"
+    },
+    "tres": {
+      "tag": "3 terreinen",
+      "title": "Drie terreinen naast elkaar, luchtfoto"
+    },
+    "dos": {
+      "tag": "2 pistas",
+      "title": "Dos pistas junto a un muro"
+    },
+    "urbana": {
+      "tag": "Panorámica",
+      "title": "Pistas panorámicas en ciudad"
+    },
+    "rural": {
+      "tag": "Panoramisch",
+      "title": "Panoramisch terrein op het platteland"
+    },
+    "industrial": {
+      "tag": "Pádel",
+      "title": "Pista en zona industrial"
+    },
+    "cristalJardin": {
+      "tag": "Pádel",
+      "title": "Pista acristalada con árboles al fondo"
+    },
+    "arboleda": {
+      "tag": "Tuin",
+      "title": "Terrein tussen hagen en bomen"
+    },
+    "campo": {
+      "tag": "Pádel",
+      "title": "Pista acristalada en pleno campo"
+    },
+    "pickleball": {
+      "tag": "Pickleball",
+      "title": "Varias pistas de pickleball"
+    },
+    "losa": {
+      "tag": "Werf",
+      "title": "Betonplaat gestort, glas klaar"
+    },
+    "terminada": {
+      "tag": "Oplevering",
+      "title": "Net afgewerkt terrein"
+    }
+  },
+  "promises": {
+    "items": [
+      {
+        "title": "Vaste prijs op papier",
+        "desc": "Wat u tekent, is wat u betaalt."
+      },
+      {
+        "title": "Eigen team",
+        "desc": "Geen ketting van onderaannemers op uw werf."
+      },
+      {
+        "title": "Betonplaat inbegrepen",
+        "desc": "De gewapende betonplaat storten we altijd zelf."
+      },
+      {
+        "title": "Elke week foto's",
+        "desc": "U volgt de werf van op afstand."
+      }
+    ]
+  },
+  "landings": {
+    "fr": {
+      "meta": {
+        "title": "Construction de terrain de padel clé en main | Pádel & Pickleball Albufera",
+        "description": "Terrain de padel clé en main, de la dalle en béton armé au dernier filet. Notre propre équipe, prix ferme par écrit, réponse en français sur WhatsApp."
+      },
+      "hero": {
+        "eyebrow": "Constructeur · Sollana (Valence)",
+        "h1": "Votre terrain de padel clé en main, de la dalle au dernier filet.",
+        "sub": "Nous venons du béton. La dalle armée, nous la coulons nous-mêmes : pas de kit posé sur une base sous-traitée.",
+        "note": "Un interlocuteur commercial francophone vous répond.",
+        "badges": [
+          "Devis gratuit",
+          "Prix ferme par écrit",
+          "Notre propre équipe"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Clé en main",
+        "title": "Ce qu'un prix de kit ne comprend pas",
+        "intro": "Un kit, c'est la structure en acier et les vitres. Tout ce qui se trouve dessous et autour reste à votre charge. Chez nous, tout est compris dans le même devis.",
+        "note": "Pas de prix sur cette page : chaque terrain dépend du sol, de l'accès et du modèle. Devis écrit après l'étude de votre terrain.",
+        "listTitle": "Notre devis clé en main",
+        "included": "Inclus",
+        "items": [
+          "Terrassement",
+          "Dalle en béton armé",
+          "Drainage",
+          "Transport",
+          "Montage",
+          "Dossier d'urbanisme"
+        ]
+      },
+      "checks": {
+        "eyebrow": "Avant de signer",
+        "title": "Urbanisme, bruit, terrain : on vérifie avant",
+        "items": [
+          {
+            "title": "Déclaration préalable ou permis de construire",
+            "desc": "Selon la commune et le projet, il faut une déclaration préalable ou un permis de construire, en particulier pour un terrain couvert. Nous préparons le dossier technique de votre demande."
+          },
+          {
+            "title": "Le bruit et vos voisins",
+            "desc": "C'est la première source de conflit. Avant le devis, nous étudions l'orientation du terrain et la distance aux habitations."
+          },
+          {
+            "title": "Ce que nous vérifions sur place",
+            "desc": "La nature du sol, l'accès des engins, la pente et l'évacuation des eaux, l'orientation, la distance aux voisins et l'arrivée électrique."
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Questions fréquentes",
+        "title": "Nous répondons à vos questions",
+        "items": [
+          {
+            "q": "Combien coûte un terrain de padel ?",
+            "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout ce qui est listé plus haut."
+          },
+          {
+            "q": "Combien de temps durent les travaux ?",
+            "a": "Il faut compter le délai d'autorisation, puis le chantier. Le planning figure dans votre devis."
+          },
+          {
+            "q": "Que comprend le clé en main ?",
+            "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier d'urbanisme. L'éclairage LED s'ajoute si vous le souhaitez."
+          },
+          {
+            "q": "Faut-il une autorisation ?",
+            "a": "Oui, en général : déclaration préalable ou permis de construire selon la commune et le projet, en particulier pour un terrain couvert. Nous préparons le dossier technique."
+          },
+          {
+            "q": "Et le bruit pour les voisins ?",
+            "a": "Avant le devis, nous étudions l'implantation, l'orientation et la distance aux habitations."
+          },
+          {
+            "q": "Quelles garanties ?",
+            "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
+          },
+          {
+            "q": "Travaillez-vous en France ?",
+            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Votre interlocuteur commercial parle français."
+          },
+          {
+            "q": "Rénovez-vous des terrains existants ?",
+            "a": "Oui, nous faisons aussi la rénovation et l'entretien. Envoyez-nous des photos de votre terrain sur WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "On parle de votre terrain ?",
+        "sub": "Envoyez-nous la commune et une photo de l'emplacement. Réponse en français."
+      }
+    }
   }
 }

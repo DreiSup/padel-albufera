@@ -4,13 +4,14 @@
     "home": "Accueil",
     "padel": "Terrains de padel",
     "pickleball": "Terrains de pickleball",
-    "projects": "Projets",
-    "process": "Méthode",
+    "projects": "Réalisations",
+    "process": "Notre méthode",
     "about": "À propos",
     "contact": "Contact",
     "configurator": "Configurateur 3D",
     "construction": "Comment on construit",
-    "more": "Plus"
+    "more": "Plus",
+    "processShort": "Méthode"
   },
   "common": {
     "whatsapp": "WhatsApp",
@@ -20,284 +21,48 @@
     "requestQuote": "Devis gratuit",
     "seeDetails": "Voir les détails",
     "waMessage": "Bonjour, je souhaite un devis pour la construction d'un terrain.",
-    "languages": "ES · FR · EN · DE · NL"
-  },
-  "hero": {
-    "eyebrow": "Constructeur de terrains · ES · FR · DE · BE",
-    "h1": "Nous construisons votre terrain de padel ou de pickleball clé en main",
-    "sub": "Du béton aux dernières finitions. 17 ans de chantiers sportifs. Garantie de 10 ans.",
-    "badges": [
-      "17+ ans",
-      "+120 projets",
-      "Garantie 10 ans",
-      "ES · FR · DE · BE"
-    ]
-  },
-  "proof": {
-    "title": "Ils nous font confiance"
-  },
-  "build": {
-    "eyebrow": "Ce que nous construisons",
-    "title": "Un terrain pour chaque projet",
-    "from": "à partir de",
-    "onRequest": "prix sur demande",
-    "custom": "projet sur mesure",
-    "cards": [
-      {
-        "title": "Terrain de padel standard",
-        "desc": "La configuration la plus demandée par les clubs et copropriétés."
-      },
-      {
-        "title": "Terrain de padel panoramique",
-        "desc": "Vitrage sans poteaux intermédiaires : visibilité maximale, finition premium."
-      },
-      {
-        "title": "Terrain de pickleball",
-        "desc": "Le sport qui croît le plus vite en Europe, sur moitié moins d'espace."
-      },
-      {
-        "title": "Terrain sur mesure / couvertures",
-        "desc": "Couvertures, fermetures et projets singuliers sur mesure."
-      }
-    ]
+    "languages": "ES · FR · EN · DE · NL",
+    "writeWhatsapp": "Écrire sur WhatsApp",
+    "mobileNav": "Menu mobile",
+    "languageLabel": "Langue : {name}",
+    "mainNav": "Navigation principale",
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu"
   },
   "projects": {
     "hero": {
-      "eyebrow": "Portfolio · 4 pays",
-      "h1": "Projets construits",
-      "sub": "Padel, pickleball et couvertures livrés par notre équipe. Tout ce que vous voyez ici existe."
+      "eyebrow": "Réalisations",
+      "h1": "Nos chantiers, nos photos",
+      "sub": "Uniquement des photos de nos propres chantiers."
     },
     "filters": {
       "all": "Tous",
       "padel": "Padel",
-      "pano": "Panoramique",
-      "pkb": "Pickleball",
-      "cub": "Couvertures",
-      "es": "Espagne",
-      "fr": "France"
+      "pickleball": "Pickleball",
+      "obra": "Chantiers"
     },
-    "detail": {
-      "cliente": "Client",
-      "ubicacion": "Emplacement",
-      "tipo": "Type",
-      "plazo": "Délai",
-      "alcance": "Périmètre",
-      "cta": "J'en veux un comme ça"
-    },
+    "filtersLabel": "Filtrer les réalisations",
+    "note": "Toutes les photos viennent de chantiers réalisés par notre équipe.",
     "cta": {
-      "eyebrow": "Le prochain sera le vôtre",
-      "title": "Vous voulez ça dans votre installation ?",
-      "sub": "Dites-nous votre projet et nous vous envoyons un devis ferme sous 48 h."
+      "title": "Le prochain terrain, c'est le vôtre ?",
+      "sub": "Envoyez-nous la commune et une photo de l'emplacement, ou appelez-nous. Réponse en français."
     }
   },
   "process": {
     "hero": {
       "eyebrow": "Notre méthode",
-      "h1": "De la visite à la livraison, sans surprises",
-      "sub": "Un seul interlocuteur, prix ferme par écrit et délai garanti par contrat."
+      "h1": "4 étapes, de l'étude à la remise",
+      "sub": "Du premier échange à la remise des clés : prix ferme par écrit et notre propre équipe."
     },
-    "timeline": {
-      "eyebrow": "Le processus",
-      "title": "4 étapes, un seul responsable",
-      "phaseLabel": "Étape",
-      "steps": [
-        {
-          "t": "Visite et étude gratuites",
-          "dur": "48–72 h",
-          "tag": "Sans frais ni engagement",
-          "d": "Nous venons sur votre parcelle, mesurons, analysons accès, terrain et réglementation, et répondons à vos questions en personne.",
-          "deliv": [
-            "Implantation et relevé",
-            "Étude de faisabilité",
-            "Recommandation de modèle"
-          ]
-        },
-        {
-          "t": "Projet et devis ferme",
-          "dur": "3–5 jours",
-          "tag": "Prix final par écrit",
-          "d": "Nous rédigeons le mémoire technique, les plans et le devis détaillé. Le prix signé est celui payé.",
-          "deliv": [
-            "Mémoire technique et plans",
-            "Devis ferme sans postes ouverts",
-            "Dossier pour le permis"
-          ]
-        },
-        {
-          "t": "Construction avec délai garanti",
-          "dur": "4–8 semaines",
-          "tag": "Équipe interne",
-          "d": "Nous exécutons avec notre équipe, sans chaîne de sous-traitants, et envoyons des photos de suivi chaque semaine.",
-          "deliv": [
-            "Fondations et gros œuvre",
-            "Montage structure et verre",
-            "Photos d'avancement hebdomadaires"
-          ]
-        },
-        {
-          "t": "Livraison prête à jouer",
-          "dur": "1 jour + SAV",
-          "tag": "Garantie 10 ans",
-          "d": "Réception avec vous, remise de la garantie documentée et plan de maintenance. Et nous restons disponibles après.",
-          "deliv": [
-            "Test et réception conjointe",
-            "Garantie de 10 ans par écrit",
-            "Plan de maintenance SAV"
-          ]
-        }
-      ]
-    },
-    "midCta": {
-      "title": "Ce processus vous convient ?",
-      "sub": "Demandez votre visite technique gratuite et on démarre par la phase 1."
-    },
-    "pledges": {
-      "eyebrow": "Nos engagements",
-      "title": "Ce que nous signons, nous le tenons",
-      "items": [
-        {
-          "t": "Devis ferme",
-          "d": "Sans postes ouverts ni surcoûts de dernière minute. Ce que vous signez, vous le payez."
-        },
-        {
-          "t": "Délai garanti",
-          "d": "La date de livraison est fixée au contrat, ce n'est pas une estimation optimiste."
-        },
-        {
-          "t": "Transparence totale",
-          "d": "Photos de suivi chaque semaine et un seul interlocuteur pendant tout le chantier."
-        },
-        {
-          "t": "Garantie réelle",
-          "d": "10 ans par écrit et service de maintenance dans les 4 pays."
-        }
-      ],
-      "sealYears": "10",
-      "sealWord": "ans de garantie",
-      "sealNote": "Par écrit sur la structure et le gros œuvre, dans les 4 pays."
-    },
-    "faq": {
-      "eyebrow": "Questions fréquentes",
-      "title": "Questions sur le processus",
-      "items": [
-        {
-          "q": "La visite et le devis sont-ils payants ?",
-          "a": "Non. L'étape 1 — visite, mesure et étude de faisabilité — est entièrement gratuite et sans engagement."
-        },
-        {
-          "q": "Le prix peut-il changer pendant le chantier ?",
-          "a": "Non, sauf si vous demandez des changements de périmètre. Le devis est ferme et sans postes ouverts."
-        },
-        {
-          "q": "Sous-traitez-vous le chantier ?",
-          "a": "Nous exécutons avec une équipe interne. Si un corps de métier ponctuel s'appuie sur un spécialiste, nous restons votre unique interlocuteur et responsables du résultat."
-        },
-        {
-          "q": "Comment suivre l'avancement à distance ?",
-          "a": "Nous envoyons des photos de suivi chaque semaine par WhatsApp ou email. Utile surtout pour les projets en France, Allemagne et Belgique."
-        },
-        {
-          "q": "Que se passe-t-il après la livraison ?",
-          "a": "Vous recevez la garantie de 10 ans par écrit et un plan de maintenance. Nous restons disponibles pour le SAV."
-        }
-      ]
-    },
-    "cta": {
-      "eyebrow": "Commencez par la visite gratuite",
-      "title": "L'étape 1 ne vous coûte rien",
-      "sub": "Réservez la visite technique et l'étude de faisabilité. Sans frais ni engagement."
+    "why": {
+      "eyebrow": "Pourquoi nous",
+      "title": "Une construction sérieuse, sans petits caractères"
     }
   },
-  "stats": {
-    "labels": [
-      "ans d'expérience",
-      "projets livrés",
-      "ans de garantie",
-      "pays en Europe"
-    ]
-  },
-  "testimonials": {
-    "eyebrow": "Témoignages",
-    "title": "Ce que disent nos clients",
-    "googleNote": "Note moyenne sur Google Reviews"
-  },
-  "why": {
-    "eyebrow": "Pourquoi nous",
-    "title": "Une construction sérieuse, sans petites lignes",
-    "items": [
-      {
-        "title": "Devis ferme",
-        "desc": "Prix final par écrit avant de commencer. Ce que vous signez est ce que vous payez."
-      },
-      {
-        "title": "Matériaux haut de gamme",
-        "desc": "Gazon de compétition, verre trempé de 12 mm et structure galvanisée."
-      },
-      {
-        "title": "Garantie 10 ans",
-        "desc": "Par écrit, avec service après-vente et maintenance dans les 4 pays."
-      }
-    ]
-  },
-  "video": {
-    "eyebrow": "Le chantier en mouvement",
-    "title": "Voici comment naît un terrain",
-    "caption": "Vidéo réelle de chantier"
-  },
-  "faq": {
-    "eyebrow": "Questions fréquentes",
-    "title": "Nous répondons à vos questions",
-    "items": [
-      {
-        "q": "Combien coûte la construction d'un terrain de padel ?",
-        "a": "Le prix final dépend du modèle, du terrain, des accès et des finitions. Nous vous le donnons par écrit, sans engagement, après la visite technique gratuite."
-      },
-      {
-        "q": "Combien de temps durent les travaux ?",
-        "a": "Entre 4 et 8 semaines à partir du début du chantier, selon les fondations et le modèle. Le délai est garanti par contrat."
-      },
-      {
-        "q": "Que comprend le clé en main ?",
-        "a": "Tout : terrassement, dalle, structure, verre trempé, gazon, éclairage LED et démarches administratives. Nous livrons le terrain prêt à jouer."
-      },
-      {
-        "q": "Travaillez-vous hors d'Espagne ?",
-        "a": "Oui. Nous réalisons des chantiers en France, en Allemagne et en Belgique avec la même équipe interne et la même garantie qu'en Espagne."
-      },
-      {
-        "q": "Quelle garantie offrez-vous ?",
-        "a": "10 ans par écrit sur la structure et le gros œuvre, plus un service après-vente de maintenance."
-      },
-      {
-        "q": "Rénovez-vous des terrains existants ?",
-        "a": "Oui : remplacement de gazon, verre, filets et éclairage, et reconversion de courts de tennis en padel ou pickleball."
-      }
-    ]
-  },
-  "cta": {
-    "eyebrow": "Devis gratuit",
-    "title": "On parle de votre projet ?",
-    "sub": "Devis gratuit et sans engagement sous 48 h. Sans petites lignes.",
-    "nameLabel": "Nom",
-    "namePh": "Votre nom",
-    "phoneLabel": "Téléphone",
-    "emailLabel": "E-mail",
-    "emailPh": "votre@email.com",
-    "typeLabel": "Type de projet",
-    "typeOptions": [
-      "Terrain de padel",
-      "Padel panoramique",
-      "Pickleball",
-      "Couverture / fermeture",
-      "Rénovation",
-      "Autre"
-    ]
-  },
   "footer": {
-    "tagline": "Construction de terrains de padel et de pickleball en Espagne, France, Allemagne et Belgique",
+    "tagline": "Construction de terrains de padel et de pickleball en Espagne, France, Allemagne et Belgique.",
     "navTitle": "Navigation",
     "contactTitle": "Contact",
-    "responseNote": "WhatsApp · réponse < 1 h ouvrée",
     "hours": "Lun–Ven · 8h00–18h00",
     "zonesTitle": "Zones d'intervention",
     "zones": [
@@ -307,443 +72,524 @@
       "Allemagne",
       "Belgique"
     ],
-    "badgeWarranty": "Garantie 10 ans",
-    "badgeYears": "17+ ans d'expérience",
-    "legal": "© 2026 Pavimentos Albufera · <privacidad>Politique de confidentialité</privacidad> · Mentions légales · <cookies>Cookies</cookies>"
+    "badgeWarranty": "Garantie {years} ans",
+    "badgeYears": "{years} ans d'expérience",
+    "legal": "© 2026 Pavimentos Albufera · <privacidad>Politique de confidentialité</privacidad> · <cookies>Cookies</cookies>",
+    "taglineLanding": "Construction de terrains de padel et de pickleball clé en main.",
+    "city": "Sollana (Valencia), Espagne",
+    "whatsapp": "WhatsApp",
+    "responseTime": ""
   },
   "bar": {
     "whatsapp": "WhatsApp",
     "call": "Appeler"
   },
   "padel": {
+    "waMessage": "Bonjour, je souhaite un devis pour un terrain de padel.",
     "hero": {
-      "eyebrow": "Clé en main · ES · FR · DE · BE",
-      "h1": "Construction de terrains de padel",
-      "sub": "Standard, panoramique ou compétition. Devis ferme et garantie de 10 ans."
+      "eyebrow": "Terrains de padel",
+      "h1": "Terrains de padel clé en main",
+      "sub": "Trois modèles, une même base : notre propre dalle en béton armé de 15 cm minimum."
     },
     "models": {
-      "eyebrow": "Modèles",
-      "title": "Choisissez votre terrain",
-      "idealFor": "Idéal pour",
-      "tabs": [
+      "eyebrow": "Nos modèles",
+      "title": "Trois modèles de terrain",
+      "intro": "Tous livrés clé en main : terrassement, dalle, structure, verre, gazon, éclairage et dossier d'autorisation.",
+      "cta": "Demander ce modèle",
+      "items": [
+        {
+          "name": "Standard",
+          "wa": "Bonjour, je souhaite un devis pour un terrain de padel – modèle Standard.",
+          "specs": [
+            {
+              "label": "Structure",
+              "value": "Acier galvanisé laqué"
+            },
+            {
+              "label": "Verre",
+              "value": "Trempé 10 mm"
+            },
+            {
+              "label": "Dimensions",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Gazon",
+              "value": ""
+            },
+            {
+              "label": "Éclairage",
+              "value": "LED"
+            }
+          ]
+        },
+        {
+          "name": "Panoramique",
+          "wa": "Bonjour, je souhaite un devis pour un terrain de padel – modèle Panoramique.",
+          "specs": [
+            {
+              "label": "Structure",
+              "value": "Acier galvanisé laqué"
+            },
+            {
+              "label": "Verre",
+              "value": "Autoportant 12 mm"
+            },
+            {
+              "label": "Poteaux",
+              "value": "Sans poteaux intermédiaires"
+            },
+            {
+              "label": "Dimensions",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Éclairage",
+              "value": "LED"
+            }
+          ]
+        },
+        {
+          "name": "Compétition",
+          "wa": "Bonjour, je souhaite un devis pour un terrain de padel – modèle Compétition.",
+          "specs": [
+            {
+              "label": "Structure",
+              "value": "Panoramique renforcée"
+            },
+            {
+              "label": "Verre",
+              "value": "Autoportant 12 mm"
+            },
+            {
+              "label": "Gazon",
+              "value": "Homologué"
+            },
+            {
+              "label": "Éclairage",
+              "value": "LED ≥ 500 lx"
+            },
+            {
+              "label": "Dimensions",
+              "value": "20 × 10 m"
+            }
+          ]
+        }
+      ]
+    },
+    "compare": {
+      "eyebrow": "Comparatif",
+      "title": "Quel modèle pour vous ?",
+      "unknown": "À préciser dans le devis",
+      "headers": [
+        "Critère",
         "Standard",
         "Panoramique",
         "Compétition"
       ],
-      "items": [
+      "rows": [
         {
-          "name": "Terrain standard",
-          "cta": "Devis terrain standard",
-          "desc": "Le terrain réglementaire de référence : robuste, rentable et pensé pour un usage intensif en clubs et copropriétés.",
-          "specs": {
-            "dimensions": "20 × 10 m (réglementaire)",
-            "structure": "Acier galvanisé laqué",
-            "verre": "Trempé 10 mm",
-            "gazon": "Monofilament 12 mm",
-            "eclairage": "8 projecteurs LED 200 W"
-          },
-          "ideal": [
-            "Club",
-            "Copropriété"
+          "label": "Verre",
+          "values": [
+            "Trempé 10 mm",
+            "Autoportant 12 mm",
+            "Autoportant 12 mm"
           ]
         },
         {
-          "name": "Terrain panoramique",
-          "cta": "Devis terrain panoramique",
-          "desc": "Verre autoportant sans poteaux intermédiaires : visibilité totale et l'esthétique d'une installation premium.",
-          "specs": {
-            "dimensions": "20 × 10 m (réglementaire)",
-            "structure": "Poteaux d'angle renforcés",
-            "verre": "Trempé 12 mm autoportant",
-            "gazon": "Monofilament 12 mm",
-            "eclairage": "8 projecteurs LED 200 W"
-          },
-          "ideal": [
-            "Club premium",
-            "Promoteur",
-            "Particulier"
+          "label": "Poteaux intermédiaires",
+          "values": [
+            "",
+            "Non",
+            "Non"
           ]
         },
         {
-          "name": "Terrain de compétition",
-          "cta": "Devis terrain de compétition",
-          "desc": "Prêt pour les tournois : éclairage de niveau fédéral, gazon de compétition et espace pour tribune et réalisation.",
-          "specs": {
-            "dimensions": "20 × 10 m + périmètre technique",
-            "structure": "Panoramique renforcée",
-            "verre": "Trempé 12 mm autoportant",
-            "gazon": "Fibre de compétition homologuée",
-            "eclairage": "LED ≥ 500 lx uniformes"
-          },
-          "ideal": [
-            "Club",
-            "Fédération",
-            "Commune"
+          "label": "Gazon",
+          "values": [
+            "",
+            "",
+            "Homologué"
+          ]
+        },
+        {
+          "label": "Éclairage",
+          "values": [
+            "LED",
+            "LED",
+            "LED ≥ 500 lx"
+          ]
+        },
+        {
+          "label": "Dalle béton armé",
+          "values": [
+            "≥ 15 cm",
+            "≥ 15 cm",
+            "≥ 15 cm"
+          ]
+        },
+        {
+          "label": "Idéal pour",
+          "values": [
+            "",
+            "",
+            ""
           ]
         }
       ]
     },
-    "compare": {
-      "eyebrow": "Comparatif",
-      "title": "Les 3 modèles, face à face"
-    },
     "materials": {
-      "eyebrow": "Matériaux et qualités",
-      "title": "Ce qui le fait durer 20 ans",
+      "eyebrow": "Matériaux",
+      "title": "Ce qui fait un bon terrain",
       "items": [
         {
-          "t": "Gazon",
-          "d": "Fibre de compétition avec base drainante et sable de silice calibré."
+          "title": "Dalle béton armé",
+          "desc": "≥ 15 cm, treillis soudé, coulée par notre équipe."
         },
         {
-          "t": "Verre trempé",
-          "d": "10–12 mm certifié, ancrages de sécurité et bords polis."
+          "title": "Gazon synthétique",
+          "desc": "Posé et jointé sur la dalle, lesté au sable de silice."
         },
         {
-          "t": "Structure",
-          "d": "Acier galvanisé à chaud et laqué au four. Sans rouille, sans entretien."
+          "title": "Lignes",
+          "desc": "Tracées sur le gazon selon les cotes du terrain."
         },
         {
-          "t": "Éclairage LED",
-          "d": "Projecteurs basse consommation à optique anti-éblouissement."
+          "title": "Verre trempé",
+          "desc": "10 mm ou 12 mm autoportant selon le modèle."
         }
       ]
     },
     "cover": {
-      "eyebrow": "Couvertures et fermetures",
-      "title": "Jouez 365 jours par an",
-      "desc": "Nous couvrons des terrains neufs ou existants avec des structures sur mesure : toile tendue, panneau ou fermeture complète. Y compris sur des terrains que nous n'avons pas construits.",
-      "cta": "Devis de couverture"
+      "eyebrow": "Couvertures",
+      "title": "Jouez toute l'année",
+      "desc": "Nous couvrons aussi les terrains. Une couverture demande en général un permis de construire : nous préparons le dossier technique.",
+      "cta": "Parler d'une couverture",
+      "wa": "Bonjour, je souhaite un devis pour un terrain de padel couvert."
     },
     "faq": {
-      "eyebrow": "Questions fréquentes",
-      "title": "Questions sur les terrains de padel",
       "items": [
         {
-          "q": "Standard ou panoramique : lequel choisir ?",
-          "a": "Pour la rentabilité et l'usage intensif, standard. Si votre installation se différencie par l'image, le panoramique s'amortit. Nous le chiffrons lors de la visite gratuite."
+          "q": "Combien coûte un terrain de padel ?",
+          "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout le clé en main."
         },
         {
-          "q": "De combien d'espace ai-je besoin ?",
-          "a": "Le terrain mesure 20 × 10 m ; nous recommandons une parcelle minimale de 22 × 12 m pour la circulation et les fondations."
+          "q": "Combien de temps durent les travaux ?",
+          "a": "Il faut compter le délai d'autorisation, puis le chantier. Le planning figure dans votre devis."
         },
         {
-          "q": "Ai-je besoin d'un permis ?",
-          "a": "Généralement oui. Nous préparons le mémoire technique et le dossier pour votre mairie dans le cadre du clé en main."
+          "q": "Que comprend le clé en main ?",
+          "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier technique pour l'autorisation. L'éclairage LED s'ajoute si vous le souhaitez."
         },
         {
-          "q": "Quel entretien pour le gazon ?",
-          "a": "Brossage et redistribution du sable 1 à 2 fois par an. Proposé en service après-vente avec la garantie."
+          "q": "Faut-il une autorisation ?",
+          "a": "Le plus souvent, oui : selon le pays, la commune et le projet (terrain couvert ou non), une déclaration ou un permis. Nous préparons le dossier technique."
         },
         {
-          "q": "Pouvez-vous couvrir un terrain existant ?",
-          "a": "Oui. Nous installons des couvertures et fermetures sur des terrains déjà construits, même par d'autres."
+          "q": "Et le bruit pour les voisins ?",
+          "a": "C'est la première source de conflit autour d'un terrain de padel. Avant le devis, nous étudions l'implantation, l'orientation et la distance aux habitations."
+        },
+        {
+          "q": "Quelles garanties ?",
+          "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Devis gratuit",
-      "title": "Quel terrain convient à votre projet ?",
-      "sub": "Nous vous le disons gratuitement après une visite technique. Devis ferme sous 48 h."
+      "title": "Quel modèle pour votre terrain ?",
+      "sub": "Envoyez-nous la commune et une photo de l'emplacement, ou appelez-nous. Réponse en français."
     }
   },
   "pickleball": {
+    "waMessage": "Bonjour, je souhaite un devis pour un terrain de pickleball.",
     "hero": {
-      "eyebrow": "Clé en main · ES · FR · DE · BE",
-      "h1": "Construction de terrains de pickleball",
-      "sub": "Standard, enceinte complète ou multi-terrain. Devis ferme et garantie de 10 ans."
+      "eyebrow": "Terrains de pickleball",
+      "h1": "Terrains de pickleball clé en main",
+      "sub": "Le pickleball se joue sur un terrain plus petit que le padel. La base reste la même : notre dalle en béton."
     },
     "models": {
-      "eyebrow": "Modèles",
-      "title": "Choisissez votre terrain",
-      "idealFor": "Idéal pour",
-      "tabs": [
-        "Standard",
-        "Enceinte",
-        "Multi-terrain"
-      ],
+      "eyebrow": "Nos formules",
+      "title": "Trois façons de construire",
+      "intro": "Chaque projet est étudié avant le devis.",
+      "cta": "Demander cette formule",
       "items": [
         {
-          "name": "Terrain standard",
-          "cta": "Devis terrain standard",
-          "desc": "Le terrain réglementaire de pickleball : surface acrylique à forte adhérence sur dalle de béton armé.",
-          "specs": {
-            "dimensions": "13,4 × 6,1 m (réglementaire)",
-            "surface": "Acrylique multicouche antidérapant",
-            "base": "Dalle de béton armé",
-            "filet": "Aluminium avec tendeur",
-            "eclairage": "4 projecteurs LED 200 W"
-          },
-          "ideal": [
-            "Club",
-            "Copropriété"
+          "name": "Un seul terrain",
+          "wa": "Bonjour, je souhaite un devis pour un terrain de pickleball.",
+          "specs": [
+            {
+              "label": "Dimensions",
+              "value": "13,41 × 6,10 m"
+            },
+            {
+              "label": "Base",
+              "value": "Dalle béton armé"
+            },
+            {
+              "label": "Revêtement",
+              "value": ""
+            },
+            {
+              "label": "Clôture",
+              "value": ""
+            },
+            {
+              "label": "Éclairage",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Enceinte complète",
-          "cta": "Devis enceinte complète",
-          "desc": "Terrain avec clôture périmétrique de 3 m : la balle toujours en jeu et l'environnement protégé.",
-          "specs": {
-            "dimensions": "Parcelle min. 15,2 × 9,1 m",
-            "surface": "Acrylique multicouche antidérapant",
-            "cloture": "Grillage galvanisé de 3 m",
-            "acces": "Porte + zone de repos",
-            "eclairage": "4 projecteurs LED 200 W"
-          },
-          "ideal": [
-            "Copropriété",
-            "Hôtel / resort"
+          "name": "Plusieurs terrains",
+          "wa": "Bonjour, je souhaite un devis pour plusieurs terrains de pickleball.",
+          "specs": [
+            {
+              "label": "Dimensions",
+              "value": "13,41 × 6,10 m par terrain"
+            },
+            {
+              "label": "Base",
+              "value": "Dalle béton armé"
+            },
+            {
+              "label": "Revêtement",
+              "value": ""
+            },
+            {
+              "label": "Clôture",
+              "value": ""
+            },
+            {
+              "label": "Éclairage",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Complexe multi-terrain",
-          "cta": "Devis complexe multi-terrain",
-          "desc": "Deux terrains ou plus partageant fondations, éclairage et accès : coût par terrain réduit et exploitation simplifiée.",
-          "specs": {
-            "dimensions": "Modulaire · 2+ terrains",
-            "surface": "Acrylique multicouche antidérapant",
-            "cloture": "Périmétrique partagée",
-            "extras": "Tribune et espace commun en option",
-            "eclairage": "Projet lumineux sur mesure"
-          },
-          "ideal": [
-            "Club",
-            "Commune",
-            "Promoteur"
+          "name": "Padel + pickleball",
+          "wa": "Bonjour, je souhaite un devis pour des terrains de padel et de pickleball.",
+          "specs": [
+            {
+              "label": "Composition",
+              "value": "Terrains de padel et de pickleball"
+            },
+            {
+              "label": "Base",
+              "value": "Dalle béton armé"
+            },
+            {
+              "label": "Revêtement",
+              "value": ""
+            },
+            {
+              "label": "Clôture",
+              "value": ""
+            },
+            {
+              "label": "Éclairage",
+              "value": ""
+            }
           ]
         }
       ]
     },
     "compare": {
       "eyebrow": "Comparatif",
-      "title": "Les 3 modèles, face à face"
-    },
-    "materials": {
-      "eyebrow": "Matériaux et qualités",
-      "title": "Ce qui le fait durer 20 ans",
-      "items": [
+      "title": "Pickleball ou padel ?",
+      "unknown": "À préciser dans le devis",
+      "headers": [
+        "Critère",
+        "Pickleball",
+        "Padel"
+      ],
+      "rows": [
         {
-          "t": "Revêtement acrylique",
-          "d": "Système multicouche avec amortissement sur béton : adhérence et confort articulaire."
+          "label": "Dimensions de jeu",
+          "values": [
+            "13,41 × 6,10 m",
+            "20 × 10 m"
+          ]
         },
         {
-          "t": "Lignes de jeu",
-          "d": "Peinture polyuréthane haute visibilité, dimensions réglementaires."
+          "label": "Parois vitrées",
+          "values": [
+            "Non",
+            "Oui"
+          ]
         },
         {
-          "t": "Clôture",
-          "d": "Grillage galvanisé plastifié de 3 m avec portes intégrées."
+          "label": "Base",
+          "values": [
+            "Dalle béton armé",
+            "Dalle béton armé ≥ 15 cm"
+          ]
         },
         {
-          "t": "Éclairage LED",
-          "d": "Projecteurs basse consommation à optique anti-éblouissement."
+          "label": "Revêtement",
+          "values": [
+            "",
+            "Gazon synthétique + sable"
+          ]
         }
       ]
     },
-    "cover": {
-      "eyebrow": "Couvertures et fermetures",
-      "title": "Jouez 365 jours par an",
-      "desc": "Nous couvrons des terrains neufs ou existants avec des structures sur mesure : toile tendue, panneau ou fermeture complète.",
-      "cta": "Devis de couverture"
-    },
-    "faq": {
-      "eyebrow": "Questions fréquentes",
-      "title": "Questions sur les terrains de pickleball",
+    "materials": {
+      "eyebrow": "Matériaux",
+      "title": "Ce qui fait un bon terrain",
       "items": [
         {
-          "q": "Combien d'espace pour un terrain de pickleball ?",
-          "a": "Le terrain mesure 13,4 × 6,1 m ; avec zones de sécurité, comptez 15,2 × 9,1 m. Il tient dans la moitié de l'espace d'un padel."
+          "title": "Surface de jeu",
+          "desc": ""
         },
         {
-          "q": "Puis-je convertir un court de tennis ?",
-          "a": "Oui : un court de tennis accueille jusqu'à 4 terrains de pickleball. La reconversion est plus rapide et économique que le neuf."
+          "title": "Dalle béton armé",
+          "desc": "Coulée par notre équipe."
         },
         {
-          "q": "Quelle surface est la meilleure ?",
-          "a": "Acrylique multicouche sur béton : le standard international, bon drainage et rebond uniforme dans le temps."
+          "title": "Lignes",
+          "desc": "Tracées selon les cotes officielles."
         },
         {
-          "q": "Peut-on jouer la nuit ?",
-          "a": "Oui. Avec 4 projecteurs LED par terrain, le niveau de jeu nocturne est atteint sans éblouir l'entourage."
+          "title": "Clôture",
+          "desc": ""
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Combien coûte un terrain de pickleball ?",
+          "a": "Cela dépend du sol, de l'accès et du nombre de terrains. Devis écrit à prix ferme après l'étude de votre terrain."
         },
         {
-          "q": "Pouvez-vous couvrir le terrain ?",
-          "a": "Oui. Nous installons couvertures et fermetures sur terrains neufs ou existants."
+          "q": "Peut-on mettre du pickleball à côté du padel ?",
+          "a": "Oui. Nous étudions l'implantation des deux avant le devis."
+        },
+        {
+          "q": "Faut-il une autorisation ?",
+          "a": "Cela dépend du pays, de la commune et du projet. Nous préparons le dossier technique."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Devis gratuit",
-      "title": "Quel terrain convient à votre projet ?",
-      "sub": "Nous vous le disons gratuitement après une visite technique. Devis ferme sous 48 h."
+      "title": "Un projet de pickleball ?",
+      "sub": "Envoyez-nous la commune et une photo de l'emplacement, ou appelez-nous. Réponse en français."
     }
   },
   "about": {
     "hero": {
-      "eyebrow": "Qui sommes-nous",
-      "h1": "17 ans à construire là où l'on joue",
-      "sub": "Une équipe interne de construction sportive. Sans intermédiaires, sans chaîne de sous-traitants."
+      "eyebrow": "À propos",
+      "h1": "Du béton au padel",
+      "sub": "La ligne sportive de Pavimentos Albufera S.L., à Sollana (Valence)."
     },
     "story": {
       "eyebrow": "Notre histoire",
-      "title": "D'un atelier local à 4 pays",
-      "lead": "Nous avons commencé par revêtir des terrains dans la Communauté valencienne. Aujourd'hui nous construisons padel, pickleball et couvertures dans toute l'Espagne et en France, Allemagne et Belgique, avec la même équipe et la même façon de travailler : en direct et parole tenue.",
-      "stats": [
-        "ans d'expérience",
-        "projets livrés",
-        "pays en Europe",
-        "personnes dans l'équipe"
-      ]
+      "title": "Une entreprise de béton qui construit des terrains",
+      "p1": "Pádel & Pickleball Albufera est la ligne sportive de Pavimentos Albufera S.L., entreprise spécialisée dans les sols et dallages en béton, installée à Sollana, près de Valence.",
+      "p2": "Un terrain de padel repose sur une dalle. C'est la partie que nous connaissons le mieux, et nous la coulons nous-mêmes, avec notre propre équipe.",
+      "caption": "Deux membres de notre équipe devant notre camionnette.",
+      "teamNames": ""
     },
-    "milestones": {
-      "eyebrow": "Notre parcours",
-      "title": "Les jalons qui nous ont menés ici",
-      "items": [
-        {
-          "y": "2009",
-          "t": "Nous débutons en revêtant des terrains sportifs dans la Communauté valencienne."
-        },
-        {
-          "y": "2014",
-          "t": "Nous passons à la construction clé en main de terrains de padel."
-        },
-        {
-          "y": "2018",
-          "t": "Premiers projets hors d'Espagne : nous commençons en France."
-        },
-        {
-          "y": "2022",
-          "t": "Nous ajoutons le pickleball et les couvertures à notre catalogue."
-        },
-        {
-          "y": "2025",
-          "t": "Nous dépassons 120 projets et étendons à l'Allemagne et la Belgique."
-        }
-      ]
+    "stats": {
+      "years": "ans d'expérience",
+      "projects": "projets livrés",
+      "team": "personnes",
+      "countries": "pays"
     },
-    "values": {
-      "eyebrow": "Notre façon de travailler",
-      "title": "Quatre choses non négociables",
-      "items": [
-        {
-          "t": "Équipe interne",
-          "d": "Nous sommes sur chaque chantier. Sans chaîne de sous-traitants qui dilue la responsabilité."
-        },
-        {
-          "t": "Parole tenue",
-          "d": "Devis et délai fermes par écrit. Ce que nous disons, nous le signons."
-        },
-        {
-          "t": "Relation directe",
-          "d": "Un seul interlocuteur du début à la fin, quelle que soit votre langue."
-        },
-        {
-          "t": "Relation durable",
-          "d": "La plupart des clients reviennent ou nous recommandent. C'est notre meilleur commercial."
-        }
-      ]
+    "commitments": {
+      "eyebrow": "Nos engagements",
+      "title": "Ce qui ne change jamais"
     },
-    "team": {
-      "eyebrow": "L'équipe",
-      "title": "Les personnes qui foulent votre chantier",
-      "note": "Noms, fonctions et photos réelles — à fournir."
-    },
-    "coverage": {
-      "eyebrow": "Où nous travaillons",
-      "title": "Espagne, France, Allemagne et Belgique"
-    },
-    "certs": {
-      "eyebrow": "Garanties et certifications",
-      "title": "Un soutien vérifiable",
-      "note": "Logos de certifications, assurances et homologations — à fournir."
-    },
-    "cta": {
-      "eyebrow": "En direct, d'humain à humain",
-      "title": "Découvrez-nous lors d'une visite",
-      "sub": "Venez voir un chantier terminé ou nous vous rendons visite. Gratuit et sans engagement."
+    "company": {
+      "label": "Informations sur l'entreprise",
+      "legalName": "Raison sociale",
+      "cif": "CIF",
+      "seat": "Siège",
+      "seatValue": "Sollana (Valencia), Espagne",
+      "address": "Adresse complète",
+      "brands": "Marques"
     }
   },
   "contact": {
-    "header": {
-      "eyebrow": "Contact",
-      "title": "Demandez votre devis gratuit",
-      "sub": "Nous répondons sous 24 h ouvrées — souvent bien avant.",
-      "quickWrite": "Écrivez-nous",
-      "quickCall": "Appelez-nous"
+    "meta": {
+      "title": "Demandez votre devis",
+      "description": "Écrivez-nous sur WhatsApp ou appelez-nous. Décrivez votre projet de terrain de padel ou de pickleball et nous préparons votre devis."
     },
-    "form": {
-      "stepOf": "Étape {n} sur 3",
-      "step1Title": "Quel projet avez-vous en tête ?",
-      "step1Sub": "Choisissez ce qui convient le mieux. On affinera ensuite.",
-      "step2Title": "Où et pour quand ?",
-      "step2Sub": "Cela nous aide à estimer déplacement et délais.",
-      "step3Title": "Comment vous contacter ?",
-      "step3Sub": "Juste l'essentiel pour vous envoyer le devis.",
-      "options": [
+    "eyebrow": "Contact",
+    "title": "Parlons de votre terrain",
+    "cards": {
+      "whatsappSub": "Le plus rapide. Réponse en français.",
+      "phone": "Téléphone",
+      "phoneHours": "Lun–Ven 8h00–18h00",
+      "email": "E-mail",
+      "address": "Adresse",
+      "addressValue": "Sollana (Valencia), Espagne"
+    },
+    "prep": {
+      "eyebrow": "En 3 questions",
+      "title": "Préparez votre message",
+      "q1": "Type de projet",
+      "q2": "Lieu et terrain",
+      "q3": "Quand ?",
+      "projects": [
         {
-          "t": "Terrain de padel",
-          "d": "Standard, panoramique ou compétition"
+          "label": "Terrain de padel",
+          "msg": "un terrain de padel"
         },
         {
-          "t": "Terrain de pickleball",
-          "d": "Standard, enceinte ou multi-terrain"
+          "label": "Pickleball",
+          "msg": "un terrain de pickleball"
         },
         {
-          "t": "Couverture / fermeture",
-          "d": "Sur terrain neuf ou existant"
+          "label": "Couverture",
+          "msg": "une couverture de terrain"
         },
         {
-          "t": "Rénovation / reconversion",
-          "d": "Gazon, verre, ou tennis vers padel"
-        },
-        {
-          "t": "Autre / je ne sais pas encore",
-          "d": "Nous vous conseillons lors de la visite"
+          "label": "Rénovation",
+          "msg": "la rénovation d'un terrain"
         }
       ],
-      "locLabel": "Ville et pays",
-      "locPh": "Ex. Toulouse, France",
-      "whenLabel": "Pour quand ?",
-      "whenOptions": [
-        "Dès que possible",
-        "Dans 1–3 mois",
-        "Dans 3–6 mois",
-        "Je me renseigne seulement"
+      "town": "Commune",
+      "land": "Terrain disponible",
+      "landPh": "ex. 25 × 15 m, plat, accès camion",
+      "when": [
+        {
+          "label": "Dans 3 mois",
+          "msg": "dans 3 mois"
+        },
+        {
+          "label": "Dans 6 mois",
+          "msg": "dans 6 mois"
+        },
+        {
+          "label": "Plus tard",
+          "msg": "plus tard"
+        },
+        {
+          "label": "Je ne sais pas",
+          "msg": "je ne sais pas encore"
+        }
       ],
-      "msgLabel": "Dites-nous en plus (facultatif)",
-      "msgPh": "Surface disponible, nombre de terrains, si vous avez déjà une dalle…",
-      "nameLabel": "Nom",
-      "namePh": "Votre nom",
-      "phoneLabel": "Téléphone / WhatsApp",
-      "emailLabel": "Email (facultatif)",
-      "summaryProject": "Projet",
-      "summaryResponse": "Réponse",
-      "responseValue": "< 24 h ouvrées",
-      "continue": "Continuer",
-      "backAria": "Revenir à l’étape précédente"
-    },
-    "info": {
-      "eyebrow": "Autres moyens",
-      "title": "Coordonnées",
-      "phone": "Téléphone",
-      "phoneNote": "Lun–Ven 8h00–18h00",
-      "whatsapp": "WhatsApp",
-      "whatsappNote": "Chat direct · réponse < 1 h ouvrée",
-      "email": "Email",
-      "where": "Où nous sommes",
-      "coverageNote": "Couverture : Espagne · France · Allemagne · Belgique"
+      "introGeneric": "Bonjour, je souhaite un devis.",
+      "intro": "Bonjour, je souhaite un devis pour {project}.",
+      "lineTown": "Lieu : {value}.",
+      "lineLand": "Terrain : {value}.",
+      "lineWhen": "Délai : {value}.",
+      "preview": "Votre message WhatsApp",
+      "send": "Envoyer sur WhatsApp",
+      "note": "Rien n'est envoyé depuis ce site : WhatsApp s'ouvre avec votre message, vous le relisez avant d'envoyer."
     }
   },
   "configurator": {
     "meta": {
-      "title": "Configurez votre terrain de padel en 3D | Pádel Albufera",
-      "description": "Concevez votre terrain de padel en 3D — version, verre, gazon, coloris et éclairage — et recevez le devis par WhatsApp. Chantier complet avec dalle en béton armé, réalisé depuis Valence."
+      "title": "Configurez votre terrain de padel en 3D | Pádel & Pickleball Albufera",
+      "description": "Concevez votre terrain de padel en 3D — version, verre, gazon, coloris et éclairage — et recevez le devis par WhatsApp. Construction complète, dalle en béton armé comprise, par une entreprise basée près de Valence."
     },
     "hero": {
       "eyebrow": "Configurateur 3D",
       "h1": "Votre terrain de padel, <em>dans votre jardin</em>",
       "sub": "Montez-le pièce par pièce, faites-le tourner en 3D et envoyez-nous par WhatsApp exactement celui que vous voulez. Sans formulaire.",
-      "solera": "Nous réalisons le chantier complet, en commençant par la dalle en béton armé sur laquelle repose le terrain. C'est là que se joue le fait qu'il ne se déforme pas."
+      "solera": "Nous réalisons le chantier complet, en commençant par la dalle en béton armé sur laquelle repose le terrain. C'est d'elle que dépend la stabilité du terrain."
     },
     "rotulo": "VOTRE CLUB",
     "visor": {
@@ -773,7 +619,7 @@
           },
           "semipanoramica": {
             "name": "Semi-panoramique",
-            "desc": "Fonds sans poteaux intermédiaires, avec angles en acier. Le meilleur compromis, le plus vendu."
+            "desc": "Fonds sans poteaux intermédiaires, avec angles en acier. Le bon compromis entre visibilité et rigidité."
           },
           "fullpanoramica": {
             "name": "Panoramique intégrale",
@@ -815,7 +661,7 @@
       },
       "cespedColor": {
         "title": "Couleur du gazon",
-        "help": "Bleu, vert, orange et violet sont les coloris officiels FIP/FEP. Le noir est un choix esthétique.",
+        "help": "Bleu, vert, terracotta et violet sont les coloris les plus courants. Le noir est un choix esthétique.",
         "options": {
           "verde": {
             "name": "Vert"
@@ -1001,7 +847,8 @@
       "titulo": "Voici votre terrain",
       "sub": "Nous ouvrons WhatsApp avec toute la configuration rédigée. Vous pouvez modifier le message avant de l'envoyer.",
       "whatsapp": "Demander un devis",
-      "telefono": "Appeler"
+      "telefono": "Appeler",
+      "note": "Pas de prix en ligne : devis écrit après l'étude de votre terrain."
     },
     "barra": {
       "whatsapp": "WhatsApp",
@@ -1022,91 +869,78 @@
         "licencia": "Ai-je besoin d'un permis de construire ?",
         "ruido": "Quel bruit cela fait-il et quelle distance laisser au voisin ?",
         "espacio": "De combien d'espace ai-je réellement besoin ?",
-        "plazo": "Combien de temps après la signature ?",
         "mantenimiento": "Quel entretien par an ?"
       },
       "a": {
-        "licencia": "Dans la plupart des communes, un terrain découvert relève d'une déclaration de travaux ; un terrain couvert exige généralement un permis. Nous vous indiquons ce qu'il faut dans votre mairie et préparons le dossier technique.",
+        "licencia": "Dans la plupart des communes, un terrain découvert relève d'une déclaration préalable ; un terrain couvert exige généralement un permis de construire. Nous vous indiquons ce qu'il faut dans votre mairie et préparons le dossier technique.",
         "ruido": "Le padel génère du bruit de balle et de voix, surtout le soir. Il est recommandé de laisser environ 3 m par rapport aux limites et d'orienter les fonds vers votre propre parcelle ; dans les cas sensibles, nous prévoyons des solutions qui réduisent la gêne.",
         "espacio": "Le terrain de double occupe 20 × 10 m, mais il faut compter le périmètre d'entretien : en pratique, prévoyez environ 21 × 11 m. En simple, on descend à 20 × 6 m.",
-        "plazo": "À partir de la signature, un terrain standard est généralement prêt en 4 à 6 semaines si le sol ne réserve pas de surprises. La dalle a besoin de son temps de séchage : on ne l'accélère pas sans compromettre le chantier.",
-        "mantenimiento": "Peu de chose : brossage du gazon et rappel de sable de silice une à deux fois par an, plus une vérification de la visserie et des verres. Le remplacement du gazon intervient vers 8-10 ans selon l'usage."
+        "mantenimiento": "Peu de chose : brossage du gazon et rappel de sable de silice une à deux fois par an, plus une vérification de la visserie et des verres. Le remplacement du gazon intervient après plusieurs années, selon l'usage."
       }
+    },
+    "helpCta": {
+      "title": "Besoin d'aide pour choisir ?",
+      "sub": "Envoyez-nous une photo du terrain : nous vous conseillons le modèle."
     }
   },
   "construction": {
     "meta": {
-      "title": "Comment se construit un terrain de padel | Pádel Albufera",
+      "title": "Comment se construit un terrain de padel | Pádel & Pickleball Albufera",
       "description": "Du terrassement à la première balle : les 6 phases de chantier d'un terrain de padel, avec les épaisseurs, dimensions et matériaux réels que nous utilisons."
     },
     "hero": {
-      "eyebrow": "Comment ça se construit",
-      "h1": "Du terrain à la première balle",
-      "sub": "Six phases de chantier, exécutées par notre équipe. Voici ce qui se passe sous le terrain, et pourquoi cela compte plus qu'il n'y paraît."
+      "eyebrow": "Comment on construit",
+      "h1": "Comment se construit un terrain de padel",
+      "sub": "Six phases, toutes faites par notre propre équipe. Photos réelles de nos chantiers."
     },
-    "solera": {
-      "titulo": "Tout se joue dans la dalle",
-      "texto": "Un terrain de padel, c'est un kit d'acier et de verre monté sur une dalle de béton. Le kit, tout le monde peut le vendre ; la dalle, non. Si la dalle tasse de façon inégale, la structure se déforme, les portes ferment mal et le verre travaille en torsion. Nous venons du béton : c'est la partie que nous maîtrisons le mieux et que nous ne sous-traitons pas.",
-      "dato1": "≥ 15 cm d'épaisseur",
-      "dato1d": "Béton armé avec treillis soudé.",
-      "dato2": "Pente de drainage",
-      "dato2d": "Calculée pour que l'eau s'évacue seule et que le gazon ne retienne pas l'eau.",
-      "dato3": "Séchage sans précipitation",
-      "dato3d": "Le béton a besoin de son temps. L'accélérer compromet tout le chantier."
+    "phases": {
+      "eyebrow": "Les 6 phases",
+      "title": "Du piquetage à la remise des clés",
+      "items": [
+        {
+          "title": "Piquetage et terrassement",
+          "desc": "Nous implantons le terrain sur place, puis nous terrassons et compactons la base couche par couche.",
+          "duration": ""
+        },
+        {
+          "title": "Dalle en béton armé",
+          "desc": "Treillis soudé, gaines d'éclairage posées avant le coulage, pente de drainage calculée. Épaisseur ≥ 15 cm. La cure n'est jamais précipitée.",
+          "duration": ""
+        },
+        {
+          "title": "Structure",
+          "desc": "La structure en acier galvanisé laqué est montée sur la dalle et mise d'équerre.",
+          "duration": ""
+        },
+        {
+          "title": "Verre trempé",
+          "desc": "Pose des panneaux de verre trempé : 10 mm, ou 12 mm autoportant pour le panoramique.",
+          "duration": ""
+        },
+        {
+          "title": "Gazon et sable",
+          "desc": "Pose et jointure du gazon synthétique, puis lestage au sable de silice.",
+          "duration": ""
+        },
+        {
+          "title": "Éclairage, filet et remise",
+          "desc": "Éclairage LED, filet, contrôle final. Le terrain vous est remis prêt à jouer.",
+          "duration": ""
+        }
+      ]
     },
-    "fasesTitulo": "Les six phases",
-    "fases": [
-      {
-        "n": "01",
-        "t": "Implantation et terrassement",
-        "d": "Nous traçons le terrain sur la parcelle et vérifions l'orientation, les accès et l'évacuation des eaux. On excave, on retire la terre végétale et on compacte la base en couches successives. Un remblai mal compacté est la première cause de tassements des années plus tard.",
-        "dato": "20 × 10 m de terrain, plus le périmètre de travail"
-      },
-      {
-        "n": "02",
-        "t": "Dalle en béton armé",
-        "d": "Coffrage, treillis soudé et coulage. La surface est talochée mécaniquement pour obtenir un plan régulier, avec la pente prévue pour le drainage. On laisse aussi les fourreaux de l'éclairage : ouvrir des saignées après, c'est refaire le travail.",
-        "dato": "≥ 15 cm avec treillis soudé et pente de drainage"
-      },
-      {
-        "n": "03",
-        "t": "Montage de la structure",
-        "d": "Poteaux, poutres et cadres en acier galvanisé avec finition époxy dans le coloris RAL choisi. Chaque pièce est mise d'aplomb et de niveau avant serrage : le verre ne pardonne pas une structure hors d'équerre.",
-        "dato": "Acier galvanisé + époxy, coloris de la gamme RAL"
-      },
-      {
-        "n": "04",
-        "t": "Verre trempé",
-        "d": "Panneaux de 10 ou 12 mm à chants polis, montés sur supports avec du jeu pour que le verre puisse travailler. Les fonds comportent 3 m de verre surmontés d'un grillage jusqu'à 4 m ; les côtés sont en gradins.",
-        "dato": "10 ou 12 mm trempé, chants polis"
-      },
-      {
-        "n": "05",
-        "t": "Gazon et sable de silice",
-        "d": "Le gazon est déroulé, les lés sont assemblés par joint collé et les lignes sont tracées. Vient ensuite le sable de silice, brossé en plusieurs passes : c'est lui qui donne le bon rebond et maintient la fibre. Un terrain fraîchement sablé demande quelques jours de jeu pour se stabiliser.",
-        "dato": "Lignes de 5 cm · service à 6,95 m du filet"
-      },
-      {
-        "n": "06",
-        "t": "Éclairage, filet et réception",
-        "d": "Pose des projecteurs LED, tension du filet et vérification finale avec vous sur le terrain. On contrôle les hauteurs, les jeux et la fermeture des portes avant de considérer le chantier terminé.",
-        "dato": "Filet de 10 m : 0,88 m au centre, 0,92 m sur les côtés"
-      }
-    ],
-    "galeriaTitulo": "Chantiers réels",
-    "galeriaSub": "Photos de nos propres chantiers, pas de catalogue.",
-    "cierre": {
-      "titulo": "Vous avez une parcelle en tête ?",
-      "sub": "Nous venons la voir, nous mesurons et nous vous disons ce qui est réalisable. La visite et l'étude sont gratuites."
+    "cta": {
+      "title": "Vous voulez voir votre terrain en chantier ?",
+      "sub": "Nous envoyons des photos de suivi chaque semaine. Parlons de votre projet."
     }
   },
   "consent": {
     "titulo": "Utilisation de cookies",
-    "texto": "Nous utilisons des cookies internes et tiers pour mesurer l'utilisation du site et l'efficacité de nos publicités. Aucun n'est activé sans votre accord.",
-    "verPolitica": "Voir la politique de cookies",
-    "aceptar": "Tout accepter",
-    "rechazar": "Tout refuser",
-    "configurar": "Configurer",
+    "texto": "Nous utilisons des cookies pour mesurer l'audience et nos campagnes. Vous choisissez : aucun n'est activé sans votre accord.",
+    "verPolitica": "En savoir plus",
+    "aceptar": "Accepter",
+    "rechazar": "Refuser",
+    "configurar": "Personnaliser",
     "preferencias": "Préférences de cookies",
     "retirar": "Retirer mon consentement",
     "cat": {
@@ -1249,15 +1083,353 @@
     },
     "aviso": "Document indicatif fourni comme point de départ. Il ne constitue pas un conseil juridique : le conseil juridique de l'entreprise doit le relire et compléter les données d'identification avant publication."
   },
-  "lead": {
-    "or": "ou parlez-nous de votre projet",
-    "opcional": "(facultatif)",
-    "submit": "Envoyer par WhatsApp",
-    "aviso": "WhatsApp s'ouvrira avec vos informations déjà rédigées. Vous pourrez les relire avant d'envoyer.",
-    "msgIntro": "Bonjour, je souhaite un devis. Voici mes coordonnées :"
-  },
   "conversion": {
     "waDefault": "Bonjour, je souhaite un devis pour un terrain de padel.",
     "refLinea": "Réf : {ref}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Constructeur de terrains · ES · FR · DE · BE",
+      "h1": "Nous construisons votre terrain de padel ou de pickleball clé en main",
+      "sub": "Du béton aux dernières finitions. Nous coulons nous-mêmes la dalle armée : pas de kit posé sur une base sous-traitée.",
+      "note": "Réponse en français, sur WhatsApp ou par téléphone.",
+      "badges": [
+        "Devis gratuit",
+        "Prix ferme par écrit",
+        "Notre propre équipe"
+      ]
+    },
+    "products": {
+      "eyebrow": "Ce que nous construisons",
+      "title": "Trois services, une seule équipe",
+      "items": [
+        {
+          "title": "Terrains de padel",
+          "desc": "Standard, panoramique ou compétition, sur notre propre dalle en béton armé."
+        },
+        {
+          "title": "Terrains de pickleball",
+          "desc": "Un ou plusieurs terrains, seuls ou à côté du padel."
+        },
+        {
+          "title": "Couvertures et rénovation",
+          "desc": "Couvrir un terrain pour jouer toute l'année, ou rénover un terrain existant."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "title": "Nous répondons à vos questions",
+      "items": [
+        {
+          "q": "Combien coûte un terrain de padel ?",
+          "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout le clé en main."
+        },
+        {
+          "q": "Combien de temps durent les travaux ?",
+          "a": "Il faut compter le délai d'autorisation, puis le chantier. Le planning figure dans votre devis."
+        },
+        {
+          "q": "Que comprend le clé en main ?",
+          "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier technique pour l'autorisation. L'éclairage LED s'ajoute si vous le souhaitez."
+        },
+        {
+          "q": "Et le bruit pour les voisins ?",
+          "a": "C'est la première source de conflit autour d'un terrain de padel. Avant le devis, nous étudions l'implantation, l'orientation et la distance aux habitations."
+        },
+        {
+          "q": "Quelles garanties ?",
+          "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
+        },
+        {
+          "q": "Travaillez-vous hors d'Espagne ?",
+          "a": "Oui : en France, en Allemagne et en Belgique. Votre interlocuteur commercial parle français."
+        },
+        {
+          "q": "Rénovez-vous des terrains existants ?",
+          "a": "Oui, nous faisons aussi la rénovation et l'entretien. Envoyez-nous des photos de votre terrain sur WhatsApp."
+        }
+      ]
+    },
+    "cta": {
+      "title": "On parle de votre projet ?",
+      "sub": "Envoyez-nous la commune et une photo du terrain, ou appelez-nous."
+    }
+  },
+  "claimBadges": {
+    "years": "{n} ans d'expérience",
+    "projects": "+{n} projets",
+    "warranty": "Garantie {n} ans",
+    "decennale": "Assurance décennale"
+  },
+  "slab": {
+    "eyebrow": "Notre métier d'origine",
+    "title": "Tout se joue dans la dalle",
+    "intro": "Un terrain de padel, c'est une structure d'acier et de verre posée sur une dalle. Si la dalle tasse de façon inégale, la structure se tord : les portes ferment mal et les vitres travaillent en torsion. Le béton est notre métier. Nous ne le sous-traitons jamais.",
+    "diagramTitle": "Coupe du sol d'un terrain",
+    "layers": {
+      "turf": "Gazon + sable de silice",
+      "slabValue": "≥ 15 cm",
+      "slab": "Béton armé, treillis soudé",
+      "base": "Base compactée par couches",
+      "ground": "Terrain naturel"
+    },
+    "slope": "← pente de drainage calculée →",
+    "photoCaption": "Dalle coulée, vitres prêtes au montage",
+    "points": [
+      {
+        "value": "≥ 15 cm",
+        "text": "Béton armé avec treillis soudé, coulé par notre équipe."
+      },
+      {
+        "value": "Pente calculée",
+        "text": "Le drainage est calculé : l'eau s'évacue et la base reste stable."
+      },
+      {
+        "value": "Cure respectée",
+        "text": "La structure n'est montée que sur un béton qui a terminé sa cure."
+      }
+    ]
+  },
+  "buyers": {
+    "eyebrow": "Pour qui",
+    "title": "Un terrain pour chaque projet",
+    "intro": "Choisissez votre cas : le message WhatsApp est déjà rédigé.",
+    "cta": "Devis WhatsApp",
+    "items": [
+      {
+        "icon": "camping",
+        "title": "Campings",
+        "desc": "Un ou deux terrains, construits hors saison, prêts pour vos clients.",
+        "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour un camping."
+      },
+      {
+        "icon": "club",
+        "title": "Clubs et investisseurs",
+        "desc": "De deux à six terrains, du terrassement à la remise.",
+        "wa": "Bonjour, je souhaite un devis pour plusieurs terrains de padel pour un club."
+      },
+      {
+        "icon": "tennis",
+        "title": "Clubs de tennis",
+        "desc": "Le padel à côté de vos courts, sur une dalle faite pour durer.",
+        "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour notre club de tennis."
+      },
+      {
+        "icon": "villa",
+        "title": "Villas et propriétés",
+        "desc": "Un terrain sur votre propriété, implanté en tenant compte du voisinage.",
+        "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour ma propriété."
+      },
+      {
+        "icon": "hotel",
+        "title": "Hôtels",
+        "desc": "Une activité de plus pour vos clients, livrée prête à jouer.",
+        "wa": "Bonjour, je souhaite un devis pour un terrain de padel pour un hôtel."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Notre méthode",
+    "title": "4 étapes, de l'étude à la remise",
+    "items": [
+      {
+        "title": "Étude du terrain et vérifications préalables",
+        "desc": "Sol, accès, implantation, orientation et distance aux voisins.",
+        "duration": ""
+      },
+      {
+        "title": "Devis ferme et dossier",
+        "desc": "Prix ferme par écrit, et le dossier technique pour votre autorisation.",
+        "duration": ""
+      },
+      {
+        "title": "Construction par notre équipe",
+        "desc": "Sans chaîne de sous-traitants. Des photos de suivi chaque semaine.",
+        "duration": ""
+      },
+      {
+        "title": "Remise prête à jouer",
+        "desc": "Le terrain vous est remis prêt à jouer.",
+        "duration": ""
+      }
+    ]
+  },
+  "projectsTeaser": {
+    "eyebrow": "Réalisations",
+    "title": "Nos chantiers, nos photos"
+  },
+  "garden": {
+    "badge": "Bientôt disponible",
+    "title": "Votre terrain dans votre jardin",
+    "text": "Bientôt : envoyez une photo de votre jardin et recevez une projection de votre futur terrain."
+  },
+  "ctaBand": {
+    "eyebrow": "Devis gratuit"
+  },
+  "projectsData": {
+    "parvis": {
+      "tag": "Panoramique",
+      "title": "Terrain vitré sur parvis béton"
+    },
+    "tres": {
+      "tag": "3 terrains",
+      "title": "Trois terrains alignés, vue aérienne"
+    },
+    "dos": {
+      "tag": "2 terrains",
+      "title": "Deux terrains le long d'un mur"
+    },
+    "urbana": {
+      "tag": "Panoramique",
+      "title": "Terrains panoramiques en ville"
+    },
+    "rural": {
+      "tag": "Panoramique",
+      "title": "Terrain panoramique, zone rurale"
+    },
+    "industrial": {
+      "tag": "Padel",
+      "title": "Terrain en zone industrielle"
+    },
+    "cristalJardin": {
+      "tag": "Padel",
+      "title": "Terrain vitré, arbres en arrière-plan"
+    },
+    "arboleda": {
+      "tag": "Jardin",
+      "title": "Terrain entouré de haies et d'arbres"
+    },
+    "campo": {
+      "tag": "Padel",
+      "title": "Terrain vitré en pleine campagne"
+    },
+    "pickleball": {
+      "tag": "Pickleball",
+      "title": "Plusieurs terrains de pickleball"
+    },
+    "losa": {
+      "tag": "Chantier",
+      "title": "Dalle coulée, vitres prêtes au montage"
+    },
+    "terminada": {
+      "tag": "Remise",
+      "title": "Terrain tout juste terminé"
+    }
+  },
+  "promises": {
+    "items": [
+      {
+        "title": "Prix ferme par écrit",
+        "desc": "Ce que vous signez est ce que vous payez."
+      },
+      {
+        "title": "Notre propre équipe",
+        "desc": "Pas de chaîne de sous-traitants sur votre chantier."
+      },
+      {
+        "title": "Dalle comprise",
+        "desc": "La dalle en béton armé, nous la coulons nous-mêmes, toujours."
+      },
+      {
+        "title": "Photos chaque semaine",
+        "desc": "Vous suivez le chantier à distance."
+      }
+    ]
+  },
+  "landings": {
+    "fr": {
+      "meta": {
+        "title": "Construction de terrain de padel clé en main | Pádel & Pickleball Albufera",
+        "description": "Terrain de padel clé en main, de la dalle en béton armé au dernier filet. Notre propre équipe, prix ferme par écrit, réponse en français sur WhatsApp."
+      },
+      "hero": {
+        "eyebrow": "Constructeur · Sollana (Valence)",
+        "h1": "Votre terrain de padel clé en main, de la dalle au dernier filet.",
+        "sub": "Nous venons du béton. La dalle armée, nous la coulons nous-mêmes : pas de kit posé sur une base sous-traitée.",
+        "note": "Un interlocuteur commercial francophone vous répond.",
+        "badges": [
+          "Devis gratuit",
+          "Prix ferme par écrit",
+          "Notre propre équipe"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Clé en main",
+        "title": "Ce qu'un prix de kit ne comprend pas",
+        "intro": "Un kit, c'est la structure en acier et les vitres. Tout ce qui se trouve dessous et autour reste à votre charge. Chez nous, tout est compris dans le même devis.",
+        "note": "Pas de prix sur cette page : chaque terrain dépend du sol, de l'accès et du modèle. Devis écrit après l'étude de votre terrain.",
+        "listTitle": "Notre devis clé en main",
+        "included": "Inclus",
+        "items": [
+          "Terrassement",
+          "Dalle en béton armé",
+          "Drainage",
+          "Transport",
+          "Montage",
+          "Dossier d'urbanisme"
+        ]
+      },
+      "checks": {
+        "eyebrow": "Avant de signer",
+        "title": "Urbanisme, bruit, terrain : on vérifie avant",
+        "items": [
+          {
+            "title": "Déclaration préalable ou permis de construire",
+            "desc": "Selon la commune et le projet, il faut une déclaration préalable ou un permis de construire, en particulier pour un terrain couvert. Nous préparons le dossier technique de votre demande."
+          },
+          {
+            "title": "Le bruit et vos voisins",
+            "desc": "C'est la première source de conflit. Avant le devis, nous étudions l'orientation du terrain et la distance aux habitations."
+          },
+          {
+            "title": "Ce que nous vérifions sur place",
+            "desc": "La nature du sol, l'accès des engins, la pente et l'évacuation des eaux, l'orientation, la distance aux voisins et l'arrivée électrique."
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Questions fréquentes",
+        "title": "Nous répondons à vos questions",
+        "items": [
+          {
+            "q": "Combien coûte un terrain de padel ?",
+            "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout ce qui est listé plus haut."
+          },
+          {
+            "q": "Combien de temps durent les travaux ?",
+            "a": "Il faut compter le délai d'autorisation, puis le chantier. Le planning figure dans votre devis."
+          },
+          {
+            "q": "Que comprend le clé en main ?",
+            "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier d'urbanisme. L'éclairage LED s'ajoute si vous le souhaitez."
+          },
+          {
+            "q": "Faut-il une autorisation ?",
+            "a": "Oui, en général : déclaration préalable ou permis de construire selon la commune et le projet, en particulier pour un terrain couvert. Nous préparons le dossier technique."
+          },
+          {
+            "q": "Et le bruit pour les voisins ?",
+            "a": "Avant le devis, nous étudions l'implantation, l'orientation et la distance aux habitations."
+          },
+          {
+            "q": "Quelles garanties ?",
+            "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
+          },
+          {
+            "q": "Travaillez-vous en France ?",
+            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Votre interlocuteur commercial parle français."
+          },
+          {
+            "q": "Rénovez-vous des terrains existants ?",
+            "a": "Oui, nous faisons aussi la rénovation et l'entretien. Envoyez-nous des photos de votre terrain sur WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "On parle de votre terrain ?",
+        "sub": "Envoyez-nous la commune et une photo de l'emplacement. Réponse en français."
+      }
+    }
   }
 }

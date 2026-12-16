@@ -29,10 +29,6 @@ export default async function PadelPage({
   setRequestLocale(locale);
 
   return (
-    <ServicePage
-      ns="padel"
-      idPrefix="pd"
-      waBaseMessage="Hola, quiero un presupuesto para construir una pista de pádel."
-    />
+    <ServicePage ns="padel" />
   );
 }

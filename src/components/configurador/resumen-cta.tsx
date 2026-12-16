@@ -19,31 +19,32 @@ interface ResumenProps {
 // editarlo antes de enviar.
 export function ResumenCta({ estado, t, waHref, onWhatsapp }: ResumenProps) {
   return (
-    <section className="mt-10 rounded-2xl border border-[#E2DFD6] bg-[#17191B] p-6 text-[#EDEBE5]">
-      <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--acc)]">
+    <section className="mt-10 rounded-[12px] bg-dark p-6 text-white">
+      <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-acc">
         {t("resumen.eyebrow", { ref: referencia(estado) })}
       </span>
-      <h2 className="font-display mt-2 text-[24px] font-bold uppercase leading-[1.05]">
+      <h2 className="font-display mt-2 text-[26px] font-bold uppercase leading-[0.95]">
         {t("resumen.titulo")}
       </h2>
-      <p className="mt-2 max-w-[46ch] text-[14px] leading-[1.55] text-[#C9CDD0]">
+      <p className="mt-2 max-w-[46ch] text-[14px] leading-[1.55] text-on-dark">
         {t("resumen.sub")}
       </p>
 
       <div className="mt-5 flex flex-col gap-2.5 min-[560px]:flex-row">
-        <Button variant="whatsapp" asChild className="min-[560px]:flex-1">
+        <Button variant="whatsapp" size="wrap" asChild className="min-[560px]:flex-1">
           <a href={waHref} onClick={onWhatsapp} target="_blank" rel="noopener noreferrer">
             <WhatsappIcon className="size-5" />
             {t("resumen.whatsapp")}
           </a>
         </Button>
-        <Button variant="outline" asChild className="min-[560px]:flex-1">
+        <Button variant="outline" size="wrap" asChild className="min-[560px]:flex-1">
           <PhoneLink placement="configurador">
             <Phone className="size-5" />
             {t("resumen.telefono")} · <PhoneNumber />
           </PhoneLink>
         </Button>
       </div>
+      <p className="mt-3 text-[12.5px] leading-[1.5] text-on-dark-2">{t("resumen.note")}</p>
     </section>
   );
 }

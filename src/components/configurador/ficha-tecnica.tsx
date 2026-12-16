@@ -18,26 +18,26 @@ export function FichaTecnica({ estado, t }: FichaProps) {
         <h2 className="font-display text-[19px] font-bold uppercase tracking-[-0.01em]">
           {t("ficha.titulo")}
         </h2>
-        <span className="font-mono text-[11px] tracking-[0.06em] text-[var(--accd)]">
+        <span className="font-semibold text-[11px] tracking-[0.06em] text-acc-ink">
           {t("ficha.ref", { ref: referencia(estado) })}
         </span>
       </div>
 
       <dl
         aria-live="polite"
-        className="overflow-hidden rounded-xl border border-[#E2DFD6] bg-white"
+        className="overflow-hidden rounded-xl border border-line-2 bg-white"
       >
         {filas.map((f) => (
           <div
             key={f.label}
-            className={`flex justify-between gap-4 border-b border-[#EDEBE4] px-4 py-3 text-[14px] last:border-0 ${
-              f.destaca ? "bg-[var(--acc)]/[.08]" : ""
+            className={`flex justify-between gap-4 border-b border-line-soft px-4 py-3 text-[14px] last:border-0 ${
+              f.destaca ? "bg-acc/[.08]" : ""
             }`}
           >
-            <dt className="shrink-0 text-[#7A7E82]">{f.label}</dt>
+            <dt className="shrink-0 text-muted">{f.label}</dt>
             <dd
               className={`text-right font-medium ${
-                f.destaca ? "text-[var(--accd)]" : "text-[#1A1C1E]"
+                f.destaca ? "text-acc-ink" : "text-ink"
               }`}
             >
               {f.value}

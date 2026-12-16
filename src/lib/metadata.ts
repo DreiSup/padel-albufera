@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { getPathname } from "@/i18n/navigation";
-import { routing, type AppPathname } from "@/i18n/routing";
+import { routing, SITE_LOCALES, type AppPathname } from "@/i18n/routing";
 
 // Alternantes de idioma (hreflang) y canonical, en un solo sitio.
 //
@@ -20,7 +20,7 @@ export function alternatesDe(locale: string, ruta: AppPathname): Metadata["alter
     canonical: rutaLocalizada(locale, ruta),
     languages: {
       ...Object.fromEntries(
-        routing.locales.map((l) => [l, rutaLocalizada(l, ruta)]),
+        SITE_LOCALES.map((l) => [l, rutaLocalizada(l, ruta)]),
       ),
       "x-default": rutaLocalizada(routing.defaultLocale, ruta),
     },

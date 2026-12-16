@@ -195,7 +195,7 @@ export function Configurador3D({ intro, social, faq }: Props) {
         t={tt}
       />
 
-      <div className="mx-auto max-w-[640px] px-5 pb-[120px] pt-7 min-[1100px]:mx-0 min-[1100px]:h-[calc(100vh-74px)] min-[1100px]:max-w-none min-[1100px]:overflow-y-auto min-[1100px]:border-l min-[1100px]:border-[#E2DFD6] min-[1100px]:px-8 min-[1100px]:pb-10">
+      <div className="mx-auto max-w-[640px] px-5 pb-[120px] pt-7 min-[1100px]:mx-0 min-[1100px]:h-[calc(100vh-74px)] min-[1100px]:max-w-none min-[1100px]:overflow-y-auto min-[1100px]:border-l min-[1100px]:border-line-2 min-[1100px]:px-8 min-[1100px]:pb-10">
         {intro}
         <div className="mt-6">
           <Controles estado={estado} onSelect={seleccionar} t={tt} />
@@ -221,13 +221,13 @@ export function Configurador3D({ intro, social, faq }: Props) {
           onClick={onWhatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex h-[58px] flex-1 items-center justify-center gap-2 bg-[#25D366] text-[15.5px] font-bold text-[#062B14]"
+          className="flex h-[58px] flex-1 items-center justify-center gap-2 bg-wa text-[15.5px] font-bold text-wa-ink"
         >
           <WhatsappIcon className="size-5" /> {t("barra.whatsapp")}
         </a>
         <PhoneLink
           placement="configurador"
-          className="flex h-[58px] flex-1 items-center justify-center gap-2 bg-[var(--acc)] text-[15.5px] font-bold text-[#07130C]"
+          className="flex h-[58px] flex-1 items-center justify-center gap-2 bg-acc text-[15.5px] font-bold text-acc-fg"
         >
           <Phone className="size-5" /> {t("barra.telefono")}
         </PhoneLink>

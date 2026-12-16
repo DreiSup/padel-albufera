@@ -15,9 +15,13 @@ const buttonVariants = cva(
         whatsapp: "bg-[#25D366] text-[#062B14] hover:brightness-95",
         ghost:
           "bg-transparent border-[1.5px] border-[#C9C5BA] text-[#1A1C1E] hover:bg-black/5",
+        // Teléfono sobre fondo claro (diseño v2): relleno oscuro.
+        dark: "bg-ink text-white hover:bg-[#2B2F33]",
       },
       size: {
         default: "h-[54px] px-[22px]",
+        // Para textos largos que deben partir línea en móvil (configurador).
+        wrap: "min-h-[54px] whitespace-normal px-[22px] py-3 text-center",
         sm: "h-11 px-4 text-sm",
       },
     },

@@ -38,7 +38,7 @@ export function Visor({
   t,
 }: VisorProps) {
   return (
-    <div className="sticky top-16 z-20 bg-[#DFDDD6] min-[1100px]:top-[74px]">
+    <div className="sticky top-16 z-20 bg-field min-[1100px]:top-[74px]">
       <div
         ref={contenedorRef}
         className="relative aspect-[4/3] max-h-[52vh] w-full overflow-hidden bg-gradient-to-b from-[#cfd3d2] to-[#e2ded6] min-[1100px]:aspect-auto min-[1100px]:max-h-none min-[1100px]:h-[calc(100vh-74px)]"
@@ -67,13 +67,13 @@ export function Visor({
         />
 
         {!ready && (
-          <div className="pointer-events-none absolute inset-0 grid place-content-center text-center font-mono text-[11px] uppercase tracking-[0.14em] text-[#5d6360]">
+          <div className="pointer-events-none absolute inset-0 grid place-content-center text-center font-semibold text-[11px] uppercase tracking-[0.14em] text-ink-2">
             {t("visor.cargando")}
           </div>
         )}
 
         {/* Etiqueta de medida arriba a la izquierda */}
-        <span className="pointer-events-none absolute left-2.5 top-2.5 rounded-sm bg-[#F2F1ED]/70 px-2 py-1 font-mono text-[10.5px] tracking-[0.1em] text-[#3b423f]">
+        <span className="pointer-events-none absolute left-2.5 top-2.5 rounded-md bg-page/85 px-2 py-1 font-semibold text-[10.5px] tracking-[0.1em] text-ink">
           {medida}
         </span>
 
@@ -88,10 +88,10 @@ export function Visor({
                   type="button"
                   aria-pressed={activa}
                   onClick={() => onVista(v)}
-                  className={`shrink-0 rounded-sm border px-2.5 py-1.5 font-mono text-[10.5px] uppercase leading-none tracking-[0.08em] backdrop-blur-[6px] ${
+                  className={`shrink-0 inline-flex min-h-11 items-center rounded-md border px-3 font-semibold text-[11px] uppercase leading-none tracking-[0.08em] backdrop-blur-[6px] ${
                     activa
-                      ? "border-[#1C201E] bg-[#1C201E] text-[#F2F1ED]"
-                      : "border-[#1C201E]/15 bg-[#F2F1ED]/85 text-[#1C201E]"
+                      ? "border-dark bg-dark text-white"
+                      : "border-ink/15 bg-page/85 text-ink"
                   }`}
                 >
                   {t(`visor.vistas.${v}`)}
@@ -105,10 +105,10 @@ export function Visor({
               onClick={onToggleCalidad}
               aria-pressed={alta}
               title={t("visor.calidadTitle")}
-              className={`flex items-center gap-1 rounded-sm border px-2.5 py-1.5 font-mono text-[10.5px] uppercase leading-none tracking-[0.08em] backdrop-blur-[6px] ${
+              className={`flex items-center gap-1 inline-flex min-h-11 items-center rounded-md border px-3 font-semibold text-[11px] uppercase leading-none tracking-[0.08em] backdrop-blur-[6px] ${
                 alta
-                  ? "border-[#1C201E] bg-[#1C201E] text-[#F2F1ED]"
-                  : "border-[#1C201E]/15 bg-[#F2F1ED]/85 text-[#1C201E]"
+                  ? "border-dark bg-dark text-white"
+                  : "border-ink/15 bg-page/85 text-ink"
               }`}
             >
               <Sparkles className="size-3.5" />
@@ -117,7 +117,7 @@ export function Visor({
             <button
               type="button"
               onClick={onToggleNoche}
-              className="flex items-center gap-1 rounded-sm border border-[#1C201E]/15 bg-[#F2F1ED]/85 px-2.5 py-1.5 font-mono text-[10.5px] uppercase leading-none tracking-[0.08em] backdrop-blur-[6px] text-[#1C201E]"
+              className="flex min-h-11 items-center gap-1 rounded-md border border-ink/15 bg-page/85 px-3 font-semibold text-[11px] uppercase leading-none tracking-[0.08em] backdrop-blur-[6px] text-ink"
             >
               {noche ? <Sun className="size-3.5" /> : <Moon className="size-3.5" />}
               {noche ? t("visor.dia") : t("visor.noche")}

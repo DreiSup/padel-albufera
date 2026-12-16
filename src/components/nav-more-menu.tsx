@@ -4,13 +4,15 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { MORE_NAV_ROUTES } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export function NavMoreMenu({ className }: { className?: string }) {
   const [open, setOpen] = useState(false);
   const t = useTranslations();
+  const pathname = usePathname();
+  const activo = MORE_NAV_ROUTES.some((r) => r.href === pathname);
   const rootRef = useRef<HTMLDivElement>(null);
   const openRef = useRef(open);
 
@@ -44,7 +46,10 @@ export function NavMoreMenu({ className }: { className?: string }) {
         }}
         aria-haspopup="menu"
         aria-expanded={open}
-        className="flex shrink-0 cursor-pointer items-center gap-1 text-sm font-semibold whitespace-nowrap text-[#1A1C1E] hover:text-[var(--accd)]"
+        className={cn(
+          "flex shrink-0 cursor-pointer items-center gap-1 border-b-2 py-2.5 text-sm font-semibold whitespace-nowrap hover:text-acc-ink",
+          activo ? "border-acc text-acc-ink" : "border-transparent text-ink"
+        )}
       >
         {t("nav.more")}
         <ChevronDown className={cn("size-3.5 transition-transform", open && "rotate-180")} />
@@ -53,7 +58,7 @@ export function NavMoreMenu({ className }: { className?: string }) {
       {open && (
         <ul
           role="menu"
-          className="absolute left-0 top-[calc(100%+14px)] z-50 min-w-[180px] overflow-hidden rounded-lg border border-[#E2DFD6] bg-white py-1 shadow-[0_10px_30px_rgba(0,0,0,0.14)]"
+          className="absolute left-0 top-[calc(100%+12px)] z-50 w-[230px] overflow-hidden rounded-[10px] border border-line-2 bg-white shadow-[0_8px_24px_rgba(0,0,0,0.10)]"
         >
           {MORE_NAV_ROUTES.map((link) => (
             <li key={link.key}>
@@ -61,7 +66,11 @@ export function NavMoreMenu({ className }: { className?: string }) {
                 href={link.href}
                 onClick={() => setOpen(false)}
                 role="menuitem"
-                className="block cursor-pointer px-3.5 py-2.5 text-sm font-semibold text-[#33363A] hover:bg-[#F8F7F3] hover:text-[var(--accd)]"
+                aria-current={link.href === pathname ? "page" : undefined}
+                className={cn(
+                  "flex min-h-11 cursor-pointer items-center border-t border-line-soft px-3.5 text-sm font-semibold hover:bg-page hover:text-acc-ink",
+                  link.href === pathname ? "text-acc-ink" : "text-ink"
+                )}
               >
                 {t(`nav.${link.key}`)}
               </Link>

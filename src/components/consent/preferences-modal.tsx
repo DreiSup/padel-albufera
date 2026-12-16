@@ -11,7 +11,7 @@ const OPCIONALES = ["analitica", "marketing"] as const;
 
 export function PreferencesModal() {
   const t = useTranslations("consent");
-  const { consent, preferencesOpen, closePreferences, savePreferences, acceptAll } =
+  const { consent, preferencesOpen, closePreferences, savePreferences, acceptAll, rejectAll } =
     useConsent();
   const tituloId = useId();
   const panelRef = useRef<HTMLDivElement>(null);
@@ -110,16 +110,27 @@ export function PreferencesModal() {
           ))}
         </div>
 
-        <div className="mt-6 flex flex-col gap-2.5 min-[480px]:flex-row">
-          <Button
-            variant="ghost"
-            className="min-[480px]:flex-1"
-            onClick={() => savePreferences(prefs)}
-          >
+        {/* Rechazar y aceptar con el mismo estilo y peso (CNIL/AEPD). Antes el
+            panel no tenía «Rechazar todo» (PENDIENTES 1.4). */}
+        <div className="mt-6 flex flex-col gap-2.5">
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={rejectAll}
+              className="h-11 flex-1 cursor-pointer rounded-lg border-[1.5px] border-dark bg-dark text-sm font-bold text-white hover:bg-[#2B2F33]"
+            >
+              {t("rechazar")}
+            </button>
+            <button
+              type="button"
+              onClick={acceptAll}
+              className="h-11 flex-1 cursor-pointer rounded-lg border-[1.5px] border-dark bg-dark text-sm font-bold text-white hover:bg-[#2B2F33]"
+            >
+              {t("aceptar")}
+            </button>
+          </div>
+          <Button variant="ghost" size="sm" onClick={() => savePreferences(prefs)}>
             {t("panel.guardar")}
-          </Button>
-          <Button className="min-[480px]:flex-1" onClick={acceptAll}>
-            {t("aceptar")}
           </Button>
         </div>
       </div>

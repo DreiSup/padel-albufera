@@ -29,10 +29,6 @@ export default async function PickleballPage({
   setRequestLocale(locale);
 
   return (
-    <ServicePage
-      ns="pickleball"
-      idPrefix="pk"
-      waBaseMessage="Hola, quiero un presupuesto para construir una pista de pickleball."
-    />
+    <ServicePage ns="pickleball" />
   );
 }

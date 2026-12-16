@@ -1,305 +1,70 @@
 {
   "_locale": "de",
   "nav": {
-    "home": "Start",
-    "padel": "Padel-Courts",
-    "pickleball": "Pickleball-Courts",
-    "projects": "Projekte",
-    "process": "Ablauf",
+    "home": "Startseite",
+    "padel": "Padelplätze",
+    "pickleball": "Pickleballplätze",
+    "process": "Unsere Methode",
     "about": "Über uns",
     "contact": "Kontakt",
     "configurator": "3D-Konfigurator",
-    "construction": "Wie gebaut wird",
-    "more": "Mehr"
+    "construction": "So bauen wir",
+    "more": "Mehr",
+    "processShort": "Methode",
+    "projects": "Referenzen"
   },
   "common": {
     "whatsapp": "WhatsApp",
-    "whatsappDirect": "Direkt per WhatsApp",
+    "whatsappDirect": "WhatsApp direkt",
     "call": "Anrufen",
     "callNow": "Jetzt anrufen",
     "requestQuote": "Kostenloses Angebot",
     "seeDetails": "Details ansehen",
-    "waMessage": "Hallo, ich möchte ein Angebot für den Bau eines Courts.",
-    "languages": "ES · FR · EN · DE · NL"
-  },
-  "hero": {
-    "eyebrow": "Sportplatzbau · ES · FR · DE · BE",
-    "h1": "Wir bauen Ihren Padel- oder Pickleball-Court schlüsselfertig",
-    "sub": "Vom Beton bis zum letzten Feinschliff. 17 Jahre Sportstättenbau. 10 Jahre Garantie.",
-    "badges": [
-      "17+ Jahre",
-      "+120 Projekte",
-      "10 Jahre Garantie",
-      "ES · FR · DE · BE"
-    ]
-  },
-  "proof": {
-    "title": "Sie vertrauen uns"
-  },
-  "build": {
-    "eyebrow": "Was wir bauen",
-    "title": "Ein Court für jedes Projekt",
-    "from": "ab",
-    "onRequest": "Preis auf Anfrage",
-    "custom": "individuelles Projekt",
-    "cards": [
-      {
-        "title": "Padel-Court Standard",
-        "desc": "Die meistgefragte Konfiguration für Vereine und Wohnanlagen."
-      },
-      {
-        "title": "Panorama-Padel-Court",
-        "desc": "Glas ohne Zwischenpfosten: maximale Sicht, Premium-Finish."
-      },
-      {
-        "title": "Pickleball-Court",
-        "desc": "Die am schnellsten wachsende Sportart Europas – auf halbem Raum."
-      },
-      {
-        "title": "Court nach Maß / Überdachungen",
-        "desc": "Überdachungen, Einhausungen und Sonderprojekte nach Maß."
-      }
-    ]
+    "waMessage": "Hallo, ich möchte ein Angebot für den Bau eines Padelplatzes.",
+    "languages": "ES · FR · EN · DE · NL",
+    "writeWhatsapp": "Per WhatsApp schreiben",
+    "mobileNav": "Mobiles Menü",
+    "languageLabel": "Sprache: {name}",
+    "mainNav": "Hauptnavigation",
+    "menu": "Menü",
+    "closeMenu": "Menü schließen"
   },
   "projects": {
     "hero": {
-      "eyebrow": "Portfolio · 4 Länder",
-      "h1": "Realisierte Projekte",
-      "sub": "Padel, Pickleball und Überdachungen, geliefert von unserem Team. Alles hier ist real."
+      "eyebrow": "Proyectos",
+      "h1": "Nuestras obras, nuestras fotos",
+      "sub": "Solo fotos de nuestras propias obras."
     },
     "filters": {
-      "all": "Alle",
-      "padel": "Padel",
-      "pano": "Panorama",
-      "pkb": "Pickleball",
-      "cub": "Überdachungen",
-      "es": "Spanien",
-      "fr": "Frankreich"
+      "all": "Todos",
+      "padel": "Pádel",
+      "pickleball": "Pickleball",
+      "obra": "Obras"
     },
-    "detail": {
-      "cliente": "Kunde",
-      "ubicacion": "Standort",
-      "tipo": "Typ",
-      "plazo": "Zeitraum",
-      "alcance": "Umfang",
-      "cta": "So etwas will ich"
-    },
+    "filtersLabel": "Filtrar proyectos",
+    "note": "Todas las fotos son de obras hechas por nuestro equipo.",
     "cta": {
-      "eyebrow": "Der nächste könnte Ihrer sein",
-      "title": "So etwas für Ihre Anlage?",
-      "sub": "Sagen Sie uns Ihr Projekt und wir senden ein Festpreisangebot innerhalb von 48 h."
+      "title": "¿La próxima pista es la tuya?",
+      "sub": "Envíanos el municipio y una foto del sitio, o llámanos."
     }
   },
   "process": {
     "hero": {
-      "eyebrow": "So arbeiten wir",
-      "h1": "Vom Termin zur Übergabe, ohne Überraschungen",
-      "sub": "Ein einziger Ansprechpartner, Festpreis schriftlich und ein vertraglich zugesicherter Termin."
+      "eyebrow": "Nuestro método",
+      "h1": "4 pasos, de la visita a la entrega",
+      "sub": "De la visita gratuita a la entrega de llaves: precio cerrado por escrito y nuestro propio equipo."
     },
-    "timeline": {
-      "eyebrow": "Der Ablauf",
-      "title": "4 Phasen, ein Verantwortlicher",
-      "phaseLabel": "Phase",
-      "steps": [
-        {
-          "t": "Kostenloser Termin und Studie",
-          "dur": "48–72 h",
-          "tag": "Kostenlos und unverbindlich",
-          "d": "Wir kommen auf Ihr Grundstück, messen, prüfen Zufahrt, Boden und Vorschriften und klären Ihre Fragen persönlich.",
-          "deliv": [
-            "Absteckung und Aufmaß",
-            "Machbarkeitsstudie",
-            "Modellempfehlung"
-          ]
-        },
-        {
-          "t": "Projekt und Festpreisangebot",
-          "dur": "3–5 Tage",
-          "tag": "Endpreis schriftlich",
-          "d": "Wir erstellen technisches Konzept, Pläne und detailliertes Angebot. Der unterschriebene Preis ist der Zahlpreis.",
-          "deliv": [
-            "Technisches Konzept und Pläne",
-            "Festpreis ohne offene Posten",
-            "Unterlagen für die Genehmigung"
-          ]
-        },
-        {
-          "t": "Bau mit verbindlichem Termin",
-          "dur": "4–8 Wochen",
-          "tag": "Eigenes Team",
-          "d": "Wir bauen mit eigenem Team, ohne verkettete Subunternehmer, und senden wöchentlich Fortschrittsfotos.",
-          "deliv": [
-            "Fundament und Tiefbau",
-            "Montage von Struktur und Glas",
-            "Wöchentliche Fortschrittsfotos"
-          ]
-        },
-        {
-          "t": "Übergabe spielfertig",
-          "dur": "1 Tag + Service",
-          "tag": "10 Jahre Garantie",
-          "d": "Endabnahme mit Ihnen, Übergabe der dokumentierten Garantie und Wartungsplan. Und wir bleiben danach erreichbar.",
-          "deliv": [
-            "Gemeinsamer Test und Abnahme",
-            "10 Jahre Garantie schriftlich",
-            "Wartungsplan nach Übergabe"
-          ]
-        }
-      ]
-    },
-    "midCta": {
-      "title": "Passt dieser Ablauf für Sie?",
-      "sub": "Fordern Sie Ihren kostenlosen Vor-Ort-Termin an, wir starten mit Phase 1."
-    },
-    "pledges": {
-      "eyebrow": "Unsere Zusagen",
-      "title": "Was wir unterschreiben, halten wir",
-      "items": [
-        {
-          "t": "Festpreis",
-          "d": "Keine offenen Posten oder Mehrkosten in letzter Minute. Was Sie unterschreiben, zahlen Sie."
-        },
-        {
-          "t": "Verbindlicher Termin",
-          "d": "Der Liefertermin steht im Vertrag, keine optimistische Schätzung."
-        },
-        {
-          "t": "Volle Transparenz",
-          "d": "Wöchentliche Fortschrittsfotos und ein einziger Ansprechpartner während des gesamten Baus."
-        },
-        {
-          "t": "Echte Garantie",
-          "d": "10 Jahre schriftlich und Wartungsservice in allen 4 Ländern."
-        }
-      ],
-      "sealYears": "10",
-      "sealWord": "Jahre Garantie",
-      "sealNote": "Schriftlich auf Struktur und Bauarbeiten, in allen 4 Ländern."
-    },
-    "faq": {
-      "eyebrow": "Häufige Fragen",
-      "title": "Fragen zum Ablauf",
-      "items": [
-        {
-          "q": "Sind Termin und Angebot kostenlos?",
-          "a": "Ja. Phase 1 — Termin, Aufmaß und Machbarkeitsstudie — ist völlig kostenlos und unverbindlich."
-        },
-        {
-          "q": "Kann sich der Preis während des Baus ändern?",
-          "a": "Nein, außer Sie wünschen Umfangsänderungen. Das Angebot ist ein Festpreis ohne offene Posten."
-        },
-        {
-          "q": "Vergeben Sie den Bau an Subunternehmer?",
-          "a": "Wir bauen mit eigenem Team. Wenn ein einzelnes Gewerk einen Spezialisten erfordert, bleiben wir Ihr einziger Ansprechpartner und für das Ergebnis verantwortlich."
-        },
-        {
-          "q": "Wie verfolge ich den Fortschritt aus der Ferne?",
-          "a": "Wir senden wöchentlich Fortschrittsfotos per WhatsApp oder E-Mail. Besonders nützlich für Projekte in Frankreich, Deutschland und Belgien."
-        },
-        {
-          "q": "Was passiert nach der Übergabe?",
-          "a": "Sie erhalten die 10-Jahres-Garantie schriftlich und einen Wartungsplan. Wir bleiben für den Service erreichbar."
-        }
-      ]
-    },
-    "cta": {
-      "eyebrow": "Beginnen Sie mit dem kostenlosen Termin",
-      "title": "Phase 1 kostet Sie nichts",
-      "sub": "Buchen Sie den technischen Termin und die Machbarkeitsstudie. Kostenlos und unverbindlich."
+    "why": {
+      "eyebrow": "Warum wir",
+      "title": "Solide gebaut, ohne Kleingedrucktes"
     }
   },
-  "stats": {
-    "labels": [
-      "Jahre Erfahrung",
-      "gelieferte Projekte",
-      "Jahre Garantie",
-      "Länder in Europa"
-    ]
-  },
-  "testimonials": {
-    "eyebrow": "Referenzen",
-    "title": "Das sagen unsere Kunden",
-    "googleNote": "Durchschnittsbewertung bei Google Reviews"
-  },
-  "why": {
-    "eyebrow": "Warum wir",
-    "title": "Seriöser Bau, ohne Kleingedrucktes",
-    "items": [
-      {
-        "title": "Festpreisgarantie",
-        "desc": "Endpreis schriftlich vor Baubeginn. Was Sie unterschreiben, zahlen Sie."
-      },
-      {
-        "title": "Erstklassige Materialien",
-        "desc": "Wettkampfrasen, 12-mm-Sicherheitsglas und verzinkte Stahlkonstruktion."
-      },
-      {
-        "title": "10 Jahre Garantie",
-        "desc": "Schriftlich, mit Wartungsservice in allen 4 Ländern."
-      }
-    ]
-  },
-  "video": {
-    "eyebrow": "Die Baustelle in Bewegung",
-    "title": "So entsteht ein Court",
-    "caption": "Echtes Baustellenvideo"
-  },
-  "faq": {
-    "eyebrow": "Häufige Fragen",
-    "title": "Wir beantworten Ihre Fragen",
-    "items": [
-      {
-        "q": "Was kostet der Bau eines Padel-Courts?",
-        "a": "Der Endpreis hängt vom Modell, dem Gelände, der Zufahrt und der Ausstattung ab. Wir nennen ihn Ihnen schriftlich und unverbindlich nach dem kostenlosen technischen Termin."
-      },
-      {
-        "q": "Wie lange dauert der Bau?",
-        "a": "Zwischen 4 und 8 Wochen ab Baubeginn, je nach Fundament und Modell. Der Termin wird vertraglich zugesichert."
-      },
-      {
-        "q": "Was umfasst schlüsselfertig?",
-        "a": "Alles: Erdarbeiten, Bodenplatte, Konstruktion, Sicherheitsglas, Rasen, LED-Beleuchtung und Genehmigungen. Wir übergeben den Court spielfertig."
-      },
-      {
-        "q": "Arbeiten Sie außerhalb Spaniens?",
-        "a": "Ja. Wir bauen in Frankreich, Deutschland und Belgien mit demselben eigenen Team und derselben Garantie wie in Spanien."
-      },
-      {
-        "q": "Welche Garantie bieten Sie?",
-        "a": "10 Jahre schriftlich auf Konstruktion und Bauarbeiten, plus Wartungsservice nach der Übergabe."
-      },
-      {
-        "q": "Sanieren Sie bestehende Courts?",
-        "a": "Ja: Austausch von Rasen, Glas, Netzen und Beleuchtung sowie Umbau von Tennisplätzen in Padel- oder Pickleball-Courts."
-      }
-    ]
-  },
-  "cta": {
-    "eyebrow": "Kostenloses Angebot",
-    "title": "Sprechen wir über Ihr Projekt?",
-    "sub": "Kostenloses, unverbindliches Angebot innerhalb von 48 h. Ohne Kleingedrucktes.",
-    "nameLabel": "Name",
-    "namePh": "Ihr Name",
-    "phoneLabel": "Telefon",
-    "emailLabel": "E-Mail",
-    "emailPh": "ihre@email.com",
-    "typeLabel": "Projektart",
-    "typeOptions": [
-      "Padel-Court",
-      "Panorama-Padel",
-      "Pickleball",
-      "Überdachung / Einhausung",
-      "Sanierung",
-      "Sonstiges"
-    ]
-  },
   "footer": {
-    "tagline": "Bau von Padel- und Pickleball-Courts in Spanien, Frankreich, Deutschland und Belgien",
+    "tagline": "Bau von Padel- und Pickleballplätzen in Spanien, Frankreich, Deutschland und Belgien.",
     "navTitle": "Navigation",
     "contactTitle": "Kontakt",
-    "responseNote": "WhatsApp · Antwort < 1 h an Werktagen",
-    "hours": "Mo–Fr · 8:00–18:00",
-    "zonesTitle": "Servicegebiete",
+    "hours": "Mo–Fr · 8–18 Uhr (MEZ)",
+    "zonesTitle": "Einsatzgebiete",
     "zones": [
       "Region Valencia",
       "Übriges Spanien",
@@ -307,443 +72,524 @@
       "Deutschland",
       "Belgien"
     ],
-    "badgeWarranty": "10 Jahre Garantie",
-    "badgeYears": "17+ Jahre Erfahrung",
-    "legal": "© 2026 Pavimentos Albufera · <privacidad>Datenschutz</privacidad> · Impressum · <cookies>Cookies</cookies>"
+    "badgeWarranty": "{years} Jahre Garantie",
+    "badgeYears": "{years} Jahre Erfahrung",
+    "legal": "© 2026 Pavimentos Albufera · <privacidad>Datenschutz</privacidad> · <cookies>Cookies</cookies>",
+    "taglineLanding": "Schlüsselfertiger Bau von Padel- und Pickleballplätzen.",
+    "city": "Sollana (Valencia), Spanien",
+    "whatsapp": "WhatsApp",
+    "responseTime": ""
   },
   "bar": {
     "whatsapp": "WhatsApp",
     "call": "Anrufen"
   },
   "padel": {
+    "waMessage": "Hola, quiero un presupuesto para una pista de pádel.",
     "hero": {
-      "eyebrow": "Schlüsselfertig · ES · FR · DE · BE",
-      "h1": "Bau von Padel-Courts",
-      "sub": "Standard, Panorama oder Wettkampf. Festpreis und 10 Jahre Garantie."
+      "eyebrow": "Pistas de pádel",
+      "h1": "Pistas de pádel llave en mano",
+      "sub": "Tres modelos, una misma base: nuestra propia solera de hormigón armado de 15 cm como mínimo."
     },
     "models": {
-      "eyebrow": "Modelle",
-      "title": "Wählen Sie Ihren Court",
-      "idealFor": "Ideal für",
-      "tabs": [
-        "Standard",
-        "Panorama",
-        "Wettkampf"
-      ],
+      "eyebrow": "Nuestros modelos",
+      "title": "Tres modelos de pista",
+      "intro": "Todos entregados llave en mano: movimiento de tierras, solera, estructura, cristal, césped, iluminación y documentación para la licencia.",
+      "cta": "Pedir este modelo",
       "items": [
         {
-          "name": "Standard-Court",
-          "cta": "Angebot Standard-Court",
-          "desc": "Der maßgebliche Regel-Court: robust, wirtschaftlich und für den intensiven Einsatz in Vereinen und Wohnanlagen gebaut.",
-          "specs": {
-            "abmessungen": "20 × 10 m (regelkonform)",
-            "struktur": "Verzinkter, lackierter Stahl",
-            "glas": "10 mm Sicherheitsglas",
-            "rasen": "Monofilament 12 mm",
-            "beleuchtung": "8 × 200 W LED-Strahler"
-          },
-          "ideal": [
-            "Verein",
-            "Wohnanlage"
+          "name": "Estándar",
+          "wa": "Hola, quiero un presupuesto para una pista de pádel – modelo Estándar.",
+          "specs": [
+            {
+              "label": "Estructura",
+              "value": "Acero galvanizado lacado"
+            },
+            {
+              "label": "Cristal",
+              "value": "Templado 10 mm"
+            },
+            {
+              "label": "Dimensiones",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Césped",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": "LED"
+            }
           ]
         },
         {
-          "name": "Panorama-Court",
-          "cta": "Angebot Panorama-Court",
-          "desc": "Selbsttragendes Glas ohne Zwischenpfosten: volle Sicht und die Optik einer Premium-Anlage.",
-          "specs": {
-            "abmessungen": "20 × 10 m (regelkonform)",
-            "struktur": "Verstärkte Eckpfosten",
-            "glas": "12 mm selbsttragend gehärtet",
-            "rasen": "Monofilament 12 mm",
-            "beleuchtung": "8 × 200 W LED-Strahler"
-          },
-          "ideal": [
-            "Premium-Verein",
-            "Bauträger",
-            "Privat"
+          "name": "Panorámica",
+          "wa": "Hola, quiero un presupuesto para una pista de pádel – modelo Panorámica.",
+          "specs": [
+            {
+              "label": "Estructura",
+              "value": "Acero galvanizado lacado"
+            },
+            {
+              "label": "Cristal",
+              "value": "Autoportante 12 mm"
+            },
+            {
+              "label": "Postes",
+              "value": "Sin postes intermedios"
+            },
+            {
+              "label": "Dimensiones",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Iluminación",
+              "value": "LED"
+            }
           ]
         },
         {
-          "name": "Wettkampf-Court",
-          "cta": "Angebot Wettkampf-Court",
-          "desc": "Turnierbereit: Beleuchtung auf Verbandsniveau, Wettkampfrasen und Platz für Tribüne und Übertragung.",
-          "specs": {
-            "abmessungen": "20 × 10 m + technischer Rand",
-            "struktur": "Verstärktes Panorama",
-            "glas": "12 mm selbsttragend gehärtet",
-            "rasen": "Zugelassene Wettkampffaser",
-            "beleuchtung": "LED ≥ 500 lx gleichmäßig"
-          },
-          "ideal": [
-            "Verein",
-            "Verband",
-            "Kommune"
+          "name": "Competición",
+          "wa": "Hola, quiero un presupuesto para una pista de pádel – modelo Competición.",
+          "specs": [
+            {
+              "label": "Estructura",
+              "value": "Panorámica reforzada"
+            },
+            {
+              "label": "Cristal",
+              "value": "Autoportante 12 mm"
+            },
+            {
+              "label": "Césped",
+              "value": "Homologado"
+            },
+            {
+              "label": "Iluminación",
+              "value": "LED ≥ 500 lx"
+            },
+            {
+              "label": "Dimensiones",
+              "value": "20 × 10 m"
+            }
           ]
         }
       ]
     },
     "compare": {
-      "eyebrow": "Vergleich",
-      "title": "Die 3 Modelle im direkten Vergleich"
+      "eyebrow": "Comparativa",
+      "title": "¿Qué modelo es para ti?",
+      "unknown": "A concretar en el presupuesto",
+      "headers": [
+        "Criterio",
+        "Estándar",
+        "Panorámica",
+        "Competición"
+      ],
+      "rows": [
+        {
+          "label": "Cristal",
+          "values": [
+            "Templado 10 mm",
+            "Autoportante 12 mm",
+            "Autoportante 12 mm"
+          ]
+        },
+        {
+          "label": "Postes intermedios",
+          "values": [
+            "",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "label": "Césped",
+          "values": [
+            "",
+            "",
+            "Homologado"
+          ]
+        },
+        {
+          "label": "Iluminación",
+          "values": [
+            "LED",
+            "LED",
+            "LED ≥ 500 lx"
+          ]
+        },
+        {
+          "label": "Solera de hormigón armado",
+          "values": [
+            "≥ 15 cm",
+            "≥ 15 cm",
+            "≥ 15 cm"
+          ]
+        },
+        {
+          "label": "Ideal para",
+          "values": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
     },
     "materials": {
-      "eyebrow": "Materialien und Qualität",
-      "title": "Was ihn 20 Jahre halten lässt",
+      "eyebrow": "Materiales",
+      "title": "Lo que hace una buena pista",
       "items": [
         {
-          "t": "Rasen",
-          "d": "Wettkampffaser mit drainierender Basis und kalibriertem Silikatsand."
+          "title": "Solera de hormigón armado",
+          "desc": "≥ 15 cm, mallazo, hormigonada por nuestro equipo."
         },
         {
-          "t": "Sicherheitsglas",
-          "d": "10–12 mm zertifiziert, Sicherheitsverankerungen und polierte Kanten."
+          "title": "Césped artificial",
+          "desc": "Colocado y unido sobre la solera, lastrado con arena de sílice."
         },
         {
-          "t": "Struktur",
-          "d": "Feuerverzinkter und ofenlackierter Stahl. Kein Rost, keine Wartung."
+          "title": "Líneas",
+          "desc": "Trazadas sobre el césped según las cotas de la pista."
         },
         {
-          "t": "LED-Beleuchtung",
-          "d": "Stromsparende Strahler mit blendfreier Optik."
+          "title": "Cristal templado",
+          "desc": "10 mm, o 12 mm autoportante según el modelo."
         }
       ]
     },
     "cover": {
-      "eyebrow": "Überdachungen und Einhausungen",
-      "title": "Spielen Sie 365 Tage im Jahr",
-      "desc": "Wir überdachen neue oder bestehende Courts mit Sonderkonstruktionen: Spanntuch, Paneel oder Vollverkleidung. Auch auf Courts, die wir nicht gebaut haben.",
-      "cta": "Angebot Überdachung"
+      "eyebrow": "Cubiertas",
+      "title": "Juega todo el año",
+      "desc": "También cubrimos pistas. Una cubierta suele necesitar licencia de obra: preparamos la documentación técnica.",
+      "cta": "Hablar de una cubierta",
+      "wa": "Hola, quiero un presupuesto para una pista de pádel cubierta."
     },
     "faq": {
-      "eyebrow": "Häufige Fragen",
-      "title": "Fragen zu Padel-Courts",
       "items": [
         {
-          "q": "Standard oder Panorama: was passt?",
-          "a": "Für Wirtschaftlichkeit und Intensivnutzung Standard. Wenn Ihre Anlage über das Image punktet, amortisiert sich Panorama. Wir beziffern es beim kostenlosen Termin."
+          "q": "¿Cuánto cuesta una pista de pádel?",
+          "a": "Depende del suelo, del acceso, del modelo y de las opciones. Tras la visita gratuita recibes un presupuesto por escrito a precio cerrado, con todo el llave en mano incluido."
         },
         {
-          "q": "Wie viel Platz brauche ich?",
-          "a": "Der Court misst 20 × 10 m; wir empfehlen ein Mindestgrundstück von 22 × 12 m für Umlauf und Fundament."
+          "q": "¿Cuánto dura la obra?",
+          "a": "Hay que contar el plazo de la licencia y después la obra. El calendario figura en tu presupuesto."
         },
         {
-          "q": "Brauche ich eine Baugenehmigung?",
-          "a": "In der Regel ja. Wir erstellen das technische Konzept und die Unterlagen für Ihre Gemeinde im Rahmen des schlüsselfertigen Baus."
+          "q": "¿Qué incluye el llave en mano?",
+          "a": "Movimiento de tierras, solera de hormigón armado, drenaje, estructura de acero, cristal templado, césped artificial, transporte, montaje y documentación técnica para la licencia. La iluminación LED se añade si la quieres."
         },
         {
-          "q": "Welche Wartung braucht der Rasen?",
-          "a": "Bürsten und Sandverteilung 1–2 Mal im Jahr. Als Wartungsservice mit der Garantie angeboten."
+          "q": "¿Hace falta licencia?",
+          "a": "Casi siempre: según el municipio y el proyecto (pista cubierta o no), una comunicación previa o una licencia de obra. Preparamos la documentación técnica."
         },
         {
-          "q": "Können Sie einen bestehenden Court überdachen?",
-          "a": "Ja. Wir installieren Überdachungen und Einhausungen auf bereits gebauten Courts, auch fremden."
+          "q": "¿Y el ruido para los vecinos?",
+          "a": "Es la primera fuente de conflicto en torno a una pista de pádel. Antes del presupuesto estudiamos la implantación, la orientación y la distancia a las viviendas."
+        },
+        {
+          "q": "¿Qué garantías me dais?",
+          "a": "Precio cerrado por escrito y nuestro propio equipo en la obra."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Kostenloses Angebot",
-      "title": "Welcher Court passt zu Ihrem Projekt?",
-      "sub": "Wir sagen es Ihnen kostenlos nach einem technischen Termin. Festpreis innerhalb von 48 h."
+      "title": "¿Qué modelo para tu pista?",
+      "sub": "Envíanos el municipio y una foto del terreno, o llámanos."
     }
   },
   "pickleball": {
+    "waMessage": "Hola, quiero un presupuesto para una pista de pickleball.",
     "hero": {
-      "eyebrow": "Schlüsselfertig · ES · FR · DE · BE",
-      "h1": "Bau von Pickleball-Courts",
-      "sub": "Standard, Volleinhausung oder Multi-Court. Festpreis und 10 Jahre Garantie."
+      "eyebrow": "Pistas de pickleball",
+      "h1": "Pistas de pickleball llave en mano",
+      "sub": "El pickleball se juega en una pista más pequeña que la de pádel. La base es la misma: nuestra solera de hormigón."
     },
     "models": {
-      "eyebrow": "Modelle",
-      "title": "Wählen Sie Ihren Court",
-      "idealFor": "Ideal für",
-      "tabs": [
-        "Standard",
-        "Einhausung",
-        "Multi-Court"
-      ],
+      "eyebrow": "Nuestras fórmulas",
+      "title": "Tres formas de construir",
+      "intro": "Estudiamos cada proyecto en la visita gratuita.",
+      "cta": "Pedir esta fórmula",
       "items": [
         {
-          "name": "Standard-Court",
-          "cta": "Angebot Standard-Court",
-          "desc": "Der regelkonforme Pickleball-Court: griffige Acryloberfläche auf einer Stahlbetonplatte.",
-          "specs": {
-            "abmessungen": "13,4 × 6,1 m (regelkonform)",
-            "oberflaeche": "Mehrschichtiges Anti-Rutsch-Acryl",
-            "basis": "Stahlbetonplatte",
-            "netz": "Aluminium mit Spanner",
-            "beleuchtung": "4 × 200 W LED-Strahler"
-          },
-          "ideal": [
-            "Verein",
-            "Wohnanlage"
+          "name": "Pista individual",
+          "wa": "Hola, quiero un presupuesto para una pista de pickleball.",
+          "specs": [
+            {
+              "label": "Dimensiones",
+              "value": "13,41 × 6,10 m"
+            },
+            {
+              "label": "Base",
+              "value": "Solera de hormigón armado"
+            },
+            {
+              "label": "Pavimento",
+              "value": ""
+            },
+            {
+              "label": "Cerramiento",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Volleinhausung",
-          "cta": "Angebot Volleinhausung",
-          "desc": "Court mit 3 m Umzäunung: der Ball immer im Spiel und die Umgebung geschützt.",
-          "specs": {
-            "abmessungen": "Grundstück min. 15,2 × 9,1 m",
-            "oberflaeche": "Mehrschichtiges Anti-Rutsch-Acryl",
-            "zaun": "3 m verzinktes Gitter",
-            "zugang": "Tür + Ruhezone",
-            "beleuchtung": "4 × 200 W LED-Strahler"
-          },
-          "ideal": [
-            "Wohnanlage",
-            "Hotel / Resort"
+          "name": "Varias pistas",
+          "wa": "Hola, quiero un presupuesto para varias pistas de pickleball.",
+          "specs": [
+            {
+              "label": "Dimensiones",
+              "value": "13,41 × 6,10 m por pista"
+            },
+            {
+              "label": "Base",
+              "value": "Solera de hormigón armado"
+            },
+            {
+              "label": "Pavimento",
+              "value": ""
+            },
+            {
+              "label": "Cerramiento",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Multi-Court-Komplex",
-          "cta": "Angebot Multi-Court-Komplex",
-          "desc": "Zwei oder mehr Courts teilen Fundament, Beleuchtung und Zugänge: geringere Kosten pro Court und einfacherer Betrieb.",
-          "specs": {
-            "abmessungen": "Modular · 2+ Courts",
-            "oberflaeche": "Mehrschichtiges Anti-Rutsch-Acryl",
-            "zaun": "Gemeinsame Umzäunung",
-            "extras": "Tribüne und Gemeinschaftsbereich optional",
-            "beleuchtung": "Maßgeschneidertes Lichtkonzept"
-          },
-          "ideal": [
-            "Verein",
-            "Kommune",
-            "Bauträger"
+          "name": "Pádel + pickleball",
+          "wa": "Hola, quiero un presupuesto para pistas de pádel y de pickleball.",
+          "specs": [
+            {
+              "label": "Composición",
+              "value": "Pistas de pádel y de pickleball"
+            },
+            {
+              "label": "Base",
+              "value": "Solera de hormigón armado"
+            },
+            {
+              "label": "Pavimento",
+              "value": ""
+            },
+            {
+              "label": "Cerramiento",
+              "value": ""
+            },
+            {
+              "label": "Iluminación",
+              "value": ""
+            }
           ]
         }
       ]
     },
     "compare": {
-      "eyebrow": "Vergleich",
-      "title": "Die 3 Modelle im direkten Vergleich"
-    },
-    "materials": {
-      "eyebrow": "Materialien und Qualität",
-      "title": "Was ihn 20 Jahre halten lässt",
-      "items": [
+      "eyebrow": "Comparativa",
+      "title": "¿Pickleball o pádel?",
+      "unknown": "A concretar en el presupuesto",
+      "headers": [
+        "Criterio",
+        "Pickleball",
+        "Pádel"
+      ],
+      "rows": [
         {
-          "t": "Acrylbelag",
-          "d": "Gedämpftes Mehrschichtsystem auf Beton: Griff und Gelenkkomfort."
+          "label": "Dimensiones de juego",
+          "values": [
+            "13,41 × 6,10 m",
+            "20 × 10 m"
+          ]
         },
         {
-          "t": "Spiellinien",
-          "d": "Hochsichtbarer Polyurethanlack, regelkonforme Maße."
+          "label": "Paredes de cristal",
+          "values": [
+            "No",
+            "Sí"
+          ]
         },
         {
-          "t": "Umzäunung",
-          "d": "3 m kunststoffbeschichtetes verzinktes Gitter mit integrierten Toren."
+          "label": "Base",
+          "values": [
+            "Solera de hormigón armado",
+            "Solera de hormigón armado ≥ 15 cm"
+          ]
         },
         {
-          "t": "LED-Beleuchtung",
-          "d": "Stromsparende Strahler mit blendfreier Optik."
+          "label": "Pavimento",
+          "values": [
+            "",
+            "Césped artificial + arena"
+          ]
         }
       ]
     },
-    "cover": {
-      "eyebrow": "Überdachungen und Einhausungen",
-      "title": "Spielen Sie 365 Tage im Jahr",
-      "desc": "Wir überdachen neue oder bestehende Courts mit Sonderkonstruktionen: Spanntuch, Paneel oder Vollverkleidung.",
-      "cta": "Angebot Überdachung"
-    },
-    "faq": {
-      "eyebrow": "Häufige Fragen",
-      "title": "Fragen zu Pickleball-Courts",
+    "materials": {
+      "eyebrow": "Materiales",
+      "title": "Lo que hace una buena pista",
       "items": [
         {
-          "q": "Wie viel Platz braucht ein Pickleball-Court?",
-          "a": "Der Court misst 13,4 × 6,1 m; mit Sicherheitszonen empfehlen wir 15,2 × 9,1 m. Er passt in den halben Platz eines Padel-Courts."
+          "title": "Superficie de juego",
+          "desc": ""
         },
         {
-          "q": "Kann ich einen Tennisplatz umbauen?",
-          "a": "Ja: Auf einen Tennisplatz passen bis zu 4 Pickleball-Courts. Der Umbau ist schneller und günstiger als ein Neubau."
+          "title": "Solera de hormigón armado",
+          "desc": "Hormigonada por nuestro equipo."
         },
         {
-          "q": "Welche Oberfläche ist am besten?",
-          "a": "Mehrschichtiges Acryl auf Beton: der internationale Standard, gute Drainage und jahrelang gleichmäßiger Absprung."
+          "title": "Líneas",
+          "desc": "Trazadas según las cotas oficiales."
         },
         {
-          "q": "Kann man nachts spielen?",
-          "a": "Ja. Mit 4 LED-Strahlern pro Court erreicht man Nachtspielniveau ohne die Umgebung zu blenden."
+          "title": "Cerramiento",
+          "desc": ""
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "¿Cuánto cuesta una pista de pickleball?",
+          "a": "Depende del suelo, del acceso y del número de pistas. Presupuesto por escrito a precio cerrado tras la visita gratuita."
         },
         {
-          "q": "Können Sie den Court überdachen?",
-          "a": "Ja. Wir installieren Überdachungen und Einhausungen auf neuen oder bestehenden Courts."
+          "q": "¿Se puede poner pickleball junto al pádel?",
+          "a": "Sí. Estudiamos la implantación de las dos en la visita."
+        },
+        {
+          "q": "¿Hace falta licencia?",
+          "a": "Depende del municipio y del proyecto. Preparamos la documentación técnica."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Kostenloses Angebot",
-      "title": "Welcher Court passt zu Ihrem Projekt?",
-      "sub": "Wir sagen es Ihnen kostenlos nach einem technischen Termin. Festpreis innerhalb von 48 h."
+      "title": "¿Un proyecto de pickleball?",
+      "sub": "Envíanos el municipio y una foto del terreno, o llámanos."
     }
   },
   "about": {
     "hero": {
-      "eyebrow": "Wer wir sind",
-      "h1": "17 Jahre bauen, wo gespielt wird",
-      "sub": "Ein eigenes Team für den Sportstättenbau. Ohne Zwischenhändler, ohne verkettete Subunternehmer."
+      "eyebrow": "Quiénes somos",
+      "h1": "Del hormigón al pádel",
+      "sub": "La línea deportiva de Pavimentos Albufera S.L., en Sollana (Valencia)."
     },
     "story": {
-      "eyebrow": "Unsere Geschichte",
-      "title": "Von einer lokalen Werkstatt zu 4 Ländern",
-      "lead": "Wir begannen mit dem Belegen von Courts in der Region Valencia. Heute bauen wir Padel, Pickleball und Überdachungen in ganz Spanien sowie in Frankreich, Deutschland und Belgien, mit demselben Team und derselben Arbeitsweise: direkt und mit gehaltenem Wort.",
-      "stats": [
-        "Jahre Erfahrung",
-        "gelieferte Projekte",
-        "Länder in Europa",
-        "Personen im Team"
-      ]
+      "eyebrow": "Nuestra historia",
+      "title": "Una empresa de hormigón que construye pistas",
+      "p1": "Pádel & Pickleball Albufera es la línea deportiva de Pavimentos Albufera S.L., empresa de pavimentos de hormigón con sede en Sollana, cerca de Valencia.",
+      "p2": "Una pista de pádel se apoya en una solera. Es la parte que mejor conocemos, y la hormigonamos nosotros, con nuestro propio equipo.",
+      "caption": "Dos miembros de nuestro equipo junto a nuestra furgoneta.",
+      "teamNames": ""
     },
-    "milestones": {
-      "eyebrow": "Unser Werdegang",
-      "title": "Die Meilensteine, die uns hierher brachten",
-      "items": [
-        {
-          "y": "2009",
-          "t": "Wir starten mit dem Belegen von Sportcourts in der Region Valencia."
-        },
-        {
-          "y": "2014",
-          "t": "Wir steigen in den schlüsselfertigen Bau von Padel-Courts ein."
-        },
-        {
-          "y": "2018",
-          "t": "Erste Projekte außerhalb Spaniens: wir beginnen in Frankreich."
-        },
-        {
-          "y": "2022",
-          "t": "Wir nehmen Pickleball und Überdachungen in unser Angebot auf."
-        },
-        {
-          "y": "2025",
-          "t": "Wir überschreiten 120 Projekte und expandieren nach Deutschland und Belgien."
-        }
-      ]
+    "stats": {
+      "years": "años de experiencia",
+      "projects": "proyectos entregados",
+      "team": "personas",
+      "countries": "países"
     },
-    "values": {
-      "eyebrow": "So arbeiten wir",
-      "title": "Vier Dinge, bei denen wir keine Kompromisse machen",
-      "items": [
-        {
-          "t": "Eigenes Team",
-          "d": "Wir sind selbst auf jeder Baustelle. Keine Subunternehmerketten, die Verantwortung verwässern."
-        },
-        {
-          "t": "Gehaltenes Wort",
-          "d": "Festpreis und Termin schriftlich. Was wir sagen, unterschreiben wir."
-        },
-        {
-          "t": "Direkter Kontakt",
-          "d": "Ein einziger Ansprechpartner von Anfang bis Ende, egal welche Sprache Sie sprechen."
-        },
-        {
-          "t": "Langfristige Beziehung",
-          "d": "Die meisten Kunden kommen wieder oder empfehlen uns. Das ist unser bester Vertriebler."
-        }
-      ]
+    "commitments": {
+      "eyebrow": "Nuestros compromisos",
+      "title": "Lo que no cambia nunca"
     },
-    "team": {
-      "eyebrow": "Das Team",
-      "title": "Die Menschen, die Ihre Baustelle betreten",
-      "note": "Echte Namen, Funktionen und Fotos — werden nachgereicht."
-    },
-    "coverage": {
-      "eyebrow": "Wo wir arbeiten",
-      "title": "Spanien, Frankreich, Deutschland und Belgien"
-    },
-    "certs": {
-      "eyebrow": "Garantien und Zertifizierungen",
-      "title": "Nachweisbare Absicherung",
-      "note": "Logos für Zertifizierungen, Versicherungen und Zulassungen — werden nachgereicht."
-    },
-    "cta": {
-      "eyebrow": "Wir reden auf Augenhöhe",
-      "title": "Lernen Sie uns bei einem Termin kennen",
-      "sub": "Besichtigen Sie einen fertigen Bau oder wir besuchen Sie. Kostenlos und unverbindlich."
+    "company": {
+      "label": "Datos de la empresa",
+      "legalName": "Razón social",
+      "cif": "CIF",
+      "seat": "Sede",
+      "seatValue": "Sollana (Valencia), España",
+      "address": "Dirección completa",
+      "brands": "Marcas"
     }
   },
   "contact": {
-    "header": {
-      "eyebrow": "Kontakt",
-      "title": "Fordern Sie Ihr kostenloses Angebot an",
-      "sub": "Wir antworten innerhalb von 24 Werkstunden — meist deutlich früher.",
-      "quickWrite": "Schreiben Sie uns",
-      "quickCall": "Rufen Sie an"
+    "meta": {
+      "title": "Pide tu presupuesto",
+      "description": "Escríbenos por WhatsApp o llámanos. Cuéntanos tu proyecto de pista de pádel o pickleball y te preparamos el presupuesto."
     },
-    "form": {
-      "stepOf": "Schritt {n} von 3",
-      "step1Title": "Welches Projekt haben Sie im Sinn?",
-      "step1Sub": "Wählen Sie, was am besten passt. Verfeinern können wir später.",
-      "step2Title": "Wo und für wann?",
-      "step2Sub": "Das hilft uns, Anfahrt und Termine einzuschätzen.",
-      "step3Title": "Wie erreichen wir Sie?",
-      "step3Sub": "Nur das Nötigste, um Ihnen das Angebot zu senden.",
-      "options": [
+    "eyebrow": "Contacto",
+    "title": "Hablemos de tu pista",
+    "cards": {
+      "whatsappSub": "La vía más rápida.",
+      "phone": "Teléfono",
+      "phoneHours": "L–V 8:00–18:00",
+      "email": "Email",
+      "address": "Dirección",
+      "addressValue": "Sollana (Valencia), España"
+    },
+    "prep": {
+      "eyebrow": "En 3 preguntas",
+      "title": "Prepara tu mensaje",
+      "q1": "Tipo de proyecto",
+      "q2": "Lugar y terreno",
+      "q3": "¿Cuándo?",
+      "projects": [
         {
-          "t": "Padel-Court",
-          "d": "Standard, Panorama oder Wettkampf"
+          "label": "Pista de pádel",
+          "msg": "una pista de pádel"
         },
         {
-          "t": "Pickleball-Court",
-          "d": "Standard, Einhausung oder Multi-Court"
+          "label": "Pickleball",
+          "msg": "una pista de pickleball"
         },
         {
-          "t": "Überdachung / Einhausung",
-          "d": "Auf neuem oder bestehendem Court"
+          "label": "Cubierta",
+          "msg": "una cubierta para pista"
         },
         {
-          "t": "Sanierung / Umbau",
-          "d": "Rasen, Glas, oder Tennis zu Padel"
-        },
-        {
-          "t": "Anderes / noch unklar",
-          "d": "Wir beraten Sie beim Termin"
+          "label": "Reforma",
+          "msg": "la reforma de una pista"
         }
       ],
-      "locLabel": "Ort und Land",
-      "locPh": "z. B. Berlin, Deutschland",
-      "whenLabel": "Für wann?",
-      "whenOptions": [
-        "So bald wie möglich",
-        "In 1–3 Monaten",
-        "In 3–6 Monaten",
-        "Ich informiere mich nur"
+      "town": "Municipio",
+      "land": "Terreno disponible",
+      "landPh": "ej. 25 × 15 m, llano, acceso para camión",
+      "when": [
+        {
+          "label": "En 3 meses",
+          "msg": "en 3 meses"
+        },
+        {
+          "label": "En 6 meses",
+          "msg": "en 6 meses"
+        },
+        {
+          "label": "Más adelante",
+          "msg": "más adelante"
+        },
+        {
+          "label": "No lo sé",
+          "msg": "aún no lo sé"
+        }
       ],
-      "msgLabel": "Erzählen Sie uns mehr (optional)",
-      "msgPh": "Verfügbare Fläche, Anzahl Courts, ob bereits eine Bodenplatte vorhanden ist…",
-      "nameLabel": "Name",
-      "namePh": "Ihr Name",
-      "phoneLabel": "Telefon / WhatsApp",
-      "emailLabel": "E-Mail (optional)",
-      "summaryProject": "Projekt",
-      "summaryResponse": "Antwort",
-      "responseValue": "< 24 Werkstunden",
-      "continue": "Weiter",
-      "backAria": "Zurück zum vorherigen Schritt"
-    },
-    "info": {
-      "eyebrow": "Weitere Wege",
-      "title": "Kontaktdaten",
-      "phone": "Telefon",
-      "phoneNote": "Mo–Fr 8:00–18:00",
-      "whatsapp": "WhatsApp",
-      "whatsappNote": "Direktchat · Antwort < 1 Werkstunde",
-      "email": "E-Mail",
-      "where": "Wo wir sind",
-      "coverageNote": "Abdeckung: Spanien · Frankreich · Deutschland · Belgien"
+      "introGeneric": "Hola, quiero un presupuesto.",
+      "intro": "Hola, quiero un presupuesto para {project}.",
+      "lineTown": "Lugar: {value}.",
+      "lineLand": "Terreno: {value}.",
+      "lineWhen": "Plazo: {value}.",
+      "preview": "Tu mensaje de WhatsApp",
+      "send": "Enviar por WhatsApp",
+      "note": "No se envía nada desde esta web: WhatsApp se abre con tu mensaje y lo revisas antes de enviarlo."
     }
   },
   "configurator": {
     "meta": {
-      "title": "Configura tu pista de pádel en 3D | Pádel Albufera",
+      "title": "Configura tu pista de pádel en 3D | Pádel & Pickleball Albufera",
       "description": "Diseña tu pista de pádel en 3D —versión, cristal, césped, color y luz— y recibe el presupuesto por WhatsApp. Obra completa con solera de hormigón armado, hecha en Valencia."
     },
     "hero": {
       "eyebrow": "Configurador 3D",
       "h1": "Tu pista de pádel, <em>en tu jardín</em>",
       "sub": "Móntala pieza a pieza, gírala en 3D y mándanos por WhatsApp exactamente la que quieres. Sin formularios.",
-      "solera": "Construimos la obra completa, empezando por la solera de hormigón armado sobre la que se monta la pista. Ahí se juega que no se descuadre."
+      "solera": "Construimos la obra completa, empezando por la solera de hormigón armado sobre la que se monta la pista. De ella depende que la pista no se descuadre."
     },
     "rotulo": "TU CLUB",
     "visor": {
@@ -773,11 +619,11 @@
           },
           "semipanoramica": {
             "name": "Semipanorámica",
-            "desc": "Fondos sin pilares intermedios, con esquineros de acero. El equilibrio más vendido."
+            "desc": "Fondos sin pilares intermedios, con esquineros de acero. El equilibrio entre visibilidad y rigidez."
           },
           "fullpanoramica": {
             "name": "Full panorámica",
-            "desc": "Fondos, esquinas y retornos diáfanos. Visión 360º, sin interrupciones."
+            "desc": "Fondos, esquinas y retornos diáfanos. Visión 360°, sin interrupciones."
           }
         }
       },
@@ -797,7 +643,7 @@
       },
       "entorno": {
         "title": "Dónde va",
-        "help": "En cubierta e interior hace falta 6 m de altura libre; con 7 m el globo no toca techo.",
+        "help": "En cubierta e interior hacen falta 6 m de altura libre; con 7 m el globo no toca techo.",
         "options": {
           "exterior": {
             "name": "Exterior",
@@ -815,7 +661,7 @@
       },
       "cespedColor": {
         "title": "Color del césped",
-        "help": "Azul, verde, naranja y púrpura son los colores oficiales FIP/FEP. El negro es una elección de diseño.",
+        "help": "Azul, verde, teja y púrpura son los colores más habituales. El negro es una elección de diseño.",
         "options": {
           "verde": {
             "name": "Verde"
@@ -1001,7 +847,8 @@
       "titulo": "Esta es tu pista",
       "sub": "Te abrimos WhatsApp con toda la configuración escrita. Puedes editar el mensaje antes de enviarlo.",
       "whatsapp": "Pedir presupuesto",
-      "telefono": "Llamar"
+      "telefono": "Llamar",
+      "note": "Sin precios online: presupuesto por escrito tras la visita gratuita."
     },
     "barra": {
       "whatsapp": "WhatsApp",
@@ -1022,112 +869,99 @@
         "licencia": "¿Necesito licencia de obra?",
         "ruido": "¿Cuánto ruido hace y qué distancia dejo al vecino?",
         "espacio": "¿Cuánto espacio necesito de verdad?",
-        "plazo": "¿Cuánto se tarda desde que firmo?",
         "mantenimiento": "¿Qué mantenimiento tiene al año?"
       },
       "a": {
         "licencia": "En la mayoría de municipios una pista descubierta va con licencia de obra menor; una cubierta suele exigir obra mayor. Te decimos qué necesitas en tu ayuntamiento y preparamos la documentación técnica.",
-        "ruido": "El pádel hace ruido de pelota y voces, sobre todo de noche. Se recomienda dejar unos 3 m a los linderos y orientar los fondos hacia tu parcela; en casos sensibles montamos cerramientos y horarios que reducen molestias.",
+        "ruido": "El pádel hace ruido de pelota y voces, sobre todo de noche. Se recomienda dejar unos 3 m a los linderos y orientar los fondos hacia tu parcela; en casos sensibles proponemos soluciones (cerramientos, horarios de uso) que reducen las molestias.",
         "espacio": "La pista de dobles ocupa 20 × 10 m, pero hay que contar el perímetro de mantenimiento: en la práctica conviene reservar unos 21 × 11 m. La individual baja a 20 × 6 m.",
-        "plazo": "Desde la firma, una pista estándar suele estar lista en 4 a 6 semanas si el terreno no da sorpresas. La solera necesita su tiempo de curado: no se acelera sin comprometer la obra.",
-        "mantenimiento": "Poco: cepillado del césped y repaso de la arena de sílice un par de veces al año, y revisión de tornillería y cristales. El resurfacing del césped llega a los 8-10 años según el uso."
+        "mantenimiento": "Poco: cepillado del césped y repaso de la arena de sílice un par de veces al año, y revisión de tornillería y cristales. La sustitución del césped llega tras varios años, según el uso."
       }
+    },
+    "helpCta": {
+      "title": "¿Te ayudamos a elegir?",
+      "sub": "Envíanos una foto del terreno y te aconsejamos el modelo."
     }
   },
   "construction": {
     "meta": {
-      "title": "Cómo se construye una pista de pádel | Pádel Albufera",
+      "title": "Cómo se construye una pista de pádel | Pádel & Pickleball Albufera",
       "description": "Del movimiento de tierras a la primera pelota: las 6 fases de obra de una pista de pádel, con los espesores, medidas y materiales reales que usamos."
     },
     "hero": {
       "eyebrow": "Cómo se construye",
-      "h1": "Del terreno a la primera pelota",
-      "sub": "Seis fases de obra, ejecutadas por nuestro equipo. Esto es lo que pasa bajo la pista y por qué importa más de lo que parece."
+      "h1": "Cómo se construye una pista de pádel",
+      "sub": "Seis fases, todas hechas por nuestro propio equipo. Fotos reales de nuestras obras."
     },
-    "solera": {
-      "titulo": "Todo se juega en la solera",
-      "texto": "Una pista de pádel es un kit de acero y vidrio montado sobre una losa de hormigón. El kit lo vende cualquiera; la losa no. Si la solera se asienta de forma desigual, la estructura se descuadra, las puertas dejan de cerrar y el vidrio trabaja a torsión. Venimos del pavimento de hormigón: esa es la parte que mejor sabemos hacer y la que no subcontratamos.",
-      "dato1": "≥ 15 cm de espesor",
-      "dato1d": "Hormigón armado con mallazo electrosoldado.",
-      "dato2": "Pendiente de drenaje",
-      "dato2d": "Calculada para que el agua salga sola y el césped no encharque.",
-      "dato3": "Curado sin prisas",
-      "dato3d": "El hormigón necesita su tiempo. Acelerarlo compromete toda la obra."
+    "phases": {
+      "eyebrow": "Las 6 fases",
+      "title": "Del replanteo a la entrega de llaves",
+      "items": [
+        {
+          "title": "Replanteo y movimiento de tierras",
+          "desc": "Replanteamos la pista sobre el terreno y después excavamos y compactamos la base por tongadas.",
+          "duration": ""
+        },
+        {
+          "title": "Solera de hormigón armado",
+          "desc": "Mallazo, tubos para la iluminación colocados antes de hormigonar, pendiente de drenaje calculada. Espesor ≥ 15 cm. El curado nunca se precipita.",
+          "duration": ""
+        },
+        {
+          "title": "Estructura",
+          "desc": "La estructura de acero galvanizado lacado se monta sobre la solera y se escuadra.",
+          "duration": ""
+        },
+        {
+          "title": "Cristal templado",
+          "desc": "Colocación de los paneles de cristal templado: 10 mm, o 12 mm autoportante en la panorámica.",
+          "duration": ""
+        },
+        {
+          "title": "Césped y arena",
+          "desc": "Colocación y unión del césped artificial, y después lastrado con arena de sílice.",
+          "duration": ""
+        },
+        {
+          "title": "Iluminación, red y entrega",
+          "desc": "Iluminación LED, red y revisión final. Te entregamos la pista lista para jugar.",
+          "duration": ""
+        }
+      ]
     },
-    "fasesTitulo": "Las seis fases",
-    "fases": [
-      {
-        "n": "01",
-        "t": "Replanteo y movimiento de tierras",
-        "d": "Marcamos la pista sobre el terreno y comprobamos orientación, accesos y evacuación de agua. Se excava, se retira la tierra vegetal y se compacta la base con zahorra en tongadas. Un relleno mal compactado es la causa número uno de asientos años después.",
-        "dato": "20 × 10 m de pista, más perímetro de trabajo"
-      },
-      {
-        "n": "02",
-        "t": "Solera de hormigón armado",
-        "d": "Encofrado, mallazo y vertido. Se fratasa a máquina para dejar una superficie plana y regular, con la pendiente prevista para el drenaje. Aquí se dejan también los pasatubos de la iluminación: abrir rozas después es rehacer trabajo.",
-        "dato": "≥ 15 cm con mallazo y pendiente de drenaje"
-      },
-      {
-        "n": "03",
-        "t": "Montaje de la estructura",
-        "d": "Postes, vigas y marcos de acero galvanizado con acabado epoxi en el color RAL elegido. Se aploma y nivela pieza a pieza antes de apretar: el vidrio no perdona una estructura fuera de escuadra.",
-        "dato": "Acero galvanizado + epoxi, color de carta RAL"
-      },
-      {
-        "n": "04",
-        "t": "Vidrio templado",
-        "d": "Paños de 10 o 12 mm con los cantos pulidos, montados sobre soportes con holgura para que el vidrio pueda trabajar. Los fondos llevan 3 m de cristal rematados con malla hasta los 4 m; los laterales van escalonados.",
-        "dato": "10 o 12 mm templado, cantos pulidos"
-      },
-      {
-        "n": "05",
-        "t": "Césped y arena de sílice",
-        "d": "Se extiende el césped, se unen los rollos con junta encolada y se marcan las líneas. Después entra la arena de sílice, cepillada en varias pasadas: es lo que da el bote correcto y sujeta la fibra. Una pista recién sembrada de arena necesita unos días de juego para asentarse.",
-        "dato": "Líneas de 5 cm · saque a 6,95 m de la red"
-      },
-      {
-        "n": "06",
-        "t": "Iluminación, red y entrega",
-        "d": "Montaje de los proyectores LED, tensado de la red y revisión final contigo sobre la pista. Se comprueban alturas, holguras y cierre de puertas antes de dar la obra por terminada.",
-        "dato": "Red de 10 m: 0,88 m en el centro, 0,92 m en los laterales"
-      }
-    ],
-    "galeriaTitulo": "Obra real",
-    "galeriaSub": "Fotos de nuestras propias obras, no de catálogo.",
-    "cierre": {
-      "titulo": "¿Tienes una parcela en mente?",
-      "sub": "Vamos a verla, medimos y te decimos qué se puede hacer. La visita y el estudio no cuestan nada."
+    "cta": {
+      "title": "¿Quieres ver tu pista en obra?",
+      "sub": "Te enviamos fotos de seguimiento cada semana. Hablemos de tu proyecto."
     }
   },
   "consent": {
-    "titulo": "Uso de cookies",
-    "texto": "Usamos cookies propias y de terceros para medir el uso de la web y la eficacia de nuestros anuncios. No se activa ninguna hasta que tú lo decidas.",
-    "verPolitica": "Ver política de cookies",
-    "aceptar": "Aceptar todo",
-    "rechazar": "Rechazar todo",
-    "configurar": "Configurar",
-    "preferencias": "Preferencias de cookies",
-    "retirar": "Retirar mi consentimiento",
+    "titulo": "Cookies",
+    "texto": "Wir verwenden Cookies, um Besuche und unsere Kampagnen zu messen. Sie entscheiden: Ohne Ihre Zustimmung wird nichts aktiviert.",
+    "verPolitica": "Mehr erfahren",
+    "aceptar": "Akzeptieren",
+    "rechazar": "Ablehnen",
+    "configurar": "Anpassen",
+    "preferencias": "Cookie-Einstellungen",
+    "retirar": "Einwilligung widerrufen",
     "cat": {
       "necesarias": {
-        "nombre": "Necesarias",
-        "desc": "Imprescindibles para que la web funcione y para recordar tu decisión sobre las cookies. No se pueden desactivar."
+        "nombre": "Notwendig",
+        "desc": "Für den Betrieb der Website und zum Speichern Ihrer Cookie-Auswahl erforderlich. Sie können nicht deaktiviert werden."
       },
       "analitica": {
-        "nombre": "Analítica",
-        "desc": "Nos dicen qué páginas se visitan y cómo se navega, para mejorar la web. Datos agregados, nunca para identificarte."
+        "nombre": "Statistik",
+        "desc": "Zeigen uns, welche Seiten besucht werden und wie navigiert wird, damit wir die Website verbessern können. Zusammengefasste Daten, nie zu Ihrer Identifizierung."
       },
       "marketing": {
         "nombre": "Marketing",
-        "desc": "Permiten medir qué anuncios de Google y Meta traen clientes, y no mostrarte los mismos una y otra vez."
+        "desc": "Messen, welche Anzeigen von Google und Meta Kunden bringen, und verhindern, dass Sie immer wieder dieselben sehen."
       }
     },
     "panel": {
-      "titulo": "Preferencias de cookies",
-      "intro": "Elige qué quieres permitir. Puedes cambiarlo cuando quieras desde el pie de página.",
-      "siempreActiva": "Siempre activa",
-      "guardar": "Guardar preferencias"
+      "titulo": "Cookie-Einstellungen",
+      "intro": "Wählen Sie, was Sie erlauben. Sie können es jederzeit im Fußbereich der Seite ändern.",
+      "siempreActiva": "Immer aktiv",
+      "guardar": "Einstellungen speichern"
     }
   },
   "cookiePolicy": {
@@ -1249,15 +1083,353 @@
     },
     "aviso": "Documento orientativo generado como punto de partida. No es asesoramiento legal: la asesoría de la empresa debe revisarlo y completar los datos identificativos antes de publicar."
   },
-  "lead": {
-    "or": "o cuéntanos tu proyecto",
-    "opcional": "(opcional)",
-    "submit": "Enviar por WhatsApp",
-    "aviso": "Se abrirá WhatsApp con tus datos ya escritos. Podrás revisarlos antes de enviar.",
-    "msgIntro": "Hola, me interesa un presupuesto. Estos son mis datos:"
-  },
   "conversion": {
-    "waDefault": "Hallo, ich hätte gerne ein Angebot für einen Padelplatz.",
+    "waDefault": "Hallo, ich möchte ein Angebot für einen Padelplatz.",
     "refLinea": "Ref.: {ref}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Constructora de pistas · ES · FR · DE · BE",
+      "h1": "Construimos tu pista de pádel o pickleball llave en mano",
+      "sub": "Del hormigón a los últimos acabados. La solera armada la hormigonamos nosotros: nada de un kit montado sobre una base subcontratada.",
+      "note": "Te respondemos en español, por WhatsApp o por teléfono.",
+      "badges": [
+        "Visita gratuita",
+        "Precio cerrado por escrito",
+        "Equipo propio"
+      ]
+    },
+    "products": {
+      "eyebrow": "Qué construimos",
+      "title": "Tres servicios, un solo equipo",
+      "items": [
+        {
+          "title": "Pistas de pádel",
+          "desc": "Estándar, panorámica o competición, sobre nuestra propia solera de hormigón armado."
+        },
+        {
+          "title": "Pistas de pickleball",
+          "desc": "Una o varias pistas, solas o junto al pádel."
+        },
+        {
+          "title": "Cubiertas y renovación",
+          "desc": "Cubrir una pista para jugar todo el año, o renovar una pista existente."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Respondemos a tus preguntas",
+      "items": [
+        {
+          "q": "¿Cuánto cuesta una pista de pádel?",
+          "a": "Depende del suelo, del acceso, del modelo y de las opciones. Tras la visita gratuita recibes un presupuesto por escrito a precio cerrado, con todo el llave en mano incluido."
+        },
+        {
+          "q": "¿Cuánto dura la obra?",
+          "a": "Hay que contar el plazo de la licencia y después la obra. El calendario figura en tu presupuesto."
+        },
+        {
+          "q": "¿Qué incluye el llave en mano?",
+          "a": "Movimiento de tierras, solera de hormigón armado, drenaje, estructura de acero, cristal templado, césped artificial, transporte, montaje y documentación técnica para la licencia. La iluminación LED se añade si la quieres."
+        },
+        {
+          "q": "¿Y el ruido para los vecinos?",
+          "a": "Es la primera fuente de conflicto en torno a una pista de pádel. Antes del presupuesto estudiamos la implantación, la orientación y la distancia a las viviendas."
+        },
+        {
+          "q": "¿Qué garantías me dais?",
+          "a": "Precio cerrado por escrito y nuestro propio equipo en la obra."
+        },
+        {
+          "q": "¿Trabajáis fuera de España?",
+          "a": "Sí: en Francia, Alemania y Bélgica. Para Francia, tu interlocutor comercial habla francés."
+        },
+        {
+          "q": "¿Renováis pistas existentes?",
+          "a": "Sí, también hacemos renovación y mantenimiento. Envíanos fotos de tu pista por WhatsApp."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Hablamos de tu proyecto?",
+      "sub": "Envíanos el municipio y una foto del terreno, o llámanos."
+    }
+  },
+  "claimBadges": {
+    "years": "{n} Jahre Erfahrung",
+    "projects": "{n}+ Projekte",
+    "warranty": "{n} Jahre Garantie",
+    "decennale": "Französische Zehnjahresversicherung (décennale)"
+  },
+  "slab": {
+    "eyebrow": "Unser Ursprungshandwerk",
+    "title": "Alles steht auf dem Fundament",
+    "intro": "Ein Padelplatz ist eine Konstruktion aus Stahl und Glas auf einer Bodenplatte. Setzt sich die Platte ungleichmäßig, verzieht sich die Konstruktion: Türen schließen schlecht, das Glas arbeitet unter Torsion. Beton ist unser Handwerk. Wir geben ihn nie an Subunternehmer.",
+    "diagramTitle": "Bodenaufbau eines Platzes",
+    "layers": {
+      "turf": "Kunstrasen + Quarzsand",
+      "slabValue": "≥ 15 cm",
+      "slab": "Stahlbeton, Baustahlmatte",
+      "base": "Tragschicht, lagenweise verdichtet",
+      "ground": "Gewachsener Boden"
+    },
+    "slope": "← berechnetes Gefälle zur Entwässerung →",
+    "photoCaption": "Bodenplatte gegossen, Glas bereit zur Montage",
+    "points": [
+      {
+        "value": "≥ 15 cm",
+        "text": "Stahlbeton mit Baustahlmatte, von unserem Team gegossen."
+      },
+      {
+        "value": "Berechnetes Gefälle",
+        "text": "Die Entwässerung ist berechnet, die Tragschicht bleibt stabil."
+      },
+      {
+        "value": "Aushärtung",
+        "text": "Die Konstruktion kommt erst auf einen ausgehärteten Beton."
+      }
+    ]
+  },
+  "buyers": {
+    "eyebrow": "Para quién",
+    "title": "Una pista para cada proyecto",
+    "intro": "Elige tu caso: el mensaje de WhatsApp sale ya redactado.",
+    "cta": "Presupuesto por WhatsApp",
+    "items": [
+      {
+        "icon": "camping",
+        "title": "Campings",
+        "desc": "Una o dos pistas, construidas fuera de temporada, listas para tus clientes.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para un camping."
+      },
+      {
+        "icon": "club",
+        "title": "Clubes e inversores",
+        "desc": "De dos a seis pistas, del movimiento de tierras a la entrega.",
+        "wa": "Hola, quiero un presupuesto para varias pistas de pádel para un club."
+      },
+      {
+        "icon": "tennis",
+        "title": "Clubes de tenis",
+        "desc": "El pádel junto a tus pistas de tenis, sobre una solera hecha para durar.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para nuestro club de tenis."
+      },
+      {
+        "icon": "villa",
+        "title": "Villas y fincas",
+        "desc": "Una pista en tu parcela, implantada teniendo en cuenta a los vecinos.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para mi finca."
+      },
+      {
+        "icon": "hotel",
+        "title": "Hoteles",
+        "desc": "Una actividad más para tus clientes, entregada lista para jugar.",
+        "wa": "Hola, quiero un presupuesto para una pista de pádel para un hotel."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Unsere Methode",
+    "title": "4 Schritte, von der Prüfung bis zur Übergabe",
+    "items": [
+      {
+        "title": "Prüfung Ihres Grundstücks",
+        "desc": "Boden, Zufahrt, Ausrichtung, Nachbarschaft: Wir sehen uns Ihr Grundstück an.",
+        "duration": ""
+      },
+      {
+        "title": "Festpreisangebot und Unterlagen",
+        "desc": "Schriftlicher Festpreis, dazu die technischen Unterlagen für den Bauantrag.",
+        "duration": ""
+      },
+      {
+        "title": "Bau durch unser eigenes Team",
+        "desc": "Ohne Subunternehmerkette. Jede Woche Fotos vom Baufortschritt.",
+        "duration": ""
+      },
+      {
+        "title": "Übergabe",
+        "desc": "Ihr Platz wird spielfertig übergeben.",
+        "duration": ""
+      }
+    ]
+  },
+  "projectsTeaser": {
+    "eyebrow": "Referenzen",
+    "title": "Unsere Baustellen, unsere Fotos"
+  },
+  "garden": {
+    "badge": "Demnächst verfügbar",
+    "title": "Ihr Padelplatz in Ihrem Garten",
+    "text": "Bald: Schicken Sie uns ein Foto Ihres Gartens und erhalten Sie eine Visualisierung Ihres zukünftigen Platzes."
+  },
+  "ctaBand": {
+    "eyebrow": "Kostenloses Angebot"
+  },
+  "projectsData": {
+    "parvis": {
+      "tag": "Panorama",
+      "title": "Verglaster Platz auf Betonfläche"
+    },
+    "tres": {
+      "tag": "3 Plätze",
+      "title": "Drei Plätze nebeneinander, Luftbild"
+    },
+    "dos": {
+      "tag": "2 pistas",
+      "title": "Dos pistas junto a un muro"
+    },
+    "urbana": {
+      "tag": "Panorámica",
+      "title": "Pistas panorámicas en ciudad"
+    },
+    "rural": {
+      "tag": "Panorama",
+      "title": "Panoramaplatz im ländlichen Raum"
+    },
+    "industrial": {
+      "tag": "Pádel",
+      "title": "Pista en zona industrial"
+    },
+    "cristalJardin": {
+      "tag": "Pádel",
+      "title": "Pista acristalada con árboles al fondo"
+    },
+    "arboleda": {
+      "tag": "Garten",
+      "title": "Platz zwischen Hecken und Bäumen"
+    },
+    "campo": {
+      "tag": "Pádel",
+      "title": "Pista acristalada en pleno campo"
+    },
+    "pickleball": {
+      "tag": "Pickleball",
+      "title": "Varias pistas de pickleball"
+    },
+    "losa": {
+      "tag": "Baustelle",
+      "title": "Bodenplatte gegossen, Glas bereit"
+    },
+    "terminada": {
+      "tag": "Übergabe",
+      "title": "Frisch fertiggestellter Platz"
+    }
+  },
+  "promises": {
+    "items": [
+      {
+        "title": "Festpreis schriftlich",
+        "desc": "Was Sie unterschreiben, zahlen Sie."
+      },
+      {
+        "title": "Eigenes Team",
+        "desc": "Keine Subunternehmerkette auf Ihrer Baustelle."
+      },
+      {
+        "title": "Bodenplatte inklusive",
+        "desc": "Die Bodenplatte aus Stahlbeton gießen wir immer selbst."
+      },
+      {
+        "title": "Jede Woche Fotos",
+        "desc": "Sie verfolgen die Baustelle aus der Ferne."
+      }
+    ]
+  },
+  "landings": {
+    "fr": {
+      "meta": {
+        "title": "Construction de terrain de padel clé en main | Pádel & Pickleball Albufera",
+        "description": "Terrain de padel clé en main, de la dalle en béton armé au dernier filet. Notre propre équipe, prix ferme par écrit, réponse en français sur WhatsApp."
+      },
+      "hero": {
+        "eyebrow": "Constructeur · Sollana (Valence)",
+        "h1": "Votre terrain de padel clé en main, de la dalle au dernier filet.",
+        "sub": "Nous venons du béton. La dalle armée, nous la coulons nous-mêmes : pas de kit posé sur une base sous-traitée.",
+        "note": "Un interlocuteur commercial francophone vous répond.",
+        "badges": [
+          "Devis gratuit",
+          "Prix ferme par écrit",
+          "Notre propre équipe"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Clé en main",
+        "title": "Ce qu'un prix de kit ne comprend pas",
+        "intro": "Un kit, c'est la structure en acier et les vitres. Tout ce qui se trouve dessous et autour reste à votre charge. Chez nous, tout est compris dans le même devis.",
+        "note": "Pas de prix sur cette page : chaque terrain dépend du sol, de l'accès et du modèle. Devis écrit après l'étude de votre terrain.",
+        "listTitle": "Notre devis clé en main",
+        "included": "Inclus",
+        "items": [
+          "Terrassement",
+          "Dalle en béton armé",
+          "Drainage",
+          "Transport",
+          "Montage",
+          "Dossier d'urbanisme"
+        ]
+      },
+      "checks": {
+        "eyebrow": "Avant de signer",
+        "title": "Urbanisme, bruit, terrain : on vérifie avant",
+        "items": [
+          {
+            "title": "Déclaration préalable ou permis de construire",
+            "desc": "Selon la commune et le projet, il faut une déclaration préalable ou un permis de construire, en particulier pour un terrain couvert. Nous préparons le dossier technique de votre demande."
+          },
+          {
+            "title": "Le bruit et vos voisins",
+            "desc": "C'est la première source de conflit. Avant le devis, nous étudions l'orientation du terrain et la distance aux habitations."
+          },
+          {
+            "title": "Ce que nous vérifions sur place",
+            "desc": "La nature du sol, l'accès des engins, la pente et l'évacuation des eaux, l'orientation, la distance aux voisins et l'arrivée électrique."
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Questions fréquentes",
+        "title": "Nous répondons à vos questions",
+        "items": [
+          {
+            "q": "Combien coûte un terrain de padel ?",
+            "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout ce qui est listé plus haut."
+          },
+          {
+            "q": "Combien de temps durent les travaux ?",
+            "a": "Il faut compter le délai d'autorisation, puis le chantier. Le planning figure dans votre devis."
+          },
+          {
+            "q": "Que comprend le clé en main ?",
+            "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier d'urbanisme. L'éclairage LED s'ajoute si vous le souhaitez."
+          },
+          {
+            "q": "Faut-il une autorisation ?",
+            "a": "Oui, en général : déclaration préalable ou permis de construire selon la commune et le projet, en particulier pour un terrain couvert. Nous préparons le dossier technique."
+          },
+          {
+            "q": "Et le bruit pour les voisins ?",
+            "a": "Avant le devis, nous étudions l'implantation, l'orientation et la distance aux habitations."
+          },
+          {
+            "q": "Quelles garanties ?",
+            "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
+          },
+          {
+            "q": "Travaillez-vous en France ?",
+            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Votre interlocuteur commercial parle français."
+          },
+          {
+            "q": "Rénovez-vous des terrains existants ?",
+            "a": "Oui, nous faisons aussi la rénovation et l'entretien. Envoyez-nous des photos de votre terrain sur WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "On parle de votre terrain ?",
+        "sub": "Envoyez-nous la commune et une photo de l'emplacement. Réponse en français."
+      }
+    }
   }
 }

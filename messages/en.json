@@ -4,13 +4,14 @@
     "home": "Home",
     "padel": "Padel courts",
     "pickleball": "Pickleball courts",
-    "projects": "Projects",
-    "process": "Process",
+    "process": "Our method",
     "about": "About us",
     "contact": "Contact",
     "configurator": "3D Configurator",
     "construction": "How it's built",
-    "more": "More"
+    "more": "More",
+    "processShort": "Method",
+    "projects": "Projects"
   },
   "common": {
     "whatsapp": "WhatsApp",
@@ -20,284 +21,48 @@
     "requestQuote": "Get a free quote",
     "seeDetails": "See details",
     "waMessage": "Hi, I'd like a quote for building a court.",
-    "languages": "ES · FR · EN · DE · NL"
-  },
-  "hero": {
-    "eyebrow": "Court builders · ES · FR · DE · BE",
-    "h1": "We build your padel or pickleball court, turnkey",
-    "sub": "From concrete to the final finish. 17 years of sports construction. 10-year warranty.",
-    "badges": [
-      "17+ years",
-      "+120 projects",
-      "10-year warranty",
-      "ES · FR · DE · BE"
-    ]
-  },
-  "proof": {
-    "title": "They trust us"
-  },
-  "build": {
-    "eyebrow": "What we build",
-    "title": "A court for every project",
-    "from": "from",
-    "onRequest": "price on request",
-    "custom": "custom project",
-    "cards": [
-      {
-        "title": "Standard padel court",
-        "desc": "The configuration most requested by clubs and residential communities."
-      },
-      {
-        "title": "Panoramic padel court",
-        "desc": "Glass with no intermediate posts: maximum visibility, premium finish."
-      },
-      {
-        "title": "Pickleball court",
-        "desc": "Europe's fastest-growing sport, in half the space."
-      },
-      {
-        "title": "Custom court / canopies",
-        "desc": "Canopies, enclosures and singular projects, built to measure."
-      }
-    ]
+    "languages": "ES · FR · EN · DE · NL",
+    "writeWhatsapp": "Message us on WhatsApp",
+    "mobileNav": "Mobile menu",
+    "languageLabel": "Language: {name}",
+    "mainNav": "Main navigation",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
   },
   "projects": {
     "hero": {
-      "eyebrow": "Portfolio · 4 countries",
-      "h1": "Completed projects",
-      "sub": "Padel, pickleball and canopies delivered by our team. Everything you see here is real."
+      "eyebrow": "Projects",
+      "h1": "Our builds, our photos",
+      "sub": "Only photos from our own builds."
     },
     "filters": {
       "all": "All",
       "padel": "Padel",
-      "pano": "Panoramic",
-      "pkb": "Pickleball",
-      "cub": "Canopies",
-      "es": "Spain",
-      "fr": "France"
+      "pickleball": "Pickleball",
+      "obra": "On site"
     },
-    "detail": {
-      "cliente": "Client",
-      "ubicacion": "Location",
-      "tipo": "Type",
-      "plazo": "Timeline",
-      "alcance": "Scope",
-      "cta": "I want one like this"
-    },
+    "filtersLabel": "Filter projects",
+    "note": "Every photo comes from a build by our own team.",
     "cta": {
-      "eyebrow": "The next one could be yours",
-      "title": "Want something like this at your facility?",
-      "sub": "Tell us the project you have in mind and we'll send a fixed quote within 48 h."
+      "title": "Is the next court yours?",
+      "sub": "Send us the town and a photo of the spot, or give us a call."
     }
   },
   "process": {
     "hero": {
-      "eyebrow": "How we work",
-      "h1": "From visit to delivery, no surprises",
-      "sub": "A single point of contact, fixed price in writing and a deadline committed by contract."
+      "eyebrow": "Our method",
+      "h1": "4 steps, from site study to handover",
+      "sub": "From the first conversation to handover: a fixed price in writing and our own team."
     },
-    "timeline": {
-      "eyebrow": "The process",
-      "title": "4 phases, one person responsible",
-      "phaseLabel": "Phase",
-      "steps": [
-        {
-          "t": "Free visit and study",
-          "dur": "48–72 h",
-          "tag": "No cost, no obligation",
-          "d": "We come to your site, measure, assess access, ground and local regulations, and answer your questions in person.",
-          "deliv": [
-            "Setting-out and measurements",
-            "Feasibility study",
-            "Model recommendation"
-          ]
-        },
-        {
-          "t": "Project and fixed quote",
-          "dur": "3–5 days",
-          "tag": "Final price in writing",
-          "d": "We draft the technical brief, drawings and detailed quote. The price you sign is the price you pay.",
-          "deliv": [
-            "Technical brief and drawings",
-            "Fixed quote with no open items",
-            "Permit documentation"
-          ]
-        },
-        {
-          "t": "Construction with a committed deadline",
-          "dur": "4–8 weeks",
-          "tag": "In-house team",
-          "d": "We build with our own team, no chained subcontractors, and send progress photos every week.",
-          "deliv": [
-            "Foundations and civil works",
-            "Structure and glass assembly",
-            "Weekly progress photos"
-          ]
-        },
-        {
-          "t": "Delivered ready to play",
-          "dur": "1 day + after-sales",
-          "tag": "10-year warranty",
-          "d": "Final review with you, documented warranty handover and maintenance plan. And we stay available afterwards.",
-          "deliv": [
-            "Joint test and review",
-            "10-year warranty in writing",
-            "After-sales maintenance plan"
-          ]
-        }
-      ]
-    },
-    "midCta": {
-      "title": "Does this process work for you?",
-      "sub": "Request your free technical visit and we start with phase 1."
-    },
-    "pledges": {
-      "eyebrow": "Our commitments",
-      "title": "What we sign, we deliver",
-      "items": [
-        {
-          "t": "Fixed quote",
-          "d": "No open items or last-minute overruns. What you sign is what you pay."
-        },
-        {
-          "t": "Committed deadline",
-          "d": "The delivery date is set in the contract, not an optimistic estimate."
-        },
-        {
-          "t": "Full transparency",
-          "d": "Progress photos every week and a single point of contact throughout the build."
-        },
-        {
-          "t": "Real warranty",
-          "d": "10 years in writing and after-sales maintenance service in all 4 countries."
-        }
-      ],
-      "sealYears": "10",
-      "sealWord": "year warranty",
-      "sealNote": "In writing on structure and civil works, in all 4 countries."
-    },
-    "faq": {
-      "eyebrow": "Frequently asked questions",
-      "title": "Questions about the process",
-      "items": [
-        {
-          "q": "Are the visit and quote free?",
-          "a": "Yes. Phase 1 — visit, measurement and feasibility study — is completely free and with no obligation."
-        },
-        {
-          "q": "Can the price change during the build?",
-          "a": "No, unless you request scope changes. The quote is fixed with no open items."
-        },
-        {
-          "q": "Do you subcontract the build?",
-          "a": "We build with our own team. If a specific trade relies on a specialist, we remain your single point of contact and responsible for the result."
-        },
-        {
-          "q": "How do I follow progress from afar?",
-          "a": "We send progress photos every week by WhatsApp or email. Especially useful for projects in France, Germany and Belgium."
-        },
-        {
-          "q": "What happens after delivery?",
-          "a": "You receive the 10-year warranty in writing and a maintenance plan. We stay available for after-sales."
-        }
-      ]
-    },
-    "cta": {
-      "eyebrow": "Start with the free visit",
-      "title": "Phase 1 costs you nothing",
-      "sub": "Book the technical visit and feasibility study. No cost, no obligation."
+    "why": {
+      "eyebrow": "Why us",
+      "title": "Serious construction, no small print"
     }
   },
-  "stats": {
-    "labels": [
-      "years of experience",
-      "projects delivered",
-      "years of warranty",
-      "countries in Europe"
-    ]
-  },
-  "testimonials": {
-    "eyebrow": "Testimonials",
-    "title": "What our clients say",
-    "googleNote": "Average rating on Google Reviews"
-  },
-  "why": {
-    "eyebrow": "Why us",
-    "title": "Serious construction, no fine print",
-    "items": [
-      {
-        "title": "Fixed quote",
-        "desc": "Final price in writing before we start. What you sign is what you pay."
-      },
-      {
-        "title": "First-rate materials",
-        "desc": "Competition-grade turf, 12 mm tempered glass and galvanized structure."
-      },
-      {
-        "title": "10-year warranty",
-        "desc": "In writing, with after-sales maintenance service in all 4 countries."
-      }
-    ]
-  },
-  "video": {
-    "eyebrow": "The build, in motion",
-    "title": "How a court gets built",
-    "caption": "Real construction footage"
-  },
-  "faq": {
-    "eyebrow": "Frequently asked questions",
-    "title": "Your questions, answered",
-    "items": [
-      {
-        "q": "How much does it cost to build a padel court?",
-        "a": "The final price depends on the model, the site, access and finishes. We give it to you in writing, with no obligation, after the free technical visit."
-      },
-      {
-        "q": "How long does the build take?",
-        "a": "Between 4 and 8 weeks from the start of works, depending on foundations and model. The deadline is committed by contract."
-      },
-      {
-        "q": "What does turnkey include?",
-        "a": "Everything: earthworks, slab, structure, tempered glass, turf, LED lighting and permits. We deliver the court ready to play."
-      },
-      {
-        "q": "Do you work outside Spain?",
-        "a": "Yes. We build in France, Germany and Belgium with the same in-house team and the same warranty as in Spain."
-      },
-      {
-        "q": "What warranty do you offer?",
-        "a": "10 years in writing on structure and civil works, plus after-sales maintenance service."
-      },
-      {
-        "q": "Do you renovate existing courts?",
-        "a": "Yes: turf, glass, net and lighting replacement, and conversion of tennis courts into padel or pickleball."
-      }
-    ]
-  },
-  "cta": {
-    "eyebrow": "Free quote",
-    "title": "Shall we talk about your project?",
-    "sub": "Free, no-obligation quote within 48 h. No fine print.",
-    "nameLabel": "Name",
-    "namePh": "Your name",
-    "phoneLabel": "Phone",
-    "emailLabel": "Email",
-    "emailPh": "your@email.com",
-    "typeLabel": "Project type",
-    "typeOptions": [
-      "Padel court",
-      "Panoramic padel",
-      "Pickleball",
-      "Canopy / enclosure",
-      "Renovation",
-      "Other"
-    ]
-  },
   "footer": {
-    "tagline": "Padel and pickleball court construction in Spain, France, Germany and Belgium",
+    "tagline": "Padel and pickleball court construction in Spain, France, Germany and Belgium.",
     "navTitle": "Navigation",
     "contactTitle": "Contact",
-    "responseNote": "WhatsApp · reply < 1 h on working days",
     "hours": "Mon–Fri · 8:00–18:00",
     "zonesTitle": "Service areas",
     "zones": [
@@ -307,443 +72,524 @@
       "Germany",
       "Belgium"
     ],
-    "badgeWarranty": "10-year warranty",
-    "badgeYears": "17+ years of experience",
-    "legal": "© 2026 Pavimentos Albufera · <privacidad>Privacy policy</privacidad> · Legal notice · <cookies>Cookies</cookies>"
+    "badgeWarranty": "{years}-year warranty",
+    "badgeYears": "{years} years of experience",
+    "legal": "© 2026 Pavimentos Albufera · <privacidad>Privacy policy</privacidad> · <cookies>Cookies</cookies>",
+    "taglineLanding": "Turnkey padel and pickleball court construction.",
+    "city": "Sollana (Valencia), Spain",
+    "whatsapp": "WhatsApp",
+    "responseTime": ""
   },
   "bar": {
     "whatsapp": "WhatsApp",
     "call": "Call"
   },
   "padel": {
+    "waMessage": "Hello, I would like a quote for a padel court.",
     "hero": {
-      "eyebrow": "Turnkey · ES · FR · DE · BE",
-      "h1": "Padel court construction",
-      "sub": "Standard, panoramic or competition. Fixed quote and 10-year warranty."
+      "eyebrow": "Padel courts",
+      "h1": "Turnkey padel courts",
+      "sub": "Three models, one foundation: our own reinforced-concrete slab, at least 15 cm thick."
     },
     "models": {
-      "eyebrow": "Models",
-      "title": "Choose your court",
-      "idealFor": "Ideal for",
-      "tabs": [
+      "eyebrow": "Our models",
+      "title": "Three court models",
+      "intro": "All delivered turnkey: earthworks, slab, structure, glass, turf, lighting and the permit file.",
+      "cta": "Ask about this model",
+      "items": [
+        {
+          "name": "Standard",
+          "wa": "Hello, I would like a quote for a padel court – Standard model.",
+          "specs": [
+            {
+              "label": "Structure",
+              "value": "Lacquered galvanised steel"
+            },
+            {
+              "label": "Glass",
+              "value": "Tempered 10 mm"
+            },
+            {
+              "label": "Dimensions",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Turf",
+              "value": ""
+            },
+            {
+              "label": "Lighting",
+              "value": "LED"
+            }
+          ]
+        },
+        {
+          "name": "Panoramic",
+          "wa": "Hello, I would like a quote for a padel court – Panoramic model.",
+          "specs": [
+            {
+              "label": "Structure",
+              "value": "Lacquered galvanised steel"
+            },
+            {
+              "label": "Glass",
+              "value": "Self-supporting 12 mm"
+            },
+            {
+              "label": "Posts",
+              "value": "No intermediate posts"
+            },
+            {
+              "label": "Dimensions",
+              "value": "20 × 10 m"
+            },
+            {
+              "label": "Lighting",
+              "value": "LED"
+            }
+          ]
+        },
+        {
+          "name": "Competition",
+          "wa": "Hello, I would like a quote for a padel court – Competition model.",
+          "specs": [
+            {
+              "label": "Structure",
+              "value": "Reinforced panoramic"
+            },
+            {
+              "label": "Glass",
+              "value": "Self-supporting 12 mm"
+            },
+            {
+              "label": "Turf",
+              "value": "Approved"
+            },
+            {
+              "label": "Lighting",
+              "value": "LED ≥ 500 lx"
+            },
+            {
+              "label": "Dimensions",
+              "value": "20 × 10 m"
+            }
+          ]
+        }
+      ]
+    },
+    "compare": {
+      "eyebrow": "Comparison",
+      "title": "Which model suits you?",
+      "unknown": "To be specified in the quote",
+      "headers": [
+        "Criterion",
         "Standard",
         "Panoramic",
         "Competition"
       ],
-      "items": [
+      "rows": [
         {
-          "name": "Standard court",
-          "cta": "Standard court quote",
-          "desc": "The benchmark regulation court: robust, cost-effective and built for intensive use in clubs and communities.",
-          "specs": {
-            "dimensions": "20 × 10 m (regulation)",
-            "structure": "Lacquered galvanized steel",
-            "glass": "10 mm tempered",
-            "turf": "12 mm monofilament",
-            "lighting": "8 × 200 W LED floodlights"
-          },
-          "ideal": [
-            "Club",
-            "Community"
+          "label": "Glass",
+          "values": [
+            "Tempered 10 mm",
+            "Self-supporting 12 mm",
+            "Self-supporting 12 mm"
           ]
         },
         {
-          "name": "Panoramic court",
-          "cta": "Panoramic court quote",
-          "desc": "Self-supporting glass with no intermediate posts: full visibility and the look of a premium facility.",
-          "specs": {
-            "dimensions": "20 × 10 m (regulation)",
-            "structure": "Reinforced corner posts",
-            "glass": "12 mm self-supporting tempered",
-            "turf": "12 mm monofilament",
-            "lighting": "8 × 200 W LED floodlights"
-          },
-          "ideal": [
-            "Premium club",
-            "Developer",
-            "Private"
+          "label": "Intermediate posts",
+          "values": [
+            "",
+            "No",
+            "No"
           ]
         },
         {
-          "name": "Competition court",
-          "cta": "Competition court quote",
-          "desc": "Tournament-ready: federation-level lighting, competition turf and room for stands and broadcast.",
-          "specs": {
-            "dimensions": "20 × 10 m + technical perimeter",
-            "structure": "Reinforced panoramic",
-            "glass": "12 mm self-supporting tempered",
-            "turf": "Approved competition fibre",
-            "lighting": "LED ≥ 500 lx uniform"
-          },
-          "ideal": [
-            "Club",
-            "Federation",
-            "Municipality"
+          "label": "Turf",
+          "values": [
+            "",
+            "",
+            "Approved"
+          ]
+        },
+        {
+          "label": "Lighting",
+          "values": [
+            "LED",
+            "LED",
+            "LED ≥ 500 lx"
+          ]
+        },
+        {
+          "label": "Reinforced-concrete slab",
+          "values": [
+            "≥ 15 cm",
+            "≥ 15 cm",
+            "≥ 15 cm"
+          ]
+        },
+        {
+          "label": "Ideal for",
+          "values": [
+            "",
+            "",
+            ""
           ]
         }
       ]
     },
-    "compare": {
-      "eyebrow": "Comparison",
-      "title": "The 3 models, side by side"
-    },
     "materials": {
-      "eyebrow": "Materials and quality",
-      "title": "What makes it last 20 years",
+      "eyebrow": "Materials",
+      "title": "What makes a good court",
       "items": [
         {
-          "t": "Turf",
-          "d": "Competition fibre with draining base and calibrated silica sand."
+          "title": "Reinforced-concrete slab",
+          "desc": "≥ 15 cm, welded mesh, poured by our own team."
         },
         {
-          "t": "Tempered glass",
-          "d": "10–12 mm certified, safety anchors and polished edges."
+          "title": "Artificial turf",
+          "desc": "Laid and joined on the slab, infilled with silica sand."
         },
         {
-          "t": "Structure",
-          "d": "Hot-dip galvanized and oven-lacquered steel. No rust, no maintenance."
+          "title": "Lines",
+          "desc": "Marked on the turf to the court dimensions."
         },
         {
-          "t": "LED lighting",
-          "d": "Low-consumption floodlights with anti-glare optics."
+          "title": "Tempered glass",
+          "desc": "10 mm, or 12 mm self-supporting depending on the model."
         }
       ]
     },
     "cover": {
-      "eyebrow": "Canopies and enclosures",
-      "title": "Play 365 days a year",
-      "desc": "We cover new or existing courts with custom structures: tensioned membrane, panel or full enclosure. Including courts we didn't build.",
-      "cta": "Canopy quote"
+      "eyebrow": "Roofs",
+      "title": "Play all year round",
+      "desc": "We also build court roofs. A roof usually needs a building permit: we prepare the technical file.",
+      "cta": "Talk about a roof",
+      "wa": "Hello, I would like a quote for a covered padel court."
     },
     "faq": {
-      "eyebrow": "Frequently asked questions",
-      "title": "Padel court questions",
       "items": [
         {
-          "q": "Standard or panoramic: which suits me?",
-          "a": "For profitability and heavy use, standard. If your facility competes on image, panoramic pays back. We quantify it at the free visit."
+          "q": "How much does a padel court cost?",
+          "a": "It depends on the ground, the access, the model and the options. Once we have studied your site, you get a written quote at a fixed price, covering the full turnkey scope."
         },
         {
-          "q": "How much space do I need?",
-          "a": "The court is 20 × 10 m; we recommend a minimum plot of 22 × 12 m for circulation and foundations."
+          "q": "How long does the work take?",
+          "a": "You need to allow for the permit, then the build itself. The schedule is set out in your quote."
         },
         {
-          "q": "Do I need a building permit?",
-          "a": "Usually yes. We prepare the technical brief and paperwork for your council as part of turnkey."
+          "q": "What does turnkey include?",
+          "a": "Earthworks, reinforced-concrete slab, drainage, steel structure, tempered glass, artificial turf, transport, installation and the technical file for the permit. LED lighting is added if you want it."
         },
         {
-          "q": "What maintenance does the turf need?",
-          "a": "Brushing and sand redistribution 1–2 times a year. Offered as after-sales service with the warranty."
+          "q": "Do I need a permit?",
+          "a": "Usually, yes: depending on the country, the municipality and the project (covered or not), a notification or a building permit. We prepare the technical file."
         },
         {
-          "q": "Can you cover an existing court?",
-          "a": "Yes. We install canopies and enclosures on already-built courts, even ones we didn't build."
+          "q": "What about noise for the neighbours?",
+          "a": "It is the number one source of conflict around a padel court. Before quoting, we study the layout, the orientation and the distance to nearby homes."
+        },
+        {
+          "q": "What guarantees do I get?",
+          "a": "A fixed price in writing and our own team on site."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Free quote",
-      "title": "Which court fits your project?",
-      "sub": "We'll tell you free after a technical visit. Fixed quote within 48 h."
+      "title": "Which model for your court?",
+      "sub": "Send us the town and a photo of the site, or give us a call."
     }
   },
   "pickleball": {
+    "waMessage": "Hello, I would like a quote for a pickleball court.",
     "hero": {
-      "eyebrow": "Turnkey · ES · FR · DE · BE",
-      "h1": "Pickleball court construction",
-      "sub": "Standard, full enclosure or multi-court. Fixed quote and 10-year warranty."
+      "eyebrow": "Pickleball courts",
+      "h1": "Turnkey pickleball courts",
+      "sub": "Pickleball is played on a smaller court than padel. The foundation stays the same: our concrete slab."
     },
     "models": {
-      "eyebrow": "Models",
-      "title": "Choose your court",
-      "idealFor": "Ideal for",
-      "tabs": [
-        "Standard",
-        "Enclosure",
-        "Multi-court"
-      ],
+      "eyebrow": "Our options",
+      "title": "Three ways to build",
+      "intro": "We study every project before quoting.",
+      "cta": "Ask about this option",
       "items": [
         {
-          "name": "Standard court",
-          "cta": "Standard court quote",
-          "desc": "The regulation pickleball court: high-grip acrylic surface over a reinforced concrete slab.",
-          "specs": {
-            "dimensions": "13.4 × 6.1 m (regulation)",
-            "surface": "Multilayer anti-slip acrylic",
-            "base": "Reinforced concrete slab",
-            "net": "Aluminium with tensioner",
-            "lighting": "4 × 200 W LED floodlights"
-          },
-          "ideal": [
-            "Club",
-            "Community"
+          "name": "One court",
+          "wa": "Hello, I would like a quote for a pickleball court.",
+          "specs": [
+            {
+              "label": "Dimensions",
+              "value": "13.41 × 6.10 m"
+            },
+            {
+              "label": "Base",
+              "value": "Reinforced-concrete slab"
+            },
+            {
+              "label": "Surface",
+              "value": ""
+            },
+            {
+              "label": "Fencing",
+              "value": ""
+            },
+            {
+              "label": "Lighting",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Full enclosure",
-          "cta": "Full enclosure quote",
-          "desc": "Court with a 3 m perimeter fence: the ball always in play and the surroundings protected.",
-          "specs": {
-            "dimensions": "Min. plot 15.2 × 9.1 m",
-            "surface": "Multilayer anti-slip acrylic",
-            "fence": "3 m galvanized mesh",
-            "access": "Gate + rest area",
-            "lighting": "4 × 200 W LED floodlights"
-          },
-          "ideal": [
-            "Community",
-            "Hotel / resort"
+          "name": "Several courts",
+          "wa": "Hello, I would like a quote for several pickleball courts.",
+          "specs": [
+            {
+              "label": "Dimensions",
+              "value": "13.41 × 6.10 m per court"
+            },
+            {
+              "label": "Base",
+              "value": "Reinforced-concrete slab"
+            },
+            {
+              "label": "Surface",
+              "value": ""
+            },
+            {
+              "label": "Fencing",
+              "value": ""
+            },
+            {
+              "label": "Lighting",
+              "value": ""
+            }
           ]
         },
         {
-          "name": "Multi-court complex",
-          "cta": "Multi-court complex quote",
-          "desc": "Two or more courts sharing foundations, lighting and access: lower cost per court and simpler operation.",
-          "specs": {
-            "dimensions": "Modular · 2+ courts",
-            "surface": "Multilayer anti-slip acrylic",
-            "fence": "Shared perimeter",
-            "extras": "Optional stands and common area",
-            "lighting": "Custom lighting design"
-          },
-          "ideal": [
-            "Club",
-            "Municipality",
-            "Developer"
+          "name": "Padel + pickleball",
+          "wa": "Hello, I would like a quote for padel and pickleball courts.",
+          "specs": [
+            {
+              "label": "Layout",
+              "value": "Padel and pickleball courts"
+            },
+            {
+              "label": "Base",
+              "value": "Reinforced-concrete slab"
+            },
+            {
+              "label": "Surface",
+              "value": ""
+            },
+            {
+              "label": "Fencing",
+              "value": ""
+            },
+            {
+              "label": "Lighting",
+              "value": ""
+            }
           ]
         }
       ]
     },
     "compare": {
       "eyebrow": "Comparison",
-      "title": "The 3 models, side by side"
-    },
-    "materials": {
-      "eyebrow": "Materials and quality",
-      "title": "What makes it last 20 years",
-      "items": [
+      "title": "Pickleball or padel?",
+      "unknown": "To be specified in the quote",
+      "headers": [
+        "Criterion",
+        "Pickleball",
+        "Padel"
+      ],
+      "rows": [
         {
-          "t": "Acrylic pavement",
-          "d": "Cushioned multilayer system on concrete: grip and joint comfort."
+          "label": "Playing area",
+          "values": [
+            "13.41 × 6.10 m",
+            "20 × 10 m"
+          ]
         },
         {
-          "t": "Play lines",
-          "d": "High-visibility polyurethane paint, regulation dimensions."
+          "label": "Glass walls",
+          "values": [
+            "No",
+            "Yes"
+          ]
         },
         {
-          "t": "Fencing",
-          "d": "3 m plastic-coated galvanized mesh with integrated gates."
+          "label": "Base",
+          "values": [
+            "Reinforced-concrete slab",
+            "Reinforced-concrete slab ≥ 15 cm"
+          ]
         },
         {
-          "t": "LED lighting",
-          "d": "Low-consumption floodlights with anti-glare optics."
+          "label": "Surface",
+          "values": [
+            "",
+            "Artificial turf + sand"
+          ]
         }
       ]
     },
-    "cover": {
-      "eyebrow": "Canopies and enclosures",
-      "title": "Play 365 days a year",
-      "desc": "We cover new or existing courts with custom structures: tensioned membrane, panel or full enclosure.",
-      "cta": "Canopy quote"
-    },
-    "faq": {
-      "eyebrow": "Frequently asked questions",
-      "title": "Pickleball court questions",
+    "materials": {
+      "eyebrow": "Materials",
+      "title": "What makes a good court",
       "items": [
         {
-          "q": "How much space does a pickleball court need?",
-          "a": "The court is 13.4 × 6.1 m; with safety zones we recommend 15.2 × 9.1 m. It fits in half the space of a padel court."
+          "title": "Playing surface",
+          "desc": ""
         },
         {
-          "q": "Can I convert a tennis court?",
-          "a": "Yes: a tennis court fits up to 4 pickleball courts. Conversion is faster and cheaper than new build."
+          "title": "Reinforced-concrete slab",
+          "desc": "Poured by our own team."
         },
         {
-          "q": "Which surface is best?",
-          "a": "Multilayer acrylic on concrete: the international standard, drains well and keeps a uniform bounce for years."
+          "title": "Lines",
+          "desc": "Marked to the official dimensions."
         },
         {
-          "q": "Can you play at night?",
-          "a": "Yes. With 4 LED floodlights per court you reach night-play level without dazzling the surroundings."
+          "title": "Fencing",
+          "desc": ""
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "How much does a pickleball court cost?",
+          "a": "It depends on the ground, the access and the number of courts. A written fixed-price quote once we have studied your site."
         },
         {
-          "q": "Can you cover the court?",
-          "a": "Yes. We install canopies and enclosures on new or existing courts."
+          "q": "Can pickleball go next to padel?",
+          "a": "Yes. We study the layout of both before quoting."
+        },
+        {
+          "q": "Do I need a permit?",
+          "a": "It depends on the country, the municipality and the project. We prepare the technical file."
         }
       ]
     },
     "cta": {
-      "eyebrow": "Free quote",
-      "title": "Which court fits your project?",
-      "sub": "We'll tell you free after a technical visit. Fixed quote within 48 h."
+      "title": "A pickleball project?",
+      "sub": "Send us the town and a photo of the site, or give us a call."
     }
   },
   "about": {
     "hero": {
-      "eyebrow": "Who we are",
-      "h1": "17 years building where people play",
-      "sub": "An in-house sports-construction team. No middlemen, no chained subcontractors."
+      "eyebrow": "About us",
+      "h1": "From concrete to padel",
+      "sub": "The sports line of Pavimentos Albufera S.L., based in Sollana (Valencia)."
     },
     "story": {
       "eyebrow": "Our story",
-      "title": "From a local workshop to 4 countries",
-      "lead": "We started paving courts in the Valencian Community. Today we build padel, pickleball and canopies across Spain and in France, Germany and Belgium, with the same team and the same way of working: face to face and true to our word.",
-      "stats": [
-        "years of experience",
-        "projects delivered",
-        "countries in Europe",
-        "people on the team"
-      ]
+      "title": "A concrete company that builds courts",
+      "p1": "Pádel & Pickleball Albufera is the sports line of Pavimentos Albufera S.L., a concrete paving company based in Sollana, near Valencia.",
+      "p2": "A padel court sits on a slab. That is the part we know best, and we pour it ourselves, with our own team.",
+      "caption": "Two members of our team next to our van.",
+      "teamNames": ""
     },
-    "milestones": {
-      "eyebrow": "Our track record",
-      "title": "The milestones that brought us here",
-      "items": [
-        {
-          "y": "2009",
-          "t": "We start out paving sports courts in the Valencian Community."
-        },
-        {
-          "y": "2014",
-          "t": "We move into turnkey padel court construction."
-        },
-        {
-          "y": "2018",
-          "t": "First projects outside Spain: we begin building in France."
-        },
-        {
-          "y": "2022",
-          "t": "We add pickleball and canopies to our catalogue."
-        },
-        {
-          "y": "2025",
-          "t": "We pass 120 projects and expand into Germany and Belgium."
-        }
-      ]
+    "stats": {
+      "years": "years of experience",
+      "projects": "projects delivered",
+      "team": "people",
+      "countries": "countries"
     },
-    "values": {
-      "eyebrow": "How we work",
-      "title": "Four things we won't compromise on",
-      "items": [
-        {
-          "t": "In-house team",
-          "d": "We're on every site ourselves. No subcontractor chains that dilute responsibility."
-        },
-        {
-          "t": "True to our word",
-          "d": "Fixed quote and deadline in writing. What we say, we sign."
-        },
-        {
-          "t": "Face-to-face",
-          "d": "A single point of contact from start to finish, whatever language you speak."
-        },
-        {
-          "t": "Long-term relationship",
-          "d": "Most clients come back or refer us. That's our best salesperson."
-        }
-      ]
+    "commitments": {
+      "eyebrow": "Our commitments",
+      "title": "What never changes"
     },
-    "team": {
-      "eyebrow": "The team",
-      "title": "The people who walk your site",
-      "note": "Real names, roles and photos — to be provided."
-    },
-    "coverage": {
-      "eyebrow": "Where we work",
-      "title": "Spain, France, Germany and Belgium"
-    },
-    "certs": {
-      "eyebrow": "Warranties and certifications",
-      "title": "Backing you can verify",
-      "note": "Certification, insurance and approval logos — to be provided."
-    },
-    "cta": {
-      "eyebrow": "We talk face to face",
-      "title": "Get to know us with a visit",
-      "sub": "Come see a finished build or we'll visit you. Free and with no obligation."
+    "company": {
+      "label": "Company details",
+      "legalName": "Company name",
+      "cif": "Tax ID (CIF)",
+      "seat": "Registered office",
+      "seatValue": "Sollana (Valencia), Spain",
+      "address": "Full address",
+      "brands": "Brands"
     }
   },
   "contact": {
-    "header": {
-      "eyebrow": "Contact",
-      "title": "Request your free quote",
-      "sub": "We reply within 24 working hours — usually much sooner.",
-      "quickWrite": "Message us",
-      "quickCall": "Call us"
+    "meta": {
+      "title": "Request your quote",
+      "description": "Message us on WhatsApp or call us. Tell us about your padel or pickleball court project and we will prepare your quote."
     },
-    "form": {
-      "stepOf": "Step {n} of 3",
-      "step1Title": "What project do you have in mind?",
-      "step1Sub": "Pick what fits best. We can refine it later.",
-      "step2Title": "Where and when?",
-      "step2Sub": "It helps us estimate travel and timelines.",
-      "step3Title": "How do we contact you?",
-      "step3Sub": "Just enough to send you the quote.",
-      "options": [
+    "eyebrow": "Contact",
+    "title": "Let's talk about your court",
+    "cards": {
+      "whatsappSub": "The fastest way.",
+      "phone": "Phone",
+      "phoneHours": "Mon–Fri 8:00–18:00",
+      "email": "Email",
+      "address": "Address",
+      "addressValue": "Sollana (Valencia), Spain"
+    },
+    "prep": {
+      "eyebrow": "In 3 questions",
+      "title": "Prepare your message",
+      "q1": "Project type",
+      "q2": "Location and site",
+      "q3": "When?",
+      "projects": [
         {
-          "t": "Padel court",
-          "d": "Standard, panoramic or competition"
+          "label": "Padel court",
+          "msg": "a padel court"
         },
         {
-          "t": "Pickleball court",
-          "d": "Standard, enclosure or multi-court"
+          "label": "Pickleball",
+          "msg": "a pickleball court"
         },
         {
-          "t": "Canopy / enclosure",
-          "d": "On a new or existing court"
+          "label": "Roof",
+          "msg": "a court roof"
         },
         {
-          "t": "Renovation / conversion",
-          "d": "Turf, glass, or tennis to padel"
-        },
-        {
-          "t": "Other / not sure yet",
-          "d": "We'll advise you at the visit"
+          "label": "Renovation",
+          "msg": "a court renovation"
         }
       ],
-      "locLabel": "City and country",
-      "locPh": "E.g. Valencia, Spain",
-      "whenLabel": "When for?",
-      "whenOptions": [
-        "As soon as possible",
-        "In 1–3 months",
-        "In 3–6 months",
-        "Just gathering info"
+      "town": "Town",
+      "land": "Available space",
+      "landPh": "e.g. 25 × 15 m, flat, truck access",
+      "when": [
+        {
+          "label": "In 3 months",
+          "msg": "in 3 months"
+        },
+        {
+          "label": "In 6 months",
+          "msg": "in 6 months"
+        },
+        {
+          "label": "Later",
+          "msg": "later"
+        },
+        {
+          "label": "Not sure",
+          "msg": "not sure yet"
+        }
       ],
-      "msgLabel": "Tell us more (optional)",
-      "msgPh": "Available surface, number of courts, whether you already have a slab…",
-      "nameLabel": "Name",
-      "namePh": "Your name",
-      "phoneLabel": "Phone / WhatsApp",
-      "emailLabel": "Email (optional)",
-      "summaryProject": "Project",
-      "summaryResponse": "Response",
-      "responseValue": "< 24 working hours",
-      "continue": "Continue",
-      "backAria": "Go back to the previous step"
-    },
-    "info": {
-      "eyebrow": "Other ways",
-      "title": "Contact details",
-      "phone": "Phone",
-      "phoneNote": "Mon–Fri 8:00–18:00",
-      "whatsapp": "WhatsApp",
-      "whatsappNote": "Direct chat · reply < 1 working hour",
-      "email": "Email",
-      "where": "Where we are",
-      "coverageNote": "Coverage: Spain · France · Germany · Belgium"
+      "introGeneric": "Hello, I would like a quote.",
+      "intro": "Hello, I would like a quote for {project}.",
+      "lineTown": "Location: {value}.",
+      "lineLand": "Site: {value}.",
+      "lineWhen": "Timing: {value}.",
+      "preview": "Your WhatsApp message",
+      "send": "Send on WhatsApp",
+      "note": "Nothing is sent from this site: WhatsApp opens with your message and you check it before sending."
     }
   },
   "configurator": {
     "meta": {
-      "title": "Configure your padel court in 3D | Pádel Albufera",
-      "description": "Design your padel court in 3D — version, glass, turf, colour and lighting — and get the quote over WhatsApp. Full build including the reinforced concrete slab, out of Valencia."
+      "title": "Configure your padel court in 3D | Pádel & Pickleball Albufera",
+      "description": "Design your padel court in 3D — version, glass, turf, colour and lighting — and get the quote over WhatsApp. Full build including the reinforced concrete slab, by a builder based near Valencia."
     },
     "hero": {
       "eyebrow": "3D configurator",
       "h1": "Your padel court, <em>in your garden</em>",
-      "sub": "Build it piece by piece, spin it in 3D and send us over WhatsApp exactly the one you want. No forms.",
-      "solera": "We do the whole job, starting with the reinforced concrete slab the court sits on. That's what decides whether it stays true."
+      "sub": "Build it piece by piece, spin it in 3D, then send us your exact design on WhatsApp. No forms.",
+      "solera": "We do the whole job, starting with the reinforced concrete slab the court sits on. That's what keeps the court square and true."
     },
     "rotulo": "YOUR CLUB",
     "visor": {
@@ -773,7 +619,7 @@
           },
           "semipanoramica": {
             "name": "Semi-panoramic",
-            "desc": "Back walls with no intermediate posts, using steel corner sections. The best-selling balance."
+            "desc": "Back walls with no intermediate posts, using steel corner sections. The balance between visibility and stiffness."
           },
           "fullpanoramica": {
             "name": "Full panoramic",
@@ -815,7 +661,7 @@
       },
       "cespedColor": {
         "title": "Turf colour",
-        "help": "Blue, green, orange and purple are the official FIP/FEP colours. Black is a design choice.",
+        "help": "Blue, green, terracotta and purple are the most common colours. Black is a design choice.",
         "options": {
           "verde": {
             "name": "Green"
@@ -1001,7 +847,8 @@
       "titulo": "This is your court",
       "sub": "We'll open WhatsApp with the whole configuration written out. You can edit the message before sending it.",
       "whatsapp": "Request a quote",
-      "telefono": "Call"
+      "telefono": "Call",
+      "note": "No prices online: a written quote once we have studied your site."
     },
     "barra": {
       "whatsapp": "WhatsApp",
@@ -1019,93 +866,80 @@
     "faq": {
       "titulo": "Before you decide",
       "q": {
-        "licencia": "Do I need planning permission?",
-        "ruido": "How much noise does it make, and how far from the neighbour?",
+        "licencia": "Do I need a building permit?",
+        "ruido": "How much noise does it make, and how far should it be from the neighbours?",
         "espacio": "How much space do I actually need?",
-        "plazo": "How long from signing?",
         "mantenimiento": "What maintenance does it need each year?"
       },
       "a": {
-        "licencia": "In most municipalities an uncovered court falls under minor works consent; a covered one usually needs full permission. We'll tell you what your local council requires and prepare the technical documentation.",
+        "licencia": "In most municipalities an uncovered court needs a simplified permit; a covered one usually needs a full building permit. We'll tell you what your local council requires and prepare the technical documentation.",
         "ruido": "Padel makes ball and voice noise, especially at night. Leaving around 3 m to the boundaries and facing the back walls towards your own plot is advisable; in sensitive cases we fit solutions that cut the nuisance.",
         "espacio": "The doubles court takes 20 × 10 m, but you have to count the maintenance perimeter: in practice, allow around 21 × 11 m. Singles drops to 20 × 6 m.",
-        "plazo": "From signing, a standard court is usually ready in 4 to 6 weeks if the ground holds no surprises. The slab needs its curing time: rushing it compromises the build.",
-        "mantenimiento": "Not much: brushing the turf and topping up the silica sand once or twice a year, plus a check of the fixings and glass. Turf replacement comes at around 8-10 years depending on use."
+        "mantenimiento": "Not much: brushing the turf and topping up the silica sand once or twice a year, plus a check of the fixings and glass. The turf is replaced after several years, depending on use."
       }
+    },
+    "helpCta": {
+      "title": "Need help choosing?",
+      "sub": "Send us a photo of the site and we'll recommend the model."
     }
   },
   "construction": {
     "meta": {
-      "title": "How a padel court is built | Pádel Albufera",
+      "title": "How a padel court is built | Pádel & Pickleball Albufera",
       "description": "From groundwork to the first ball: the 6 construction phases of a padel court, with the real thicknesses, dimensions and materials we use."
     },
     "hero": {
-      "eyebrow": "How it's built",
-      "h1": "From bare ground to the first ball",
-      "sub": "Six construction phases, carried out by our own crew. This is what happens underneath the court, and why it matters more than it looks."
+      "eyebrow": "How we build",
+      "h1": "How a padel court is built",
+      "sub": "Six phases, all carried out by our own team. Real photos from our sites."
     },
-    "solera": {
-      "titulo": "It all comes down to the slab",
-      "texto": "A padel court is a steel-and-glass kit mounted on a concrete slab. Anyone can sell the kit; the slab is another matter. If the slab settles unevenly, the structure goes out of true, the doors stop closing and the glass works in torsion. Concrete flooring is where we come from: it's the part we know best and the one we don't subcontract.",
-      "dato1": "≥ 15 cm thick",
-      "dato1d": "Reinforced concrete with welded mesh.",
-      "dato2": "Drainage fall",
-      "dato2d": "Calculated so water clears on its own and the turf doesn't pool.",
-      "dato3": "Curing without shortcuts",
-      "dato3d": "Concrete needs its time. Rushing it compromises the whole job."
+    "phases": {
+      "eyebrow": "The 6 phases",
+      "title": "From setting out to handing over the keys",
+      "items": [
+        {
+          "title": "Setting out and earthworks",
+          "desc": "We set out the court on site, then excavate and compact the base layer by layer.",
+          "duration": ""
+        },
+        {
+          "title": "Reinforced-concrete slab",
+          "desc": "Welded mesh, lighting ducts laid before the pour, calculated drainage slope. Thickness ≥ 15 cm. Curing is never rushed.",
+          "duration": ""
+        },
+        {
+          "title": "Structure",
+          "desc": "The lacquered galvanised-steel structure is assembled on the slab and squared up.",
+          "duration": ""
+        },
+        {
+          "title": "Tempered glass",
+          "desc": "The tempered glass panels go in: 10 mm, or 12 mm self-supporting for the panoramic model.",
+          "duration": ""
+        },
+        {
+          "title": "Turf and sand",
+          "desc": "The artificial turf is laid and joined, then infilled with silica sand.",
+          "duration": ""
+        },
+        {
+          "title": "Lighting, net and handover",
+          "desc": "LED lighting, net, final check. Your court is handed over ready to play.",
+          "duration": ""
+        }
+      ]
     },
-    "fasesTitulo": "The six phases",
-    "fases": [
-      {
-        "n": "01",
-        "t": "Setting out and groundwork",
-        "d": "We set the court out on the ground and check orientation, access and water run-off. We excavate, strip the topsoil and compact the base in layers. Poorly compacted fill is the number one cause of settlement years down the line.",
-        "dato": "20 × 10 m court, plus working perimeter"
-      },
-      {
-        "n": "02",
-        "t": "Reinforced concrete slab",
-        "d": "Formwork, mesh and pour. The surface is power-floated to leave it flat and even, with the planned fall for drainage. The lighting ducts go in at this point too: cutting chases afterwards means doing the work twice.",
-        "dato": "≥ 15 cm with welded mesh and drainage fall"
-      },
-      {
-        "n": "03",
-        "t": "Structure assembly",
-        "d": "Posts, beams and frames in galvanised steel with an epoxy finish in the chosen RAL colour. Each piece is plumbed and levelled before tightening: glass does not forgive an out-of-square structure.",
-        "dato": "Galvanised steel + epoxy, RAL chart colour"
-      },
-      {
-        "n": "04",
-        "t": "Tempered glass",
-        "d": "Panels of 10 or 12 mm with polished edges, mounted on fixings with clearance so the glass can move. The back walls carry 3 m of glass topped with mesh up to 4 m; the sides are stepped.",
-        "dato": "10 or 12 mm tempered, polished edges"
-      },
-      {
-        "n": "05",
-        "t": "Turf and silica sand",
-        "d": "The turf is laid, the rolls are joined with glued seams and the lines are set out. Then comes the silica sand, brushed in over several passes: that's what gives the correct bounce and holds the fibre upright. A freshly sanded court needs a few days of play to settle.",
-        "dato": "5 cm lines · service line 6.95 m from the net"
-      },
-      {
-        "n": "06",
-        "t": "Lighting, net and handover",
-        "d": "LED floodlights are fitted, the net is tensioned and we walk the court with you for the final check. Heights, clearances and door closing are all verified before the job is signed off.",
-        "dato": "10 m net: 0.88 m at the centre, 0.92 m at the posts"
-      }
-    ],
-    "galeriaTitulo": "Real jobs",
-    "galeriaSub": "Photos from our own sites, not stock.",
-    "cierre": {
-      "titulo": "Got a plot in mind?",
-      "sub": "We'll come and see it, take measurements and tell you what's possible. The visit and the survey cost nothing."
+    "cta": {
+      "title": "Want to see your court being built?",
+      "sub": "We send progress photos every week. Let's talk about your project."
     }
   },
   "consent": {
     "titulo": "Use of cookies",
-    "texto": "We use first-party and third-party cookies to measure how the site is used and how well our ads perform. None are activated until you decide.",
-    "verPolitica": "See cookie policy",
-    "aceptar": "Accept all",
-    "rechazar": "Reject all",
+    "texto": "We use cookies to measure our audience and our campaigns. You choose: none are activated without your consent.",
+    "verPolitica": "Learn more",
+    "aceptar": "Accept",
+    "rechazar": "Reject",
     "configurar": "Customise",
     "preferencias": "Cookie preferences",
     "retirar": "Withdraw my consent",
@@ -1249,15 +1083,353 @@
     },
     "aviso": "Indicative document provided as a starting point. This is not legal advice: the company's legal adviser must review it and complete the identifying details before publication."
   },
-  "lead": {
-    "or": "or tell us about your project",
-    "opcional": "(optional)",
-    "submit": "Send via WhatsApp",
-    "aviso": "WhatsApp will open with your details already written out. You can review them before sending.",
-    "msgIntro": "Hello, I'd like a quote. Here are my details:"
-  },
   "conversion": {
     "waDefault": "Hello, I would like a quote for a padel court.",
     "refLinea": "Ref.: {ref}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Court builder · ES · FR · DE · BE",
+      "h1": "We build your padel or pickleball court, turnkey",
+      "sub": "From the concrete to the final finishes. We pour the reinforced slab ourselves: not a kit bolted onto a subcontracted base.",
+      "note": "We reply on WhatsApp or by phone.",
+      "badges": [
+        "Free quote",
+        "Fixed price in writing",
+        "Our own team"
+      ]
+    },
+    "products": {
+      "eyebrow": "What we build",
+      "title": "Three services, one team",
+      "items": [
+        {
+          "title": "Padel courts",
+          "desc": "Standard, panoramic or competition, on our own reinforced-concrete slab."
+        },
+        {
+          "title": "Pickleball courts",
+          "desc": "One or several courts, on their own or next to padel."
+        },
+        {
+          "title": "Roofs and renovation",
+          "desc": "Cover a court to play all year round, or renovate an existing one."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Your questions, answered",
+      "items": [
+        {
+          "q": "How much does a padel court cost?",
+          "a": "It depends on the ground, the access, the model and the options. Once we have studied your site, you get a written quote at a fixed price, covering the full turnkey scope."
+        },
+        {
+          "q": "How long does the work take?",
+          "a": "You need to allow for the permit, then the build itself. The schedule is set out in your quote."
+        },
+        {
+          "q": "What does turnkey include?",
+          "a": "Earthworks, reinforced-concrete slab, drainage, steel structure, tempered glass, artificial turf, transport, installation and the technical file for the permit. LED lighting is added if you want it."
+        },
+        {
+          "q": "What about noise for the neighbours?",
+          "a": "It is the number one source of conflict around a padel court. Before quoting, we study the layout, the orientation and the distance to nearby homes."
+        },
+        {
+          "q": "What guarantees do I get?",
+          "a": "A fixed price in writing and our own team on site."
+        },
+        {
+          "q": "Do you work outside Spain?",
+          "a": "Yes: in France, Germany and Belgium. For France, your sales contact speaks French."
+        },
+        {
+          "q": "Do you renovate existing courts?",
+          "a": "Yes, we also do renovation and maintenance. Send us photos of your court on WhatsApp."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Shall we talk about your project?",
+      "sub": "Send us the town and a photo of the site, or give us a call."
+    }
+  },
+  "claimBadges": {
+    "years": "{n} years of experience",
+    "projects": "{n}+ projects",
+    "warranty": "{n}-year warranty",
+    "decennale": "French ten-year insurance (décennale)"
+  },
+  "slab": {
+    "eyebrow": "Where we come from",
+    "title": "It all comes down to the slab",
+    "intro": "A padel court is a steel-and-glass structure sitting on a slab. If the slab settles unevenly, the structure twists: the doors stop closing properly and the glass works under torsion. Concrete is our trade. We never subcontract it.",
+    "diagramTitle": "Cross-section of a court",
+    "layers": {
+      "turf": "Turf + silica sand",
+      "slabValue": "≥ 15 cm",
+      "slab": "Reinforced concrete, welded mesh",
+      "base": "Base compacted in layers",
+      "ground": "Natural ground"
+    },
+    "slope": "← calculated drainage slope →",
+    "photoCaption": "Slab poured, glass ready to install",
+    "points": [
+      {
+        "value": "≥ 15 cm",
+        "text": "Reinforced concrete with welded mesh, poured by our own team."
+      },
+      {
+        "value": "Calculated slope",
+        "text": "Drainage is calculated: water runs off and the base stays stable."
+      },
+      {
+        "value": "Proper curing",
+        "text": "The structure only goes up once the concrete has cured."
+      }
+    ]
+  },
+  "buyers": {
+    "eyebrow": "Who it's for",
+    "title": "A court for every project",
+    "intro": "Pick your case: the WhatsApp message is already written for you.",
+    "cta": "Quote on WhatsApp",
+    "items": [
+      {
+        "icon": "camping",
+        "title": "Campsites",
+        "desc": "One or two courts, built off-season, ready for your guests.",
+        "wa": "Hello, I would like a quote for a padel court for a campsite."
+      },
+      {
+        "icon": "club",
+        "title": "Clubs and investors",
+        "desc": "Two to six courts, from earthworks to handover.",
+        "wa": "Hello, I would like a quote for several padel courts for a club."
+      },
+      {
+        "icon": "tennis",
+        "title": "Tennis clubs",
+        "desc": "Padel next to your tennis courts, on a slab built to last.",
+        "wa": "Hello, I would like a quote for a padel court for our tennis club."
+      },
+      {
+        "icon": "villa",
+        "title": "Villas and estates",
+        "desc": "A court on your grounds, sited with the neighbours in mind.",
+        "wa": "Hello, I would like a quote for a padel court for my property."
+      },
+      {
+        "icon": "hotel",
+        "title": "Hotels",
+        "desc": "One more activity for your guests, handed over ready to play.",
+        "wa": "Hello, I would like a quote for a padel court for a hotel."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Our method",
+    "title": "4 steps, from site study to handover",
+    "items": [
+      {
+        "title": "Site study and preliminary checks",
+        "desc": "Ground, access, layout, orientation and distance to the neighbours.",
+        "duration": ""
+      },
+      {
+        "title": "Fixed quote and paperwork",
+        "desc": "A fixed price in writing, and the technical file for your permit.",
+        "duration": ""
+      },
+      {
+        "title": "Built by our own team",
+        "desc": "No chain of subcontractors. Progress photos every week.",
+        "duration": ""
+      },
+      {
+        "title": "Handed over ready to play",
+        "desc": "Your court is handed over ready to play.",
+        "duration": ""
+      }
+    ]
+  },
+  "projectsTeaser": {
+    "eyebrow": "Projects",
+    "title": "Our builds, our photos"
+  },
+  "garden": {
+    "badge": "Coming soon",
+    "title": "Your court in your garden",
+    "text": "Coming soon: send us a photo of your garden and get a projection of your future court."
+  },
+  "ctaBand": {
+    "eyebrow": "Free quote"
+  },
+  "projectsData": {
+    "parvis": {
+      "tag": "Panoramic",
+      "title": "Glass court on a concrete forecourt"
+    },
+    "tres": {
+      "tag": "3 courts",
+      "title": "Three courts in a row, aerial view"
+    },
+    "dos": {
+      "tag": "2 courts",
+      "title": "Two courts along a wall"
+    },
+    "urbana": {
+      "tag": "Panoramic",
+      "title": "Panoramic courts in town"
+    },
+    "rural": {
+      "tag": "Panoramic",
+      "title": "Panoramic court, rural setting"
+    },
+    "industrial": {
+      "tag": "Padel",
+      "title": "Court in an industrial area"
+    },
+    "cristalJardin": {
+      "tag": "Padel",
+      "title": "Glass court with trees behind"
+    },
+    "arboleda": {
+      "tag": "Garden",
+      "title": "Court surrounded by hedges and trees"
+    },
+    "campo": {
+      "tag": "Padel",
+      "title": "Glass court in open countryside"
+    },
+    "pickleball": {
+      "tag": "Pickleball",
+      "title": "Several pickleball courts"
+    },
+    "losa": {
+      "tag": "On site",
+      "title": "Slab poured, glass ready to install"
+    },
+    "terminada": {
+      "tag": "Handover",
+      "title": "A court just finished"
+    }
+  },
+  "promises": {
+    "items": [
+      {
+        "title": "Fixed price in writing",
+        "desc": "What you sign is what you pay."
+      },
+      {
+        "title": "Our own team",
+        "desc": "No chain of subcontractors on your site."
+      },
+      {
+        "title": "Slab included",
+        "desc": "We always pour the reinforced concrete slab ourselves."
+      },
+      {
+        "title": "Photos every week",
+        "desc": "Follow the build from anywhere."
+      }
+    ]
+  },
+  "landings": {
+    "fr": {
+      "meta": {
+        "title": "Construction de terrain de padel clé en main | Pádel & Pickleball Albufera",
+        "description": "Terrain de padel clé en main, de la dalle en béton armé au dernier filet. Notre propre équipe, prix ferme par écrit, réponse en français sur WhatsApp."
+      },
+      "hero": {
+        "eyebrow": "Constructeur · Sollana (Valence)",
+        "h1": "Votre terrain de padel clé en main, de la dalle au dernier filet.",
+        "sub": "Nous venons du béton. La dalle armée, nous la coulons nous-mêmes : pas de kit posé sur une base sous-traitée.",
+        "note": "Un interlocuteur commercial francophone vous répond.",
+        "badges": [
+          "Devis gratuit",
+          "Prix ferme par écrit",
+          "Notre propre équipe"
+        ]
+      },
+      "turnkey": {
+        "eyebrow": "Clé en main",
+        "title": "Ce qu'un prix de kit ne comprend pas",
+        "intro": "Un kit, c'est la structure en acier et les vitres. Tout ce qui se trouve dessous et autour reste à votre charge. Chez nous, tout est compris dans le même devis.",
+        "note": "Pas de prix sur cette page : chaque terrain dépend du sol, de l'accès et du modèle. Devis écrit après l'étude de votre terrain.",
+        "listTitle": "Notre devis clé en main",
+        "included": "Inclus",
+        "items": [
+          "Terrassement",
+          "Dalle en béton armé",
+          "Drainage",
+          "Transport",
+          "Montage",
+          "Dossier d'urbanisme"
+        ]
+      },
+      "checks": {
+        "eyebrow": "Avant de signer",
+        "title": "Urbanisme, bruit, terrain : on vérifie avant",
+        "items": [
+          {
+            "title": "Déclaration préalable ou permis de construire",
+            "desc": "Selon la commune et le projet, il faut une déclaration préalable ou un permis de construire, en particulier pour un terrain couvert. Nous préparons le dossier technique de votre demande."
+          },
+          {
+            "title": "Le bruit et vos voisins",
+            "desc": "C'est la première source de conflit. Avant le devis, nous étudions l'orientation du terrain et la distance aux habitations."
+          },
+          {
+            "title": "Ce que nous vérifions sur place",
+            "desc": "La nature du sol, l'accès des engins, la pente et l'évacuation des eaux, l'orientation, la distance aux voisins et l'arrivée électrique."
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "Questions fréquentes",
+        "title": "Nous répondons à vos questions",
+        "items": [
+          {
+            "q": "Combien coûte un terrain de padel ?",
+            "a": "Cela dépend du sol, de l'accès, du modèle et des options. Après l'étude de votre terrain, vous recevez un devis écrit à prix ferme, qui comprend tout ce qui est listé plus haut."
+          },
+          {
+            "q": "Combien de temps durent les travaux ?",
+            "a": "Il faut compter le délai d'autorisation, puis le chantier. Le planning figure dans votre devis."
+          },
+          {
+            "q": "Que comprend le clé en main ?",
+            "a": "Terrassement, dalle en béton armé, drainage, structure en acier, verre trempé, gazon synthétique, transport, montage et dossier d'urbanisme. L'éclairage LED s'ajoute si vous le souhaitez."
+          },
+          {
+            "q": "Faut-il une autorisation ?",
+            "a": "Oui, en général : déclaration préalable ou permis de construire selon la commune et le projet, en particulier pour un terrain couvert. Nous préparons le dossier technique."
+          },
+          {
+            "q": "Et le bruit pour les voisins ?",
+            "a": "Avant le devis, nous étudions l'implantation, l'orientation et la distance aux habitations."
+          },
+          {
+            "q": "Quelles garanties ?",
+            "a": "Prix ferme par écrit et notre propre équipe sur le chantier."
+          },
+          {
+            "q": "Travaillez-vous en France ?",
+            "a": "Oui. Notre entreprise est basée à Sollana, près de Valence, en Espagne. Votre interlocuteur commercial parle français."
+          },
+          {
+            "q": "Rénovez-vous des terrains existants ?",
+            "a": "Oui, nous faisons aussi la rénovation et l'entretien. Envoyez-nous des photos de votre terrain sur WhatsApp."
+          }
+        ]
+      },
+      "cta": {
+        "title": "On parle de votre terrain ?",
+        "sub": "Envoyez-nous la commune et une photo de l'emplacement. Réponse en français."
+      }
+    }
   }
 }

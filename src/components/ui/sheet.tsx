@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 const Sheet = DialogPrimitive.Root;
 const SheetTrigger = DialogPrimitive.Trigger;
 const SheetClose = DialogPrimitive.Close;
+const SheetTitle = DialogPrimitive.Title;
 
 function SheetContent({
   className,
@@ -23,7 +24,7 @@ function SheetContent({
       />
       <DialogPrimitive.Content
         className={cn(
-          "fixed top-0 right-0 bottom-0 z-[60] flex w-[312px] max-w-[85vw] flex-col overflow-auto bg-[#F6F4EF] p-4 pt-4 pb-6 outline-none",
+          "fixed top-0 right-0 bottom-0 z-[60] flex w-full max-w-[420px] flex-col overflow-auto bg-page px-5 pt-4 pb-5 outline-none",
           "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:slide-out-to-right data-[state=open]:slide-in-from-right data-[state=closed]:duration-200 data-[state=open]:duration-300",
           className
         )}
@@ -35,4 +36,4 @@ function SheetContent({
   );
 }
 
-export { Sheet, SheetTrigger, SheetClose, SheetContent };
+export { Sheet, SheetTrigger, SheetClose, SheetContent, SheetTitle };
