@@ -9,7 +9,7 @@ import { WhatsappIcon } from "@/components/icons";
 import { waHref } from "@/lib/contact";
 import { pushEvento } from "@/lib/analytics";
 import { useAttribution } from "@/lib/attribution/use-attribution";
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 // «Prepara tu mensaje» en 3 preguntas.
 //
@@ -50,7 +50,7 @@ function Chips({
             type="button"
             aria-pressed={on}
             onClick={() => onChange(on ? null : i)}
-            className={cn(
+            className={cx(
               "min-h-11 rounded-lg border-[1.5px] px-3.5 text-[14px] font-semibold transition-colors",
               on ? "border-acc bg-acc/13 text-acc-ink" : "border-field bg-white text-ink hover:border-acc"
             )}
@@ -65,7 +65,7 @@ function Chips({
 
 function Bloque({ n, id, title, children, last = false }: { n: string; id: string; title: string; children: React.ReactNode; last?: boolean }) {
   return (
-    <div className={cn("py-4", !last && "border-b border-line-soft")}>
+    <div className={cx("py-4", !last && "border-b border-line-soft")}>
       <p id={id} className="m-0 flex items-baseline gap-2.5">
         <span className="font-display text-[15px] font-bold text-acc-ink">{n}</span>
         <span className="text-[15px] font-bold">{title}</span>

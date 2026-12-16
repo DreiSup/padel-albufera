@@ -8,7 +8,7 @@ import { Flag } from "@/components/flag";
 
 import { Link, usePathname } from "@/i18n/navigation";
 import { LANGS } from "@/lib/site";
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 export function LanguageSwitcher({ className }: { className?: string }) {
   const [open, setOpen] = useState(false);
@@ -40,7 +40,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
   }, []);
 
   return (
-    <div ref={rootRef} className={cn("relative", className)}>
+    <div ref={rootRef} className={cx("relative", className)}>
       <button
         type="button"
         onClick={(e) => {
@@ -54,7 +54,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
       >
         <Flag code={current.code} />
         {current.label}
-        <ChevronDown className={cn("size-3.5 transition-transform", open && "rotate-180")} />
+        <ChevronDown className={cx("size-3.5 transition-transform", open && "rotate-180")} />
       </button>
 
       {open && (
@@ -71,7 +71,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
                 role="option"
                 aria-selected={locale === l.code}
                 lang={l.code}
-                className={cn(
+                className={cx(
                   "flex min-h-11 cursor-pointer items-center gap-2.5 border-t border-line-soft px-3.5 text-sm font-semibold hover:bg-page",
                   locale === l.code ? "text-acc-ink" : "text-ink"
                 )}

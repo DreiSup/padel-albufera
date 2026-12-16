@@ -4,7 +4,7 @@ import * as React from "react";
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
 import { ChevronDown } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 const Accordion = AccordionPrimitive.Root;
 
@@ -14,7 +14,7 @@ function AccordionItem({
 }: React.ComponentPropsWithoutRef<typeof AccordionPrimitive.Item>) {
   return (
     <AccordionPrimitive.Item
-      className={cn("border-b border-[#E2DFD6]", className)}
+      className={cx("border-b border-[#E2DFD6]", className)}
       {...props}
     />
   );
@@ -28,7 +28,7 @@ function AccordionTrigger({
   return (
     <AccordionPrimitive.Header className="flex">
       <AccordionPrimitive.Trigger
-        className={cn(
+        className={cx(
           "flex min-h-11 flex-1 items-center justify-between gap-3 py-4 text-left text-[15.5px] font-semibold text-[#1A1C1E] [&[data-state=open]>svg]:rotate-180 [&[data-state=open]>svg]:text-[var(--accd)]",
           className
         )}
@@ -51,7 +51,7 @@ function AccordionContent({
       className="overflow-hidden text-[14.5px] leading-[1.55] text-[#565A5E] data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
       {...props}
     >
-      <div className={cn("pb-4", className)}>{children}</div>
+      <div className={cx("pb-4", className)}>{children}</div>
     </AccordionPrimitive.Content>
   );
 }

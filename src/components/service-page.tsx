@@ -213,7 +213,7 @@ export async function ServicePage({ ns }: { ns: "padel" | "pickleball" }) {
             <Button
               variant="outline"
               asChild
-              className="mt-4 w-full max-w-[460px] border-white/30"
+              className="mt-4 w-full max-w-[460px] border-white/30!"
             >
               <WhatsAppLink placement="servicio" mensaje={t("cover.wa")}>
                 <WhatsappIcon className="size-5" />

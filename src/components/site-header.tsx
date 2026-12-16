@@ -6,7 +6,7 @@ import { Phone, Menu, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTitle, SheetTrigger, SheetClose } from "@/components/ui/sheet";
+import { Sheet } from "@/components/ui/sheet";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { NavMoreMenu } from "@/components/nav-more-menu";
 import { WhatsappIcon } from "@/components/icons";
@@ -16,7 +16,7 @@ import { NAV_ROUTES, PRIMARY_NAV_ROUTES } from "@/lib/site";
 import { WhatsAppLink } from "@/components/conversion/whatsapp-link";
 import { PhoneLink } from "@/components/conversion/phone-link";
 import { PhoneNumber } from "@/components/conversion/phone-number";
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 const ICON_BOX =
   "flex size-11 items-center justify-center rounded-lg border-[1.5px] border-field bg-white text-ink";
@@ -48,7 +48,7 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
 
   return (
     <header
-      className={cn(
+      className={cx(
         "fixed top-0 left-0 right-0 z-40 border-b border-line-2 bg-[#F6F4EF]/95 backdrop-blur transition-[height]",
         compact ? "h-[54px] min-[1100px]:h-16" : "h-16 min-[1100px]:h-[74px]"
       )}
@@ -62,7 +62,7 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
             height={34}
             sizes="140px"
             quality={70}
-            className={cn("block w-auto transition-[height]", compact ? "h-[29px]" : "h-[34px]")}
+            className={cx("block w-auto transition-[height]", compact ? "h-[29px]" : "h-[34px]")}
           />
         </Link>
 
@@ -110,7 +110,7 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
                     key={link.key}
                     href={link.href}
                     aria-current={activo ? "page" : undefined}
-                    className={cn(
+                    className={cx(
                       "shrink-0 border-b-2 py-2.5 text-sm font-semibold whitespace-nowrap hover:text-acc-ink",
                       activo ? "border-acc text-acc-ink" : "border-transparent text-ink"
                     )}
@@ -133,14 +133,17 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
               <PhoneLink placement="cabecera" aria-label={t("common.call")} className={ICON_BOX}>
                 <Phone aria-hidden="true" className="size-5" />
               </PhoneLink>
-              <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
-                <SheetTrigger asChild>
-                  <button type="button" aria-label={t("common.menu")} className={ICON_BOX}>
-                    <Menu aria-hidden="true" className="size-5" />
-                  </button>
-                </SheetTrigger>
-                <SheetContent aria-describedby={undefined}>
-                  <SheetTitle className="sr-only">{t("common.menu")}</SheetTitle>
+              <button
+                type="button"
+                aria-label={t("common.menu")}
+                aria-haspopup="dialog"
+                aria-expanded={menuOpen}
+                onClick={() => setMenuOpen(true)}
+                className={ICON_BOX}
+              >
+                <Menu aria-hidden="true" className="size-5" />
+              </button>
+              <Sheet open={menuOpen} onOpenChange={setMenuOpen} label={t("common.menu")}>
                   <div className="mb-4 flex items-center justify-between">
                     <Image
                       src="/logo.webp"
@@ -151,28 +154,31 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
                       quality={70}
                       style={{ height: 30, width: "auto" }}
                     />
-                    <SheetClose asChild>
-                      <button type="button" aria-label={t("common.closeMenu")} className={ICON_BOX}>
-                        <X aria-hidden="true" className="size-5" />
-                      </button>
-                    </SheetClose>
+                    <button
+                      type="button"
+                      aria-label={t("common.closeMenu")}
+                      onClick={() => setMenuOpen(false)}
+                      className={ICON_BOX}
+                    >
+                      <X aria-hidden="true" className="size-5" />
+                    </button>
                   </div>
                   <nav aria-label={t("common.mobileNav")} className="flex flex-col">
                     {NAV_ROUTES.map((link) => {
                       const activo = link.href === pathname;
                       return (
-                        <SheetClose asChild key={link.key}>
                           <Link
+                            key={link.key}
                             href={link.href}
+                            onClick={() => setMenuOpen(false)}
                             aria-current={activo ? "page" : undefined}
-                            className={cn(
+                            className={cx(
                               "font-display border-b border-line-2 py-3 text-[19px] font-semibold uppercase tracking-[0.03em]",
                               activo ? "text-acc-ink" : "text-ink"
                             )}
                           >
                             {t(`nav.${link.key}`)}
                           </Link>
-                        </SheetClose>
                       );
                     })}
                   </nav>
@@ -193,7 +199,6 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
                       </PhoneLink>
                     </Button>
                   </div>
-                </SheetContent>
               </Sheet>
             </div>
           </>

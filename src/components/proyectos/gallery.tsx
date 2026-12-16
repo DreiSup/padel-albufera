@@ -3,7 +3,7 @@
 import { useState, type ReactNode } from "react";
 
 import type { ProjectCategory } from "@/lib/projects";
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 // Rejilla de obras con filtro. Hoja cliente: el único estado es el filtro.
 // Las tarjetas llegan ya renderizadas desde el servidor (props `card`), así
@@ -42,7 +42,7 @@ export function ProjectsGallery({
               type="button"
               aria-pressed={on}
               onClick={() => setFilter(f)}
-              className={cn(
+              className={cx(
                 "min-h-11 rounded-full border-[1.5px] px-3.5 text-[13.5px] font-semibold transition-colors",
                 on ? "border-dark bg-dark text-white" : "border-field bg-white text-ink hover:border-ink"
               )}

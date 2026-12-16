@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { NextIntlClientProvider } from "next-intl";
 
 import { SiteHeader } from "@/components/site-header";
+import { islandMessages } from "@/lib/client-messages";
 import { SiteFooter } from "@/components/site-footer";
 import { CtaBand } from "@/components/cta-band";
 import { Eyebrow } from "@/components/ui/eyebrow";
@@ -129,7 +131,9 @@ export default async function ConfiguradorPage({
     <div className="bg-page text-ink">
       <SiteHeader />
       <main className="pt-16 min-[1100px]:pt-[74px]">
-        <Configurador3D intro={intro} social={social} faq={faq} />
+        <NextIntlClientProvider messages={await islandMessages("configurator", "conversion")}>
+          <Configurador3D intro={intro} social={social} faq={faq} />
+        </NextIntlClientProvider>
       </main>
       <CtaBand
         eyebrow={tc("ctaBand.eyebrow")}

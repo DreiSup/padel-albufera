@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 /**
  * Línea pequeña sobre los títulos («eyebrow») del diseño v2: 11 px, 700,
@@ -22,7 +22,7 @@ export function Eyebrow({
 }) {
   return (
     <span
-      className={cn(
+      className={cx(
         "flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em]",
         tone === "light" && "text-acc-ink",
         tone === "dark" && "text-acc",

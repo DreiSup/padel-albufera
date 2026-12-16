@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { NextIntlClientProvider } from "next-intl";
 
 import { SiteHeader } from "@/components/site-header";
+import { islandMessages } from "@/lib/client-messages";
 import { SiteFooter } from "@/components/site-footer";
 import { StickyCta } from "@/components/sticky-cta";
 import { WhatsappIcon } from "@/components/icons";
@@ -121,7 +123,9 @@ export default async function ContactoPage({
             </ul>
           </div>
 
-          <ContactoForm />
+          <NextIntlClientProvider messages={await islandMessages("contact.prep", "conversion")}>
+            <ContactoForm />
+          </NextIntlClientProvider>
         </Section>
       </main>
 

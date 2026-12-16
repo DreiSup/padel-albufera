@@ -33,7 +33,7 @@ de hormigón y construcción de pistas de pádel y pickleball.
 | Framework | Next.js **16.2.10** (App Router, Turbopack) |
 | Lenguaje | TypeScript estricto |
 | Estilos | Tailwind CSS v4 (`@import "tailwindcss"`, sin `tailwind.config`) |
-| Componentes | shadcn/ui (copiados al repo: `accordion`, `button`, `sheet`) |
+| Componentes | shadcn/ui (copiados al repo: `accordion` —solo configurador—, `button`). `sheet` y `slot` son propios, sin Radix |
 | i18n | next-intl v4 |
 | 3D | Three.js 0.185 (**solo** en `/configurador`) |
 | Medición | GTM + Consent Mode v2 + atribución propia de GCLID |
@@ -102,7 +102,7 @@ src/
 ├── app/[locale]/…              rutas (Server Components, todas estáticas)
 │   └── api/                    lead-ref · consent-log
 ├── components/
-│   ├── ui/                     shadcn: accordion, button, sheet
+│   ├── ui/                     accordion (Radix, solo configurador) · button · sheet (<dialog>) · slot
 │   ├── consent/                capa de consentimiento (§6.1)
 │   ├── conversion/             WhatsAppLink · PhoneLink · PhoneNumber (§6.4)
 │   ├── attribution/            captura de gclid (§6.2)
@@ -297,6 +297,25 @@ layout**, no el de la pantalla), `priority` solo en el hero de la página,
 `placeholder="blur"` con `blurDataURL` de `lib/image-blur.ts`, `quality={70}`,
 y contenedor con aspect-ratio reservado si se usa `fill`.
 
+### Cómo medir el JS (diciembre 2026)
+
+Cuenta lo que descarga un navegador moderno: los `<script src>` de la ruta
+**sin** el chunk de polyfills `noModule` (~39 KB que solo bajan navegadores
+antiguos), en gzip -9 y en brotli (lo que sirve Vercel). Next + React ya son
+~146 KB gzip en cualquier ruta, así que el suelo realista está en ~170 KB gzip.
+
+Medido el 2026-12-16 en `/`: **178 KB gzip / 154 KB brotli** (antes de la
+reducción: 202 / 175). Lo que bajó el peso, y conviene no deshacer:
+
+- `ui/sheet.tsx` es un `<dialog>` nativo (antes Radix Dialog, ~11 KB).
+- Los componentes de cliente usan `cx` (`lib/cx.ts`, solo clsx), no `cn`
+  (tailwind-merge, ~8 KB). `cn` queda para componentes de servidor.
+- La FAQ usa `<details>` (cero JS). Radix Accordion solo lo carga el configurador.
+- El layout manda al cliente solo los namespaces `common`, `nav`, `conversion`
+  y `consent` (`lib/client-messages.ts`); los islands con más textos llevan su
+  propio provider con `islandMessages()`.
+- El panel de preferencias de cookies se carga al abrirlo (`next/dynamic`).
+
 ### Comandos de verificación
 
 ```bash
@@ -388,7 +407,7 @@ revisarlas antes de publicar.
 ### 8.8 🟢 Menores pendientes
 
 - Las escalas de `z-index` mezclan sintaxis (`z-45`, `z-[60]`, `z-70`).
-  Mapa actual: cabecera 40 · barra CTA 45 · banner de cookies 50 · `sheet` 60 ·
+  Mapa actual: cabecera 40 · barra CTA 45 · banner de cookies 50 · `sheet` (capa superior del `<dialog>`, sin z-index) ·
   lightbox 70 · panel de preferencias 80.
 - El throttling de `/api/lead-ref` y `/api/consent-log` es un `Map` en memoria:
   en serverless cada instancia tiene el suyo. Frena abuso trivial, no un ataque

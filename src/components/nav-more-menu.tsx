@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 
 import { Link, usePathname } from "@/i18n/navigation";
 import { MORE_NAV_ROUTES } from "@/lib/site";
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
 export function NavMoreMenu({ className }: { className?: string }) {
   const [open, setOpen] = useState(false);
@@ -37,7 +37,7 @@ export function NavMoreMenu({ className }: { className?: string }) {
   }, []);
 
   return (
-    <div ref={rootRef} className={cn("relative", className)}>
+    <div ref={rootRef} className={cx("relative", className)}>
       <button
         type="button"
         onClick={(e) => {
@@ -46,13 +46,13 @@ export function NavMoreMenu({ className }: { className?: string }) {
         }}
         aria-haspopup="menu"
         aria-expanded={open}
-        className={cn(
+        className={cx(
           "flex shrink-0 cursor-pointer items-center gap-1 border-b-2 py-2.5 text-sm font-semibold whitespace-nowrap hover:text-acc-ink",
           activo ? "border-acc text-acc-ink" : "border-transparent text-ink"
         )}
       >
         {t("nav.more")}
-        <ChevronDown className={cn("size-3.5 transition-transform", open && "rotate-180")} />
+        <ChevronDown className={cx("size-3.5 transition-transform", open && "rotate-180")} />
       </button>
 
       {open && (
@@ -67,7 +67,7 @@ export function NavMoreMenu({ className }: { className?: string }) {
                 onClick={() => setOpen(false)}
                 role="menuitem"
                 aria-current={link.href === pathname ? "page" : undefined}
-                className={cn(
+                className={cx(
                   "flex min-h-11 cursor-pointer items-center border-t border-line-soft px-3.5 text-sm font-semibold hover:bg-page hover:text-acc-ink",
                   link.href === pathname ? "text-acc-ink" : "text-ink"
                 )}

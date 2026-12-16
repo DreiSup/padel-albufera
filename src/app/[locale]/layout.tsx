@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { clientMessages } from "@/lib/client-messages";
 import { notFound } from "next/navigation";
 
 import { AttributionTracker } from "@/components/attribution/attribution-tracker";
@@ -107,7 +108,7 @@ export default async function RootLayout({
       <body>
         <JsonLdScript data={negocioJsonLd(locale)} />
         <CmpLoader />
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={await clientMessages()}>
           <ConsentProvider>
             {children}
             {/* Captura gclid/utm al aterrizar. No renderiza nada y lee la URL

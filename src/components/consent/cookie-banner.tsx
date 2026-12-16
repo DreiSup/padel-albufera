@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Cookie } from "lucide-react";
@@ -7,7 +8,13 @@ import { Link } from "@/i18n/navigation";
 import { siteLocale } from "@/i18n/routing";
 import { consentConfig } from "@/consent.config";
 import { useConsent } from "./consent-provider";
-import { PreferencesModal } from "./preferences-modal";
+
+// El panel granular solo se abre bajo demanda: se descarga al pedirlo, fuera
+// del JS inicial de todas las rutas.
+const PreferencesModal = dynamic(
+  () => import("./preferences-modal").then((m) => m.PreferencesModal),
+  { ssr: false },
+);
 
 export function CookieBanner() {
   const t = useTranslations("consent");

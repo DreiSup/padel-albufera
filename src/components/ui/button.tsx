@@ -1,9 +1,12 @@
 import * as React from "react";
-import { Slot } from "@radix-ui/react-slot";
+import { Slot } from "@/components/ui/slot";
 import { cva, type VariantProps } from "class-variance-authority";
 
-import { cn } from "@/lib/utils";
+import { cx } from "@/lib/cx";
 
+// Sin tailwind-merge (va en el bundle de cliente): `className` se SUMA a la
+// variante. Para sobrescribir una utilidad de la variante usa `!` (p. ej.
+// `border-white/30!`) o crea una variante nueva.
 const buttonVariants = cva(
   "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-[15.5px] font-semibold transition-colors disabled:pointer-events-none disabled:opacity-50 [&_svg]:size-5 [&_svg]:shrink-0",
   {
@@ -43,7 +46,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     const Comp = asChild ? Slot : "button";
     return (
       <Comp
-        className={cn(buttonVariants({ variant, size, className }))}
+        className={cx(buttonVariants({ variant, size }), className)}
         ref={ref}
         {...props}
       />

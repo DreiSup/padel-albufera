@@ -109,3 +109,39 @@ body {
     rgba(13, 15, 16, 0.92) 74%
   );
 }
+
+/* Panel lateral (`ui/sheet.tsx`, <dialog> nativo). Entra desde la derecha;
+   sin animación si el usuario la ha desactivado. */
+.sheet {
+  transition: translate 0.3s ease-out;
+}
+.sheet[open] {
+  translate: 0 0;
+  @starting-style {
+    translate: 100% 0;
+  }
+}
+.sheet::backdrop {
+  background: rgb(10 12 14 / 0.5);
+}
+html:has(dialog.sheet[open]) {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sheet {
+    transition: none;
+  }
+}
+
+/* FAQ (`faq-section.tsx`, <details> nativo): sin el triángulo del navegador
+   y con el chevron girado al abrir. */
+.faq-item > summary {
+  list-style: none;
+}
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item[open] > summary > svg {
+  rotate: 180deg;
+  color: var(--color-acc-ink);
+}
