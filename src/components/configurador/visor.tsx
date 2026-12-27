@@ -49,7 +49,8 @@ export function Visor({
           alt={t("visor.posterAlt")}
           fill
           priority
-          sizes="(max-width: 1100px) 100vw, 62vw"
+          fetchPriority="high"
+          sizes="(max-width: 1100px) and (min-resolution: 2.5dppx) 67vw, (max-width: 1100px) 100vw, 62vw"
           quality={70}
           placeholder="blur"
           blurDataURL={BLUR[POSTER]}

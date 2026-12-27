@@ -7,6 +7,7 @@ import { siteLocale } from "@/i18n/routing";
 import { PreferencesLink } from "@/components/consent/preferences-link";
 import { NAV_ROUTES } from "@/lib/site";
 import { CLAIMS, hasText } from "@/lib/claims";
+import { LOGO_SIZES } from "@/lib/image-sizes";
 import { WhatsAppLink } from "@/components/conversion/whatsapp-link";
 import { PhoneLink } from "@/components/conversion/phone-link";
 import { PhoneNumber } from "@/components/conversion/phone-number";
@@ -34,7 +35,9 @@ function FootHeading({ children }: { children: React.ReactNode }) {
 export async function SiteFooter({ variant = "full" }: { variant?: "full" | "landing" }) {
   const t = await getTranslations();
   // Las legales existen solo en la web completa (es/fr/en).
-  const legalLocale = siteLocale(await getLocale());
+  // `locale` solo si cambia de idioma: si no, next-intl fuerza /es y redirige.
+  const locale = await getLocale();
+  const legalLocale = siteLocale(locale) === locale ? undefined : siteLocale(locale);
   const responseTime = t("footer.responseTime");
   const badges = [
     CLAIMS.warrantyYears !== null
@@ -54,7 +57,7 @@ export async function SiteFooter({ variant = "full" }: { variant?: "full" | "lan
             alt="Pádel & Pickleball Albufera"
             width={140}
             height={34}
-            sizes="140px"
+            sizes={LOGO_SIZES}
             quality={70}
             style={{ height: 34, width: "auto" }}
           />
@@ -143,12 +146,12 @@ export async function SiteFooter({ variant = "full" }: { variant?: "full" | "lan
         <p className="text-xs leading-[2] text-[#8A8E92]">
           {t.rich("footer.legal", {
             privacidad: (chunks) => (
-              <Link href="/politica-privacidad" locale={legalLocale} className="underline underline-offset-2 hover:text-[#A9ADB0]">
+              <Link href="/politica-privacidad" locale={legalLocale} prefetch={false} className="underline underline-offset-2 hover:text-[#A9ADB0]">
                 {chunks}
               </Link>
             ),
             cookies: (chunks) => (
-              <Link href="/politica-cookies" locale={legalLocale} className="underline underline-offset-2 hover:text-[#A9ADB0]">
+              <Link href="/politica-cookies" locale={legalLocale} prefetch={false} className="underline underline-offset-2 hover:text-[#A9ADB0]">
                 {chunks}
               </Link>
             ),

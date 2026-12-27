@@ -56,6 +56,8 @@ export function Configurador3D({ intro, social, faq }: Props) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const engineRef = useRef<PadelScene | null>(null);
   const estadoRef = useRef(estado);
+  // Vista, noche y calidad tocadas antes de que el motor exista.
+  const previo = useRef<{ vista?: Vista; noche?: boolean; alta?: boolean }>({});
   const interactuado = useRef(false);
   const sincronizado = useRef(false);
 
@@ -71,25 +73,45 @@ export function Configurador3D({ intro, social, faq }: Props) {
     setEstado(desdeURL);
   }, []);
 
-  // 2) Montar el motor 3D (Three.js entra aquí, en carga diferida).
+  // 2) Montar el motor 3D (Three.js entra aquí, en carga diferida): cuando la
+  //    página ha terminado de cargar y está ociosa, o al primer toque en el
+  //    visor. Así sus ~146 KB no compiten con el póster, que es el LCP.
   useEffect(() => {
     let scene: PadelScene | null = null;
     let cancelado = false;
-    (async () => {
+    let pedido = false;
+    const contenedor = contenedorRef.current;
+    const montar = async () => {
+      if (pedido) return;
+      pedido = true;
       const { PadelScene: Motor } = await import("@/lib/configurador/engine");
       if (cancelado || !canvasRef.current || !contenedorRef.current) return;
       scene = new Motor({
         canvas: canvasRef.current,
         contenedor: contenedorRef.current,
         estado: estadoRef.current,
+        alta: previo.current.alta,
         rotulo: t("rotulo"),
         onReady: () => setReady(true),
       });
       engineRef.current = scene;
       setAlta(scene.isHighQuality());
-    })();
+      if (previo.current.noche) scene.setNight(true);
+      if (previo.current.vista) scene.setView(previo.current.vista);
+    };
+    // Safari no tiene requestIdleCallback.
+    const programar = () =>
+      "requestIdleCallback" in window
+        ? window.requestIdleCallback(() => void montar(), { timeout: 2000 })
+        : setTimeout(() => void montar(), 200);
+    if (document.readyState === "complete") programar();
+    else window.addEventListener("load", programar, { once: true });
+    contenedor?.addEventListener("pointerdown", montar, { once: true });
     return () => {
       cancelado = true;
+      pedido = true;
+      window.removeEventListener("load", programar);
+      contenedor?.removeEventListener("pointerdown", montar);
       scene?.dispose();
       engineRef.current = null;
     };
@@ -132,18 +154,21 @@ export function Configurador3D({ intro, social, faq }: Props) {
 
   function cambiarVista(v: Vista) {
     setVista(v);
+    previo.current.vista = v;
     engineRef.current?.setView(v);
   }
 
   function toggleNoche() {
     const siguiente = !noche;
     setNoche(siguiente);
+    previo.current.noche = siguiente;
     engineRef.current?.setNight(siguiente);
   }
 
   function toggleCalidad() {
     const siguiente = !alta;
     setAlta(siguiente);
+    previo.current.alta = siguiente;
     engineRef.current?.setQuality(siguiente);
   }
 

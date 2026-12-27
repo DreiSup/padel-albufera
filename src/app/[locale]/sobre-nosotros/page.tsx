@@ -11,6 +11,7 @@ import { CtaBand } from "@/components/cta-band";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { SpecRow } from "@/components/ui/spec-row";
 import { BLUR } from "@/lib/image-blur";
+import { cardSizes } from "@/lib/image-sizes";
 import { CLAIMS, hasText } from "@/lib/claims";
 import { metadataPagina } from "@/lib/metadata";
 import { PHOTOS } from "@/lib/photos";
@@ -77,7 +78,7 @@ export default async function SobreNosotrosPage({
                 src={foto.src}
                 alt={foto.alt}
                 fill
-                sizes="(max-width: 900px) 100vw, 556px"
+                sizes={cardSizes("556px")}
                 quality={70}
                 placeholder="blur"
                 blurDataURL={BLUR[foto.src]}

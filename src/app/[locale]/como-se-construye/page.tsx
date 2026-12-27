@@ -9,6 +9,7 @@ import { PageHero } from "@/components/page-hero";
 import { CtaBand } from "@/components/cta-band";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { BLUR } from "@/lib/image-blur";
+import { cardSizes } from "@/lib/image-sizes";
 import { alternatesDe } from "@/lib/metadata";
 import { hasText } from "@/lib/claims";
 import { PHOTOS, type PhotoKey } from "@/lib/photos";
@@ -90,7 +91,7 @@ export default async function ComoSeConstruyePage({
                         src={foto.src}
                         alt={foto.alt}
                         fill
-                        sizes="(max-width: 900px) 100vw, 560px"
+                        sizes={cardSizes("560px")}
                         quality={70}
                         placeholder="blur"
                         blurDataURL={BLUR[foto.src]}

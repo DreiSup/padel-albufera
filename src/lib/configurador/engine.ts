@@ -58,7 +58,7 @@ export class PadelScene {
   private alta: boolean;
 
   private MAT: Record<string, THREE.Material> = {};
-  private TEX: { malla: THREE.Texture; hormigon: THREE.Texture };
+  private TEX!: { malla: THREE.Texture; hormigon: THREE.Texture };
   private G: Record<string, THREE.Group> = {};
   private focos: Array<{ luz: THREE.SpotLight; lente: THREE.Mesh; W: number; destello: THREE.Sprite }> = [];
 
@@ -92,6 +92,18 @@ export class PadelScene {
 
   // Estado del render.
   private needsRender = true;
+  // Hay materiales nuevos: compilar sus shaders antes de volver a pintar.
+  private porCompilar = true;
+  /** Shaders y texturas ya listos en la GPU desde el último `refrescar`. */
+  private enGpu = new Set<unknown>();
+  /** Avisa sin bloquear de que la GPU ha terminado con lo ya enviado. */
+  private valla: WebGLSync | null = null;
+  /** Construcción inicial, un paso por fotograma. Vacía = escena montada. */
+  private pasos: Array<() => void> = [];
+  /** Hubo un cambio antes de terminar de montar: rehacer al acabar. */
+  private rehacer = false;
+  private ancho = 0;
+  private alto = 0;
   private disposed = false;
   private rafId = 0;
   private ro: ResizeObserver;
@@ -121,7 +133,14 @@ export class PadelScene {
     });
     renderer.setPixelRatio(Math.min(devicePixelRatio, this.grueso ? 1.75 : 2));
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    // PCFSoftShadowMap está retirado: three lo cambia por este al primer render
+    // y obligaba a compilar dos veces cada shader.
+    renderer.shadowMap.type = THREE.PCFShadowMap;
+    // La escena es estática: orbitar no mueve sombras. El mapa solo se rehace
+    // cuando cambian la geometría o la luz (`refrescar`).
+    renderer.shadowMap.autoUpdate = false;
+    // Leer el log de cada shader obliga a esperar a la GPU con el hilo parado.
+    renderer.debug.checkShaderErrors = process.env.NODE_ENV !== "production";
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.05;
     renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -136,9 +155,6 @@ export class PadelScene {
     [this.GEO_PLACA, this.GEO_PERNO, this.GEO_FIJA, this.GEO_MORD].forEach(
       (g) => (g.userData.compartida = true),
     );
-
-    this.TEX = { malla: this.texMalla(), hormigon: this.texHormigon() };
-    this.crearMateriales();
 
     // Grupos del motor.
     (["suelo", "cerramiento", "red", "iluminacion", "extras", "entorno", "techo"] as const).forEach((k) => {
@@ -162,15 +178,29 @@ export class PadelScene {
     this.ambiente = new THREE.HemisphereLight(0xdfe9f2, 0x3b4231, 0);
     this.escena.add(this.ambiente);
 
-    // Construcción inicial.
-    this.construirSuelo();
-    this.construirCerramiento();
-    this.construirRed();
-    this.construirEntorno();
-    this.construirTecho();
-    this.construirExtras();
-    this.construirIluminacion();
-    this.aplicarLuz();
+    // Construcción inicial repartida en fotogramas: hecha de un tirón deja la
+    // página sin responder. Mientras, se ve el póster.
+    this.pasos = [
+      () => (this.TEX = { malla: this.texMalla(), hormigon: this.texHormigon() }),
+      () => this.texCesped(),
+      () => this.normalCesped(),
+      () => {
+        this.crearMateriales();
+        this.construirSuelo();
+        this.construirRed();
+      },
+      () => this.construirCerramiento(),
+      () => {
+        this.construirEntorno();
+        this.construirTecho();
+        this.construirExtras();
+        this.construirIluminacion();
+      },
+      () => this.aplicarLuz(),
+      () => {
+        if (this.rehacer) this.setQuality(this.alta);
+      },
+    ];
 
     // Cámara a la vista hero, sin animar (snap).
     this.irAVista("hero");
@@ -183,12 +213,7 @@ export class PadelScene {
     this.ro.observe(this.contenedor);
     this.registrarEventos();
     this.medir();
-    this.loop();
-
-    // Póster fuera cuando el primer fotograma esté pintado de verdad.
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => this.onReady?.());
-    });
+    this.rafId = requestAnimationFrame(this.loop);
   }
 
   // ================================================================
@@ -197,6 +222,7 @@ export class PadelScene {
   /** Aplica un nuevo estado reconstruyendo solo los grupos afectados. */
   applyChange(estado: Estado, grupos: Grupo[]) {
     this.e = estado;
+    if (this.montando()) return;
     const p = new Set(grupos);
     if (p.has("cesped")) {
       const cesped = this.MAT.cesped as THREE.MeshStandardMaterial;
@@ -223,7 +249,7 @@ export class PadelScene {
       this.construirEntorno();
       this.aplicarLuz();
     }
-    this.needsRender = true;
+    this.refrescar();
   }
 
   setView(id: Vista) {
@@ -232,6 +258,7 @@ export class PadelScene {
 
   setNight(noche: boolean) {
     this.e = { ...this.e, hora: noche ? "noche" : "dia" };
+    if (this.montando()) return;
     this.aplicarLuz();
   }
 
@@ -242,6 +269,7 @@ export class PadelScene {
   /** Conmuta la ruta de refracción real (equipos flojos ↔ potentes). */
   setQuality(alta: boolean) {
     this.alta = alta;
+    if (this.montando()) return;
     // crearMateriales libera los materiales anteriores: hay que reconstruir
     // TODOS los grupos que los usan, incluidos entorno y techo, para que
     // ningún mesh quede apuntando a un material ya liberado.
@@ -254,7 +282,7 @@ export class PadelScene {
     this.construirEntorno();
     this.construirTecho();
     this.aplicarLuz();
-    this.needsRender = true;
+    this.refrescar();
   }
 
   isHighQuality() {
@@ -1227,7 +1255,59 @@ export class PadelScene {
     }
     this.solar.target.position.set(0, 0, 0);
     this.aplicarLuzFocos();
+    this.refrescar();
+  }
+
+  /** Cambió la escena (no solo la cámara): shaders, sombras y fotograma. */
+  private refrescar() {
+    this.porCompilar = true;
+    this.enGpu.clear();
+    this.renderer.shadowMap.needsUpdate = true;
     this.needsRender = true;
+  }
+
+  /** Cambio pedido antes de acabar el montaje: se aplica al terminar. */
+  private montando() {
+    if (!this.pasos.length) return false;
+    this.rehacer = true;
+    return true;
+  }
+
+  /**
+   * Lleva a la GPU los shaders y texturas que falten, a trozos de ~8 ms por
+   * fotograma, y dice si ya se puede pintar. Pintar sin esto espera a la GPU
+   * con el hilo principal parado. Al orbitar no hay nada pendiente: sale al
+   * momento.
+   */
+  private listoEnGpu() {
+    if (this.porCompilar) {
+      this.porCompilar = false;
+      this.renderer.compile(this.escena, this.camara);
+      this.valla = null;
+      return false;
+    }
+    const fin = performance.now() + 8;
+    for (const p of this.renderer.info.programs ?? []) {
+      if (this.enGpu.has(p)) continue;
+      // isReady: compilación en paralelo (KHR_parallel_shader_compile).
+      if (performance.now() > fin || !(p as unknown as { isReady(): boolean }).isReady()) return false;
+      p.getUniforms();
+      this.enGpu.add(p);
+    }
+    const cesped = this.MAT.cesped as THREE.MeshStandardMaterial;
+    for (const t of [cesped.map, cesped.normalMap, this.TEX.hormigon, this.TEX.malla]) {
+      if (!t || this.enGpu.has(t)) continue;
+      if (performance.now() > fin) return false;
+      this.renderer.initTexture(t);
+      this.enGpu.add(t);
+    }
+    const gl = this.renderer.getContext() as WebGL2RenderingContext;
+    if (!this.valla) {
+      this.valla = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+      gl.flush();
+      return !this.valla;
+    }
+    return gl.getSyncParameter(this.valla, gl.SYNC_STATUS) === gl.SIGNALED;
   }
 
   private lim(v: number) {
@@ -1318,7 +1398,7 @@ export class PadelScene {
     this.rafId = 0;
   };
   private onContextRestored = () => {
-    this.needsRender = true;
+    this.refrescar();
     if (!this.rafId && !this.disposed) this.loop();
   };
   private onVisibility = () => {
@@ -1351,7 +1431,11 @@ export class PadelScene {
   private medir() {
     const w = this.contenedor.clientWidth;
     const h = this.contenedor.clientHeight;
-    if (!w || !h) return;
+    // El ResizeObserver avisa también al empezar a observar: sin cambio de
+    // tamaño, redimensionar borraría el canvas y pintaría dos veces.
+    if (!w || !h || (w === this.ancho && h === this.alto)) return;
+    this.ancho = w;
+    this.alto = h;
     this.renderer.setSize(w, h, false);
     this.camara.aspect = w / h;
     this.camara.updateProjectionMatrix();
@@ -1361,6 +1445,11 @@ export class PadelScene {
   private loop = () => {
     if (this.disposed) return;
     this.rafId = requestAnimationFrame(this.loop);
+    if (this.pasos.length) {
+      // Se retira antes de ejecutarlo: el último paso ya no está «montando».
+      this.pasos.shift()!();
+      return;
+    }
     const k = this.reduce ? 1 : 0.13;
     const d =
       Math.abs(this.dest.r - this.orb.r) +
@@ -1377,10 +1466,18 @@ export class PadelScene {
       this.camara.updateProjectionMatrix();
       this.needsRender = true;
     }
-    if (this.needsRender) {
+    if (this.needsRender && this.listoEnGpu()) {
       this.colocarCamara();
       this.renderer.render(this.escena, this.camara);
       this.needsRender = false;
+      // Póster fuera cuando el primer fotograma esté pintado de verdad.
+      if (this.onReady) {
+        const listo = this.onReady;
+        this.onReady = undefined;
+        requestAnimationFrame(() => {
+          if (!this.disposed) listo();
+        });
+      }
     }
   };
 
@@ -1416,8 +1513,8 @@ export class PadelScene {
     });
 
     Object.values(this.MAT).forEach((m) => m.dispose());
-    this.TEX.malla.dispose();
-    this.TEX.hormigon.dispose();
+    this.TEX?.malla.dispose();
+    this.TEX?.hormigon.dispose();
     this.cacheCesped.forEach((t) => t.dispose());
     this.cacheNormal.forEach((t) => t.dispose());
     this.texDestelloTex?.dispose();

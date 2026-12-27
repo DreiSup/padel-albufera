@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 
 import { Section, SectionHeading } from "@/components/ui/section";
 import { BLUR } from "@/lib/image-blur";
+import { cardSizes } from "@/lib/image-sizes";
 import { PHOTOS } from "@/lib/photos";
 
 /**
@@ -52,7 +53,7 @@ export async function SlabSection() {
               src={foto.src}
               alt={foto.alt}
               fill
-              sizes="(max-width: 900px) 100vw, 480px"
+              sizes={cardSizes("480px")}
               quality={70}
               placeholder="blur"
               blurDataURL={BLUR[foto.src]}

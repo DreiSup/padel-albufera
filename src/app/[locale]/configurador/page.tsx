@@ -87,7 +87,11 @@ export default async function ConfiguradorPage({
               src={src}
               alt={t(`social.alt.${i}`)}
               fill
-              sizes="(max-width: 1100px) 100vw, 440px"
+              sizes={
+                i === 0
+                  ? "(max-width: 1100px) and (min-resolution: 2.5dppx) 60vw, (max-width: 1100px) 90vw, 440px"
+                  : "(max-width: 1100px) and (min-resolution: 2.5dppx) 30vw, (max-width: 1100px) 45vw, 220px"
+              }
               quality={70}
               placeholder="blur"
               blurDataURL={BLUR[src]}

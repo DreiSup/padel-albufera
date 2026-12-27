@@ -22,7 +22,7 @@ export async function ProjectsTeaser() {
               project={p}
               tag={t(`projectsData.${p.id}.tag`)}
               title={t(`projectsData.${p.id}.title`)}
-              sizes="(max-width: 900px) 295px, 380px"
+              sizes="(max-width: 900px) and (min-resolution: 2.5dppx) 197px, (max-width: 900px) 295px, 380px"
             />
           </li>
         ))}

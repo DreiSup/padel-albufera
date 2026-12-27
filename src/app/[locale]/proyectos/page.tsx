@@ -46,7 +46,7 @@ export default async function ProyectosPage({
         tag={t(`projectsData.${p.id}.tag`)}
         title={t(`projectsData.${p.id}.title`)}
         tone="light"
-        sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 380px"
+        sizes="(max-width: 600px) and (min-resolution: 2.5dppx) 60vw, (max-width: 600px) 90vw, (max-width: 900px) 50vw, 380px"
         className="h-full"
       />
     ),

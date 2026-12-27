@@ -25,7 +25,16 @@ const OG_IMAGE = "/pista-padel-azul-cristal-jardin.jpg";
 const barlowCondensed = Barlow_Condensed({
   variable: "--font-barlow-condensed",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: "700",
+});
+
+// Peso 600: solo títulos de tarjeta y menú móvil, siempre fuera de la primera
+// pantalla. Sin preload para no competir con la foto del hero.
+const barlowCondensed600 = Barlow_Condensed({
+  variable: "--font-barlow-condensed-600",
+  subsets: ["latin"],
+  weight: "600",
+  preload: false,
 });
 
 const instrumentSans = Instrument_Sans({
@@ -96,7 +105,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${barlowCondensed.variable} ${instrumentSans.variable}`}
+      className={`${barlowCondensed.variable} ${barlowCondensed600.variable} ${instrumentSans.variable}`}
     >
       <head>
         {/* Consent Mode v2. Inline y lo primero de todo: cuando hay CMP externa,

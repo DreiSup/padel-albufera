@@ -83,6 +83,9 @@ body {
 .font-display {
   font-family: var(--font-display), sans-serif;
 }
+.font-display.font-semibold {
+  font-family: var(--font-barlow-condensed-600), sans-serif;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .animate-hero-zoom {

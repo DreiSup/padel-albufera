@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Phone, Menu, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
@@ -17,6 +17,7 @@ import { WhatsAppLink } from "@/components/conversion/whatsapp-link";
 import { PhoneLink } from "@/components/conversion/phone-link";
 import { PhoneNumber } from "@/components/conversion/phone-number";
 import { cx } from "@/lib/cx";
+import { LOGO_SIZES } from "@/lib/image-sizes";
 
 const ICON_BOX =
   "flex size-11 items-center justify-center rounded-lg border-[1.5px] border-field bg-white text-ink";
@@ -32,15 +33,20 @@ const ICON_BOX =
  */
 export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [compact, setCompact] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
   const t = useTranslations();
   // En una landing de "de"/"nl" el logo lleva a la home en inglés: esos
   // idiomas no tienen web completa.
-  const homeLocale = siteLocale(useLocale());
+  // Solo se pasa `locale` si cambia: next-intl fuerza el prefijo (/es) y cada
+  // enlace costaba una redirección /es → /.
+  const locale = useLocale();
+  const homeLocale = siteLocale(locale) === locale ? undefined : siteLocale(locale);
   const pathname = usePathname();
 
   useEffect(() => {
-    const onScroll = () => setCompact(window.scrollY > 24);
+    // Atributo en el DOM y no estado: compactar la cabecera al primer scroll
+    // es solo CSS, sin volver a renderizar menú y enlaces.
+    const onScroll = () => headerRef.current?.toggleAttribute("data-compact", window.scrollY > 24);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -48,21 +54,19 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
 
   return (
     <header
-      className={cx(
-        "fixed top-0 left-0 right-0 z-40 border-b border-line-2 bg-[#F6F4EF]/95 backdrop-blur transition-[height]",
-        compact ? "h-[54px] min-[1100px]:h-16" : "h-16 min-[1100px]:h-[74px]"
-      )}
+      ref={headerRef}
+      className="group/header fixed top-0 left-0 right-0 z-40 h-16 border-b border-line-2 bg-[#F6F4EF]/95 backdrop-blur transition-[height] data-compact:h-[54px] min-[1100px]:h-[74px] min-[1100px]:data-compact:h-16"
     >
       <div className="mx-auto flex h-full max-w-[1200px] items-center justify-between px-4 min-[1100px]:px-10">
-        <Link href="/" locale={homeLocale} aria-label={t("nav.home")}>
+        <Link href="/" locale={homeLocale} prefetch={false} aria-label={t("nav.home")}>
           <Image
             src="/logo.webp"
             alt="Pádel & Pickleball Albufera"
             width={140}
             height={34}
-            sizes="140px"
+            sizes={LOGO_SIZES}
             quality={70}
-            className={cx("block w-auto transition-[height]", compact ? "h-[29px]" : "h-[34px]")}
+            className="block h-[34px] w-auto transition-[height] group-data-compact/header:h-[29px]"
           />
         </Link>
 
@@ -150,7 +154,7 @@ export function SiteHeader({ variant = "full" }: { variant?: "full" | "landing" 
                       alt="Pádel & Pickleball Albufera"
                       width={120}
                       height={30}
-                      sizes="120px"
+                      sizes={LOGO_SIZES}
                       quality={70}
                       style={{ height: 30, width: "auto" }}
                     />

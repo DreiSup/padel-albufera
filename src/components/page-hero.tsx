@@ -4,7 +4,8 @@ import type { ReactNode } from "react";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { CtaButtons } from "@/components/conversion/cta-buttons";
 import type { Placement } from "@/lib/contact";
-import { PHOTOS, type PhotoKey } from "@/lib/photos";
+import { heroSizes } from "@/lib/image-sizes";
+import { PHOTOS, PORTRAIT_PHOTOS, type PhotoKey } from "@/lib/photos";
 import { cn } from "@/lib/utils";
 
 /**
@@ -51,7 +52,9 @@ export function PageHero({
         alt={img.alt}
         fill
         priority
-        sizes="100vw"
+        // En Next 16 `priority` solo precarga; sin esto baja con prioridad «Low».
+        fetchPriority="high"
+        sizes={landing ? "100vw" : heroSizes(PORTRAIT_PHOTOS.has(photo))}
         quality={70}
         className={cn("object-cover", landing && "animate-hero-zoom")}
       />

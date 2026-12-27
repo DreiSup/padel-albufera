@@ -25,3 +25,13 @@ export const PHOTOS = {
 } as const;
 
 export type PhotoKey = keyof typeof PHOTOS;
+
+/** Fotos verticales (3:4): con `cover` en un hueco cuadrado o ancho manda el ancho. */
+export const PORTRAIT_PHOTOS: ReadonlySet<PhotoKey> = new Set<PhotoKey>([
+  "obraLosa",
+  "obraNoche",
+  "juntaCesped",
+  "lineas",
+  "cespedAtardecer",
+  "lineaCentralNoche",
+]);

@@ -17,6 +17,7 @@ import { CtaBand } from "@/components/cta-band";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { Link } from "@/i18n/navigation";
 import { BLUR } from "@/lib/image-blur";
+import { cardSizes } from "@/lib/image-sizes";
 import { PHOTOS, type PhotoKey } from "@/lib/photos";
 import { metadataPagina } from "@/lib/metadata";
 import { claimBadges } from "@/lib/claim-badges";
@@ -93,7 +94,7 @@ export default async function HomePage({
                         src={img.src}
                         alt={img.alt}
                         fill
-                        sizes="(max-width: 900px) 100vw, 380px"
+                        sizes={cardSizes("380px")}
                         quality={70}
                         placeholder="blur"
                         blurDataURL={BLUR[img.src]}

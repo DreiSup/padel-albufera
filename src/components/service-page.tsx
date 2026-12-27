@@ -17,7 +17,8 @@ import { JsonLdScript } from "@/components/json-ld";
 import { migasJsonLd, servicioJsonLd } from "@/lib/structured-data";
 import { rutaLocalizada } from "@/lib/metadata";
 import { BLUR } from "@/lib/image-blur";
-import { PHOTOS, type PhotoKey } from "@/lib/photos";
+import { HALF_PORTRAIT_SIZES } from "@/lib/image-sizes";
+import { PHOTOS, PORTRAIT_PHOTOS, type PhotoKey } from "@/lib/photos";
 import { hasText } from "@/lib/claims";
 
 interface Model {
@@ -186,7 +187,7 @@ export async function ServicePage({ ns }: { ns: "padel" | "pickleball" }) {
                       src={foto.src}
                       alt={foto.alt}
                       fill
-                      sizes="(max-width: 900px) 50vw, 280px"
+                      sizes={PORTRAIT_PHOTOS.has(cfg.materials[i]) ? HALF_PORTRAIT_SIZES : "(max-width: 900px) 50vw, 280px"}
                       quality={70}
                       placeholder="blur"
                       blurDataURL={BLUR[foto.src]}
